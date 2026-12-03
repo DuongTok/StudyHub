@@ -1,0 +1,10 @@
+*)Router
+ena
+conf t
+int g0/0
+no shutdown
+ip add 192.168.1.254 255.255.255.0
+int g0/1
+no shutdown
+ip add 192.168.2.254 255.255.255.0
+ip helper-address 192.168.1.5

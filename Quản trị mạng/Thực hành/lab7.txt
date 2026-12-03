@@ -1,0 +1,111 @@
+*)Tren switch 1
+ena
+conf t
+hostname ASW1
+vlan 2
+name SALE
+vlan 3
+name ACCT
+exit
+int f0/1
+sw mode access
+sw access vlan 2
+int f0/2
+sw mode access
+sw access vlan 3
+int f0/3
+sw mode trunk
+
+*)Tren switch 2
+ena
+conf t
+hostname ASW2
+vlan 4
+name IT
+vlan 5
+name HR
+exit
+int f0/1
+sw mode access
+sw access vlan 4
+int f0/2
+sw mode access
+sw access vlan 5
+int f0/3
+sw mode trunk
+
+*)Tren switch layer 3
+ena
+conf t
+hostname DSW1
+vlan 2
+name SALE
+vlan 3
+name ACCT
+exit
+ip dhcp excluded-address 192.168.33.1 192.168.33.9
+ip dhcp excluded-address 192.168.34.1 192.168.34.9
+ip dhcp pool SALE
+network 192.168.33.0 255.255.255.0
+default-router 192.168.33.1
+ip dhcp pool ACCT
+network 192.168.34.0 255.255.255.0
+default-router 192.168.34.1
+exit
+
+ip routing
+int f0/1
+switchport trunk encapsulation dot1q
+switchport mode trunk
+
+int f0/2
+no switchport
+ip address 192.168.32.1 255.255.255.252
+
+int vlan 2
+ip address 192.168.33.1 255.255.255.0
+int vlan 3
+ip address 192.168.34.1 255.255.255.0
+exit
+route rip
+version 2
+network 192.168.32.0
+network 192.168.33.0
+network 192.168.34.0
+
+*)Tren Router
+ena
+conf t
+hostname RT1
+ip dhcp excluded-address 192.168.35.1 192.168.35.9
+ip dhcp excluded-address 192.168.36.1 192.168.36.9
+ip dhcp pool IT
+network 192.168.35.0 255.255.255.0
+default-router 192.168.35.1
+ip dhcp pool HR
+network 192.168.36.0 255.255.255.0
+default-router 192.168.36.1
+exit
+
+int g0/2
+no shutdown
+ip address 192.168.32.2 255.255.255.252
+
+int g0/1
+no shutdown
+no ip address
+int g0/1.4
+encapsulation dot1q 4
+ip address 192.168.35.1 255.255.255.0
+int g0/1.5
+encapsulation dot1q 5
+ip address 192.168.36.1 255.255.255.0
+exit
+
+route rip
+version 2
+network 192.168.32.0
+network 192.168.35.0
+network 192.168.36.0
+
+do ping 192.168.32.1

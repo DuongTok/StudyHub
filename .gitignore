@@ -1,0 +1,11 @@
+# Windows & Office temp/system files
+Thumbs.db
+desktop.ini
+~$*.doc
+~$*.docx
+~$*.ppt
+~$*.pptx
+~$*.xls
+~$*.xlsx
+*.tmp
+.DS_Store

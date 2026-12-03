@@ -1,0 +1,35 @@
+ena
+conf t
+int g0/0
+ip add 192.168.1.254 255.255.255.0
+no shutdown
+exit
+int g0/1
+ip add 203.168.0.1 255.255.255.0
+no shutdown
+exit
+
+*) Cau hinh tren Router cap phat ip DHCP dong
+ip dhcp excluded-address 192.168.1.1 192.168.1.99
+ip dhcp excluded-address 192.168.1.200 192.168.1.254
+ip dhcp pool LAN
+network 192.168.1.0 255.255.255.0
+default-router 192.168.1.254
+dns-server 203.168.0.181
+exit
+
+*)
+int g0/1
+exit
+do show ip nat statistics
+do show ip nat translations
+int g0/0
+ip nat inside
+int g0/1
+ip nat outside
+exit
+
+*)
+ip nat pool POOL-1 203.168.0.2 203.168.0.2 netmask 255.255.255.0
+ip nat inside source list 10 pool POOL-1 overload 
+access-list 10 permit  192.168.1.0 0.0.0.255

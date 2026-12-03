@@ -1,0 +1,25 @@
+*)Router 1
+ena
+conf t
+hostname R1
+int g0/0
+no shutdown
+ip add 192.168.1.254 255.255.255.0
+int g0/1
+no shutdown
+ip add 192.168.3.1 255.255.255.0
+exit
+ip route 192.168.2.0 255.255.255.0 g0/1
+
+*)Router 2
+ena
+conf t
+hostname R2
+int g0/0
+no shutdown
+ip add 192.168.2.254 255.255.255.0
+int g0/1
+no shutdown
+ip add 192.168.3.2 255.255.255.0
+exit
+ip route 192.168.1.0 255.255.255.0 g0/1
