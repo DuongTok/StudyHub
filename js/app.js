@@ -538,7 +538,7 @@
 
   function getNotesForChapter(chId, aiNotes) {
     if (!Array.isArray(aiNotes) || !aiNotes.length) return [];
-    if (chId === 'bay-de-thi-tong-hop' || chId === 'ttnt-cong-thuc-bai-tap') return aiNotes;
+    if (chId === 'bay-de-thi-tong-hop' || chId === 'ttnt-cong-thuc-bai-tap' || chId === 'tmdt-bang-tra-cuu') return aiNotes;
     const f = curChapterToFilter()[chId];
     if (f && f.lecture && f.lecture !== 'all') {
       return aiNotes.filter((n) => String(n.lecture || '') === String(f.lecture) || n.chapterId === chId);
@@ -1560,6 +1560,7 @@
                 sec.heading,
                 sec.summary || '',
                 ...(sec.points || []),
+                ...(sec.steps ? sec.steps.map((st) => `${st.label} ${st.title} ${st.detail} ${st.formula || ''}`) : []),
                 sec.code || '',
                 sec.callout?.text || '',
                 ...(sec.table ? [sec.table.headers.join(' '), ...sec.table.rows.flat()] : []),
@@ -1584,7 +1585,7 @@
             <p class="page-desc">Tóm tắt cô đọng theo slide bài giảng, thực hành Lab và lưu ý đề thi</p>
           </div>
           <div style="min-width:250px;flex:0 1 310px;">
-            <input class="input" style="width:100%;" id="kb-search" placeholder="Tìm nhanh: SNMP, GPO, VHDX, ACL..." value="${esc(k.search)}" />
+            <input class="input" style="width:100%;" id="kb-search" placeholder="${esc(curData().searchPlaceholder || 'Tìm nhanh: SNMP, GPO, VHDX, ACL...')}" value="${esc(k.search)}" />
           </div>
         </div>
 
@@ -1631,6 +1632,25 @@
                         : ''
                     }
                     ${
+                      sec.steps
+                        ? `<div class="kb-steps">
+                             ${sec.steps
+                               .map(
+                                 (st) => `
+                               <div class="kb-step-card">
+                                 <div class="kb-step-head">
+                                   <span class="tag tag-primary">${esc(st.label)}</span>
+                                   <strong>${esc(st.title)}</strong>
+                                 </div>
+                                 <div class="kb-step-detail">${esc(st.detail)}</div>
+                                 ${st.formula ? `<div class="kb-step-formula mono">${esc(st.formula)}</div>` : ''}
+                               </div>`
+                               )
+                               .join('')}
+                           </div>`
+                        : ''
+                    }
+                    ${
                       sec.table
                         ? `<div class="kb-table-wrap"><table class="kb-table">
                              <thead><tr>${sec.table.headers.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead>
@@ -1640,6 +1660,11 @@
                                  .join('')}
                              </tbody>
                            </table></div>`
+                        : ''
+                    }
+                    ${
+                      sec.widget
+                        ? `<div class="kb-widget-host" data-widget="${esc(sec.widget)}"></div>`
                         : ''
                     }
                     ${
@@ -1733,6 +1758,11 @@
       ${renderAiSettingsModal()}
     `;
     bindEvents();
+    if (state.view === 'knowledge') {
+      window.StudyVisuals?.mountAll(document.getElementById('app'));
+    } else {
+      window.StudyVisuals?.unmountAll();
+    }
   }
 
   function bindEvents() {

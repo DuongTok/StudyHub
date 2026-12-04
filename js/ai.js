@@ -33,6 +33,11 @@
       if (Array.isArray(sec.points)) {
         sec.points.forEach((p) => parts.push(`- ${p}`));
       }
+      if (Array.isArray(sec.steps)) {
+        sec.steps.forEach((st) => {
+          parts.push(`* [${st.label}] ${st.title}: ${st.detail}${st.formula ? ` (${st.formula})` : ''}`);
+        });
+      }
       if (sec.table && Array.isArray(sec.table.rows)) {
         parts.push('Bảng: ' + (sec.table.headers || []).join(' | '));
         sec.table.rows.forEach((r) => parts.push('  * ' + r.join(' | ')));

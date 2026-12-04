@@ -32,6 +32,7 @@ D:\o_D\Học\Trac_Nghiem\
 │   └── app.ico                         # File .ico gắn cho Desktop/Taskbar shortcut & favicon
 ├── js/
 │   ├── ai.js                           # Module Gia sư AI Gemini (gọi API v1beta, bơm ngữ cảnh chương, chắt lọc JSON note)
+│   ├── visuals.js                      # Module 13 hình vẽ & mô phỏng tương tác (7 widget TTNT + 6 widget Hệ thống TMĐT, SVG/CSS thuần)
 │   └── app.js                          # Toàn bộ state, router/view, EXAM_MATRIX_SPEC, AI Tutor UI, Practice/Exam/Knowledge
 ├── data/
 │   ├── subjects.js                     # Danh sách môn học (window.APP_SUBJECTS)
@@ -44,8 +45,13 @@ D:\o_D\Học\Trac_Nghiem\
 │   │   ├── questions.js                # Ngân hàng 207 câu hỏi chuẩn (64 câu FIT-NEU + 85 Slide chính + 58 Bài tập/Đề NEU)
 │   │   ├── matrix-exams.js             # Bộ 10 đề chuẩn CNTT1140 (TTNT-DE-01..10, 40 câu / 60 phút)
 │   │   └── index.js                    # Khung dự phòng cũ (đã thay bằng 3 tệp trên trong index.html)
+│   ├── he-thong-tmdt/
+│   │   ├── knowledge.js                # Tổng hợp kiến thức TIKT1129 (8 phần: Đề cương K66, 6 Chương + Bảng tra cứu & bẫy thi)
+│   │   ├── questions.js                # Ngân hàng 226 câu hỏi chuẩn đã kiểm toán 100% (tm001–tm226)
+│   │   └── matrix-exams.js             # Bộ 10 đề chuẩn Ma trận K66 (TMDT-DE-01..10, 50 câu / 45 phút)
 │   └── an-toan-thong-tin/
 │       └── index.js                    # Khung dữ liệu rỗng cho môn An toàn thông tin
+├── Thương mại điện tử/                 # Kho tài liệu gốc môn Hệ thống TMĐT (Slide 236 trang, Bài 1–10, Đề 26/11/2021, 5 file Ôn thi)
 ├── Trí tuệ nhân tạo/                   # Kho tài liệu gốc của môn Trí tuệ nhân tạo (Slide chính 186 trang, Đề K57/K60/KT, Ôn thi)
 └── Quản trị mạng/                      # Kho tài liệu gốc của môn Quản trị mạng
     ├── Tom_tat_kien_thuc_di_thi_QTM.docx  # Bản tóm tắt kiến thức phần Nhớ phân cấp -, --, ---- (tra cứu nhanh L1–L6 + bẫy)
@@ -244,3 +250,30 @@ Trước khi báo hoàn thành với người dùng, **BẮT BUỘC** chạy ki�
 - Tạo bộ **10 Đề thi chuẩn CNTT1140 cố định** trong [matrix-exams.js](file:///D:/o_D/Học/Trac_Nghiem/data/tri-tue-nhan-tao/matrix-exams.js) (`TTNT-DE-01` – `TTNT-DE-10`), mỗi đề đúng 40 câu · 60 phút (12 Nhớ · 16 Hiểu · 12 Vận dụng across 6 Chương), phủ **206/207 câu duy nhất**, độ trùng lặp giữa 2 đề bất kỳ trung bình chỉ `4.8/40` câu (tối đa `9/40`).
 - Nâng cấp [app.js](file:///D:/o_D/Học/Trac_Nghiem/js/app.js) và [ai.js](file:///D:/o_D/Học/Trac_Nghiem/js/ai.js) hỗ trợ cấu hình ma trận, thời lượng thi, nhãn Chương/Lecture, bảng nguồn đề, `chapterToFilter` và bơm ngữ cảnh Gia sư AI (`Chương 1`–`Chương 6`, cap 4500 ký tự) động theo từng môn học; cập nhật [index.html](file:///D:/o_D/Học/Trac_Nghiem/index.html) và [subjects.js](file:///D:/o_D/Học/Trac_Nghiem/data/subjects.js).
 - Xác minh bằng Node VM: **476/476 kiểm thử vượt qua** (UI Tổng quan, 8 chương Kiến thức, Luyện tập + bộ lọc 6 chương, toàn bộ 10 đề ma trận 40 câu/60 phút, AI Tutor khớp đúng chương, `Quản trị mạng` giữ trạng thái ẩn).
+
+### Phiên bản 3.1 — Nâng cấp Kiến thức TTNT giải thích bản chất & 7 Hình vẽ tương tác (`2026-12-03`)
+- Tạo mới module [js/visuals.js](file:///D:/o_D/Học/Trac_Nghiem/js/visuals.js) (`window.StudyVisuals`, SVG & JS thuần không thư viện ngoài, tương thích cả Light/Dark mode) gồm **7 mô phỏng tương tác** cho các phần bài tập và kiến thức khó của môn Trí tuệ nhân tạo:
+  1. `ttnt-agent-peas` (Chương 2): Sơ đồ vòng lặp Tác tử & PEAS bấm được từng khối trên 4 tình huống thực tế (Taxi tự lái, Robot hút bụi, Cờ vua, Cảnh báo bão) + bảng so sánh nâng cấp 5 loại tác tử.
+  2. `ttnt-search-sim` (Chương 3): Mô phỏng chạy từng bước **cả 6 giải thuật tìm kiếm** (`BFS`, `DFS`, `Best-First`, `Leo đồi`, `A*`, `Nhánh – Cận`) kèm danh sách `L`, chi phí `g/h/f`, biến `cost`, hiệu ứng cắt nhánh (`f > cost`) trên 2 đồ thị: Đồ thị so sánh 6 thuật toán (`tối ưu = 12`) và Đồ thị mẫu Slide trang 88–93 (`A → D → E → I → B = 19`).
+  3. `ttnt-andor-sim` (Chương 3): Đồ thị VÀ/HOẶC tương tác (Bài 3–4 FIT NEU) cho bấm trực tiếp vào đỉnh lá đổi GĐ/KGĐ và xem lan truyền ngược lên gốc `a`.
+  4. `ttnt-logic-prover` (Chương 4): Trình chạy từng bước chứng minh tự động **Vương Hạo** (bài đúng FIT NEU & phản ví dụ sai `a ∨ b ⇒ a`) và **Hợp giải Robinson** (phản chứng thêm `¬d` dẫn tới `∅`).
+  5. `ttnt-inference-sim` (Chương 5): Mô phỏng **Suy diễn tiến** (Bài 2 FIT NEU) và **Suy diễn lùi** (Bài 3 FIT NEU) theo dõi tập luật `SAT` & `GT`, kèm thanh trượt tính Hệ số tin cậy `CF = MB − MD ∈ [-1; 1]`.
+  6. `ttnt-ann-sim` (Chương 6): Mô phỏng 1 Nơ-ron nhân tạo kèm mặt phẳng phân tách tuyến tính 2D (`AND`, `OR`, `NOT`, `XOR`) có thanh trượt trọng số `w1, w2`, ngưỡng `θ` và bảng chân trị cập nhật trực tiếp.
+  7. `ttnt-fuzzy-sim` (Chương 6): Phòng thí nghiệm **Tập mờ, Tập mức α & Chỉ số mờ** (mặc định đúng Bài 2 FIT NEU / Slide p.177 cho `ν = 0.55`, `η = 0.59`) + tab phép toán 2 tập mờ chứng minh `A ∪ Ā ≠ U` và `A ∩ Ā ≠ ∅`.
+- Biên soạn lại [knowledge.js](file:///D:/o_D/Học/Trac_Nghiem/data/tri-tue-nhan-tao/knowledge.js) theo lối giải thích bản chất dễ hiểu kèm thẻ hướng dẫn từng bước (`sec.steps`), tích hợp vào [index.html](file:///D:/o_D/Học/Trac_Nghiem/index.html), [app.js](file:///D:/o_D/Học/Trac_Nghiem/js/app.js), [ai.js](file:///D:/o_D/Học/Trac_Nghiem/js/ai.js) và [styles.css](file:///D:/o_D/Học/Trac_Nghiem/assets/styles.css).
+- Xác minh bằng Node VM: **68/68 kiểm thử toán học & widget tương tác** + **476/476 kiểm thử ứng dụng** vượt qua (chưa đẩy lên GitHub theo yêu cầu người dùng).
+
+### Phiên bản 4.0 — Hoàn thiện môn Hệ thống thương mại điện tử (TIKT1129 · K66 NEU) & 6 Mô phỏng Tương tác (`2026-12-03`)
+- Khảo sát và đối chiếu 100% tài liệu chuẩn **TIKT1129**: Đề cương chi tiết K66 (`https://courses.neu.edu.vn/syllabus/K66/vi/TIKT1129`, QĐ 811/QĐ-ĐHKTQD 29/07/2024), toàn bộ 236 trang Slide chính thức `1132-TMDT-can-ban.pdf` + 9 bài giảng `Bai 1–10`, Đề thi thật NEU `26/11/2021`, tài liệu `HTTMDT-câu-9-13.docx`, Luật Giao dịch điện tử `51/2005/QH11`, Nghị định `52/2013/NĐ-CP`, `130/2018/NĐ-CP`, `43/2011/NĐ-CP` và kiểm toán toàn bộ 5 file ngân hàng DOCX (phát hiện & sửa sạch 6 lỗi sai kinh điển từ file trôi nổi trên mạng).
+- Mở rộng [js/visuals.js](file:///D:/o_D/Học/Trac_Nghiem/js/visuals.js) thêm **6 mô phỏng trực quan tương tác** cho 6 chương môn Hệ thống TMĐT:
+  1. `tmdt-models-sim` (Chương 1): Khối lập phương 3 chiều số hóa (Efraim Turban) bấm bật/tắt phân loại *Truyền thống / TMĐT một phần / TMĐT thuần túy* & *Brick-and-mortar / Click-and-mortar / Ảo hoàn toàn* + tab 3 giai đoạn `i-Commerce → t-Commerce → c-Business` và ma trận đối tượng `B2B/B2C/C2C/G2C/G2B/C2B`.
+  2. `tmdt-payment-sig-sim` (Chương 2): Mô phỏng **Quy trình Ký số & Phong bì số 9 bước** chuẩn Slide Bài 9 (tô màu rõ 4 chiếc chìa khóa `Priv_A`, `Pub_B`, `Priv_B`, `Pub_A`) + tab **Quy trình Thanh toán thẻ trực tuyến 6 bước** qua Clearinghouse (`Authorization` vs `Settlement`).
+  3. `tmdt-marketing-sim` (Chương 3): Máy tính chỉ số quảng cáo trực tuyến (`CTR`, `CR`, `CPM`, `CPC`, `CPA`) kéo thanh trượt trực tiếp + tab đối chiếu `AIDA vs AISAS` & `4P → 4C`.
+  4. `tmdt-security-sim` (Chương 4): So sánh trực quan luồng dữ liệu thẻ giữa **SSL/TLS** (người bán vẫn xem/lưu được số thẻ) vs **SET** (Visa/MasterCard — người bán KHÔNG thấy số thẻ) + tab tra cứu 5 yêu cầu an ninh & cảnh báo bẫy file DOCX cũ.
+  5. `tmdt-web-wp-sim` (Chương 5): Mô phỏng **5 bước cài đặt WordPress trên Localhost (XAMPP)** chuẩn Câu 8 Đề thi 26/11/2021 + bộ chọn 4 phương thức xây dựng hệ thống (`Insourcing / Outsourcing / Leasing / Mua sẵn`) & 4 loại kiểm thử website.
+  6. `tmdt-law-sim` (Chương 6): Phòng xử án tình huống Luật GDDT VN (Điều 1, 17, 19 & NĐ 52/2013 về địa điểm/thời điểm gửi nhận email, danh mục loại trừ, Thông báo vs Đăng ký BCT) + bản đồ 5 tổ chức quốc tế (`UNCITRAL`, `OECD`, `WIPO`, `ICANN`, `WTO`).
+- Tạo mới [knowledge.js](file:///D:/o_D/Học/Trac_Nghiem/data/he-thong-tmdt/knowledge.js) (8 phần: Đề cương & Ma trận K66, 6 Chương gắn đủ 6 widget tương tác & thẻ `sec.steps`, cùng Bảng tra cứu 3 giây & Nhật ký kiểm toán 6 bẫy file DOCX cũ).
+- Xây dựng ngân hàng [questions.js](file:///D:/o_D/Học/Trac_Nghiem/data/he-thong-tmdt/questions.js) gồm **226 câu hỏi chuẩn xác (`tm001`–`tm226`)** đã trộn đều đáp án A/B/C/D (`59/64/49/54`), đính kèm `examNote` cảnh báo các câu có bẫy file DOCX cũ hoặc câu Đề thi thật 26/11/2021.
+- Tạo bộ **10 Đề thi chuẩn Ma trận K66 cố định** trong [matrix-exams.js](file:///D:/o_D/Học/Trac_Nghiem/data/he-thong-tmdt/matrix-exams.js) (`TMDT-DE-01` – `TMDT-DE-10`), mỗi đề đúng **50 câu · 45 phút** (`12 Nhớ · 18 Hiểu · 20 Vận dụng` phân bổ chuẩn 6 chương: `10 / 10 / 8 / 8 / 6 / 8`), phủ **100% (226/226 câu)** ngân hàng với độ trùng lặp trung bình chỉ `7.7/50` câu.
+- Tích hợp vào [subjects.js](file:///D:/o_D/Học/Trac_Nghiem/data/subjects.js) (giữ nguyên `Trí tuệ nhân tạo` đang mở và `Quản trị mạng` ở trạng thái `disabled: true`), [index.html](file:///D:/o_D/Học/Trac_Nghiem/index.html) và [app.js](file:///D:/o_D/Học/Trac_Nghiem/js/app.js).
+- Xác minh bằng Node VM: toàn bộ kiểm thử **Hệ thống TMĐT** + **68/68 kiểm thử Visuals TTNT** + **476/476 kiểm thử ứng dụng TTNT** đều vượt qua 100% (giữ tại máy cục bộ, chưa đẩy lên GitHub theo yêu cầu người dùng).

@@ -15,6 +15,13 @@ window.APP_SUBJECTS = [
     accent: '#b77ce8',
   },
   {
+    id: 'he-thong-tmdt',
+    code: 'TMĐT',
+    name: 'Hệ thống TMĐT',
+    subtitle: 'TIKT1129 · B2B/B2C, HĐĐT, Thanh toán, E-Marketing, An ninh & Luật TMĐT',
+    accent: '#e06b98',
+  },
+  {
     id: 'an-toan-thong-tin',
     code: 'ATTT',
     name: 'An toàn thông tin',
