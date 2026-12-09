@@ -277,3 +277,10 @@ Trước khi báo hoàn thành với người dùng, **BẮT BUỘC** chạy ki�
 - Tạo bộ **10 Đề thi chuẩn Ma trận K66 cố định** trong [matrix-exams.js](file:///D:/o_D/Học/Trac_Nghiem/data/he-thong-tmdt/matrix-exams.js) (`TMDT-DE-01` – `TMDT-DE-10`), mỗi đề đúng **50 câu · 45 phút** (`12 Nhớ · 18 Hiểu · 20 Vận dụng` phân bổ chuẩn 6 chương: `10 / 10 / 8 / 8 / 6 / 8`), phủ **100% (226/226 câu)** ngân hàng với độ trùng lặp trung bình chỉ `7.7/50` câu.
 - Tích hợp vào [subjects.js](file:///D:/o_D/Học/Trac_Nghiem/data/subjects.js) (giữ nguyên `Trí tuệ nhân tạo` đang mở và `Quản trị mạng` ở trạng thái `disabled: true`), [index.html](file:///D:/o_D/Học/Trac_Nghiem/index.html) và [app.js](file:///D:/o_D/Học/Trac_Nghiem/js/app.js).
 - Xác minh bằng Node VM: toàn bộ kiểm thử **Hệ thống TMĐT** + **68/68 kiểm thử Visuals TTNT** + **476/476 kiểm thử ứng dụng TTNT** đều vượt qua 100% (giữ tại máy cục bộ, chưa đẩy lên GitHub theo yêu cầu người dùng).
+
+### Phiên bản 4.1 — Cân bằng độ dài đáp án A/B/C/D môn Hệ thống TMĐT (`2026-12-09`)
+- Rà soát và viết lại cân bằng độ dài cho toàn bộ **158 câu hỏi bị lệch độ dài** trong [questions.js](file:///D:/o_D/Học/Trac_Nghiem/data/he-thong-tmdt/questions.js) (giữ nguyên 100% ID `tm001`–`tm226`, chỉ số `correct`, giải thích và tính chính xác học thuật/pháp lý):
+  - Tỷ lệ đáp án đúng dài nhất giảm từ **73,0% (166/226)** xuống **23,9% (54/226)** (đúng chuẩn ngẫu nhiên 25% của trắc nghiệm 4 lựa chọn).
+  - Tỷ lệ đáp án đúng ngắn nhất tăng từ **7,5% (17/226)** lên **26,5% (60/226)**.
+  - Tỷ lệ độ dài trung bình (`đáp án đúng / trung bình 3 nhiễu`) giảm từ **1,71x** về đúng **0,997x**; số câu lệch độ dài còn **0/226**.
+- Xác minh bằng Node VM: **2.606/2.606** kiểm thử Hệ thống TMĐT + **68/68** Visuals + **476/476** ứng dụng vượt qua hoàn toàn.
