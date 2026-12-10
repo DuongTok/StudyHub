@@ -39,6 +39,13 @@ window.SUBJECT_DATA['he-thong-tmdt'].topics = [
 
 window.SUBJECT_DATA['he-thong-tmdt'].sources = [
   {
+    "id": "DUONG-DOCX",
+    "name": "Bộ đề file Word 'câu hỏi' (Duong_1 – Duong_5)",
+    "short": "Đề Duong (DOCX)",
+    "desc": "192 câu hỏi kiểm toán 100% từ file Word 'câu hỏi.docx' chia đều thành 5 đề không trùng lặp Duong_1 đến Duong_5 (tm367–tm558).",
+    "durationMin": 35
+  },
+  {
     "id": "LMS-NEU",
     "name": "Bộ đề mẫu LMS NEU (Song ngữ & Tình huống)",
     "short": "LMS NEU",
@@ -8049,5 +8056,4042 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
       2
     ],
     "explanation": "Sao lưu hợp pháp thông điệp dữ liệu lên hệ thống dự phòng là biện pháp kỹ thuật nhằm đảm bảo an toàn và toàn vẹn dữ liệu, không bị cấm; ba phương án còn lại đều là các hành vi bị nghiêm cấm theo Luật Giao dịch điện tử."
+  },
+  {
+    "id": "tm367",
+    "question": "Mô hình doanh thu của \"Cổng thông tin\" (Portal) như Yahoo hay Google thường bao gồm những nguồn nào?",
+    "options": [
+      "Phí hoa hồng từ việc đấu giá sản phẩm.",
+      "Quảng cáo, phí đăng ký và phí giao dịch.",
+      "Doanh thu từ việc sản xuất nội dung số.",
+      "Chỉ từ bán hàng hóa hữu hình."
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Cổng thông tin (Portal) như Yahoo, Google tạo doanh thu chủ yếu từ quảng cáo, phí đăng ký dịch vụ và phí giao dịch."
+  },
+  {
+    "id": "tm368",
+    "question": "Mô hình doanh thu liên kết (Affiliate Revenue Model) hoạt động dựa trên nguyên tắc nào?",
+    "options": [
+      "Doanh nghiệp nhận phí từ việc giới thiệu khách hàng hoặc dẫn link đến các nhà cung cấp khác.",
+      "Thu phí từ các doanh nghiệp muốn đặt banner quảng cáo.",
+      "Thu phí người dùng để họ được truy cập vào nội dung số.",
+      "Bán các giải pháp bảo mật cho doanh nghiệp đối tác."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Mô hình doanh thu liên kết (Affiliate) cho phép website nhận hoa hồng/phí giới thiệu khi dẫn khách hàng sang nhà cung cấp khác mua hàng."
+  },
+  {
+    "id": "tm369",
+    "question": "Theo định nghĩa của Airfame Turbon trong tài liệu, mô hình kinh doanh được hiểu là gì?",
+    "options": [
+      "Việc nghiên cứu các sản phẩm, dịch vụ để lập kế hoạch thực hiện các hoạt động xúc tiến.",
+      "Khả năng sản xuất một loại sản phẩm có chất lượng cao hơn và bán với giá thấp hơn đối thủ.",
+      "Cách bố trí, sắp xếp các sản phẩm, dịch vụ và các dòng thông tin của doanh nghiệp.",
+      "Phương pháp tiến hành kinh doanh qua đó doanh nghiệp có được doanh thu, điều kiện cơ bản để tồn tại và phát triển trên thị trường."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo Efraim Turban (trong file ghi Airfame Turbon), mô hình kinh doanh là phương pháp tiến hành kinh doanh giúp doanh nghiệp tạo doanh thu để tồn tại và phát triển."
+  },
+  {
+    "id": "tm370",
+    "question": "Nghị định số 52/2013/NĐ-CP của Chính phủ về thương mại điện tử chính thức có hiệu lực thi hành từ ngày nào?",
+    "options": [
+      "Ngày 16 tháng 05 năm 2013",
+      "Ngày 01 tháng 07 năm 2013",
+      "Ngày 01 tháng 01 năm 2013",
+      "Ngày 20 tháng 01 năm 2015"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Nghị định 52/2013/NĐ-CP ban hành ngày 16/05/2013 và chính thức có hiệu lực thi hành từ ngày 01/07/2013."
+  },
+  {
+    "id": "tm371",
+    "question": "Theo tài liệu, mô hình doanh thu được định nghĩa là gì?",
+    "options": [
+      "Là cách thức sắp xếp các dòng thông tin và sản phẩm của doanh nghiệp.",
+      "Là cấu trúc tổ chức nhằm đảm bảo thực thi chiến lược kinh doanh.",
+      "Là phương pháp để doanh nghiệp có được doanh thu, tạo ra lợi nhuận và có mức lợi nhuận trên vốn đầu tư lớn hơn các hình thức đầu tư khác.",
+      "Là kế hoạch để tiếp thị sản phẩm đến với người tiêu dùng toàn cầu."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Mô hình doanh thu (Revenue Model) mô tả cách doanh nghiệp tạo ra doanh thu, lợi nhuận và đạt tỷ suất sinh lời trên vốn đầu tư cao hơn các kênh khác."
+  },
+  {
+    "id": "tm372",
+    "question": "\"Nhà bán lẻ điện tử\" (E-tailer) như Amazon hay Walmart tạo ra doanh thu chính từ đâu?",
+    "options": [
+      "Thu phí từ người xem quảng cáo.",
+      "Nhận hoa hồng liên kết từ các website khác.",
+      "Thu phí đăng ký thành viên hàng tháng.",
+      "Bán hàng hóa trực tiếp cho người tiêu dùng."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Nhà bán lẻ điện tử (E-tailer) như Amazon, Walmart tạo nguồn doanh thu cốt lõi từ việc bán hàng hóa trực tiếp cho người tiêu dùng cuối."
+  },
+  {
+    "id": "tm373",
+    "question": "Mục tiêu giá trị trong thương mại điện tử bao gồm những yếu tố nào sau đây?",
+    "options": [
+      "Đào tạo đội ngũ nhân sự quản trị có năng lực kỹ thuật cao để vận hành hệ thống.",
+      "Cá nhân hóa và cá biệt hóa sản phẩm, giảm chi phí tìm kiếm sản phẩm, so sánh giá cả và sự thuận tiện trong giao dịch.",
+      "Tối đa hóa doanh thu quảng cáo và tối ưu hóa phí đăng ký thành viên định kỳ.",
+      "Nghiên cứu hành vi đối thủ cạnh tranh và thiết lập các rào cản gia nhập thị trường."
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Mục tiêu giá trị (Value Proposition) trong TMĐT thể hiện ở khả năng cá nhân hóa/cá biệt hóa, giảm chi phí tìm kiếm, dễ so sánh giá và tăng sự thuận tiện."
+  },
+  {
+    "id": "tm374",
+    "question": "Trong mô hình B2C, \"Trung gian giao dịch\" (như Expedia) có nguồn doanh thu chính là gì?",
+    "options": [
+      "Phí liên kết (Affiliate fee).",
+      "Phí đăng ký (Subscription fee).",
+      "Doanh thu quảng cáo (Advertising revenue).",
+      "Phí giao dịch (Transaction fee)."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Trung gian giao dịch B2C (Transaction Broker) như Expedia, E*Trade thu doanh thu chính từ phí giao dịch (Transaction fee) trên mỗi lần đặt chỗ/giao dịch."
+  },
+  {
+    "id": "tm375",
+    "question": "Theo Nghị định 185/2013/NĐ-CP, hành vi giả mạo hoặc sao chép giao diện website thương mại điện tử của tổ chức, cá nhân khác để kiếm lợi sẽ bị xử phạt hành chính ở mức tiền phạt nào đối với cá nhân?",
+    "options": [
+      "Từ 10 triệu đồng đến 60 triệu đồng",
+      "Từ 60 triệu đồng đến 80 triệu đồng",
+      "Từ 5 triệu đồng đến 30 triệu đồng",
+      "Từ 80 triệu đồng đến 100 triệu đồng"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo bộ đề chuẩn về NĐ 185/2013/NĐ-CP, mức phạt cho hành vi giả mạo/sao chép giao diện website TMĐT của tổ chức, cá nhân khác để kiếm lợi là 60–80 triệu đồng.",
+    "examNote": "Theo NĐ 185/2013/NĐ-CP (Điều 84), mức phạt tổ chức gấp đôi cá nhân (tổ chức 60–80 triệu đồng, cá nhân 30–40 triệu đồng); bộ đề gốc ghi phương án đúng là 60–80 triệu đồng."
+  },
+  {
+    "id": "tm376",
+    "question": "Mặc dù số lượng giao dịch không lớn, tổng giá trị giao dịch từ mô hình thương mại điện tử B2B chiếm tỷ trọng khoảng bao nhiêu trong tổng giá trị giao dịch thương mại điện tử?",
+    "options": [
+      "Khoảng 85%",
+      "Khoảng 19%",
+      "Khoảng 50%",
+      "Khoảng 5% đến 10%"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Dù số lượng đơn hàng ít hơn B2C, giá trị mỗi đơn hàng B2B rất lớn nên B2B chiếm khoảng 85% tổng giá trị giao dịch TMĐT."
+  },
+  {
+    "id": "tm377",
+    "question": "Đâu là các mô hình doanh thu chủ yếu trong thương mại điện tử?",
+    "options": [
+      "Quảng cáo, Đăng ký, Thu phí giao dịch, Bán hàng, Liên kết.",
+      "Chỉ bao gồm Bán hàng trực tiếp và Quảng cáo.",
+      "Đấu giá, Giao vặt, Môi giới, Sản xuất, Vận chuyển.",
+      "Tài trợ, Quyên góp, Thuế, Phí dịch vụ công, Lệ phí."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "5 mô hình doanh thu chủ yếu trong TMĐT gồm: Quảng cáo (Advertising), Đăng ký (Subscription), Phí giao dịch (Transaction fee), Bán hàng (Sales) và Liên kết (Affiliate)."
+  },
+  {
+    "id": "tm378",
+    "question": "Hai hình thức phổ biến nhất của thương mại điện tử giữa người tiêu dùng với người tiêu dùng (C2C) trên thế giới là gì?",
+    "options": [
+      "Cổng thông tin và cung cấp nội dung trực tuyến.",
+      "Bán lẻ trực tuyến và cung cấp dịch vụ số.",
+      "Chia sẻ tệp tin ngang hàng và gọi điện thoại thời gian thực.",
+      "Đấu giá trực tuyến và rao vặt."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Hai hình thức phổ biến nhất của mô hình C2C trên thế giới là đấu giá trực tuyến (như eBay) và rao vặt trực tuyến (như Craigslist, Chợ Tốt)."
+  },
+  {
+    "id": "tm379",
+    "question": "Các cổng thông tin tổng hợp (Portal) như Yahoo hay Google thường lấy doanh thu từ những nguồn chủ yếu nào?",
+    "options": [
+      "Doanh thu trực tiếp từ việc bán hàng hóa tiêu dùng số lượng lớn.",
+      "Phí dịch vụ bảo trì phần mềm và hỗ trợ kỹ thuật trực tuyến.",
+      "Phí hoa hồng liên kết và phí tham khảo từ việc chia sẻ các tác phẩm nghệ thuật số.",
+      "Quảng cáo, phí đăng ký và phí giao dịch."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Các cổng thông tin tổng hợp (Portal) như Yahoo, Google thu doanh thu từ quảng cáo, phí đăng ký và phí giao dịch."
+  },
+  {
+    "id": "tm380",
+    "question": "Điểm khác biệt về mô hình doanh thu của \"Nhà phân phối điện tử\" (E-distributor) trong B2B là gì?",
+    "options": [
+      "Họ chỉ thu phí từ các đơn vị quảng cáo.",
+      "Họ sống dựa vào phí hoa hồng môi giới.",
+      "Họ tạo doanh thu từ việc bán trực tiếp hàng hóa và dịch vụ cho doanh nghiệp.",
+      "Họ cung cấp nội dung số miễn phí để thu hút người dùng."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Nhà phân phối điện tử (E-distributor) trong B2B cung cấp trực tiếp hàng hóa, linh kiện và dịch vụ cho các doanh nghiệp khác và thu doanh thu bán hàng trực tiếp."
+  },
+  {
+    "id": "tm381",
+    "question": "Theo số liệu năm 2014 được đề cập trong tài liệu, ba quốc gia có số lượng người sử dụng Internet cao nhất trên thế giới là những nước nào?",
+    "options": [
+      "Trung Quốc, Hàn Quốc và Indonesia.",
+      "Hoa Kỳ, Đức và Nhật Bản.",
+      "Trung Quốc, Hoa Kỳ và Ấn Độ.",
+      "Hoa Kỳ, Anh và Pháp."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo số liệu năm 2014 trong tài liệu, top 3 quốc gia có lượng người dùng Internet lớn nhất thế giới là Trung Quốc, Hoa Kỳ và Ấn Độ."
+  },
+  {
+    "id": "tm382",
+    "question": "Bộ đôi luật nào được coi là bản lề của hệ thống pháp luật về thương mại điện tử Việt Nam?",
+    "options": [
+      "Luật thương mại năm 2005 và Luật dân sự năm 2015.",
+      "Luật công nghệ thông tin năm 2006 và Luật quảng cáo năm 2012.",
+      "Luật bảo vệ người tiêu dùng năm 2010 và Luật cạnh tranh năm 2004.",
+      "Luật giao dịch điện tử năm 2005 và Luật công nghệ thông tin năm 2006."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Hai đạo luật bản lề đặt nền móng cho hệ thống pháp luật TMĐT Việt Nam là Luật Giao dịch điện tử năm 2005 (51/2005/QH11) và Luật Công nghệ thông tin năm 2006 (67/2006/QH11)."
+  },
+  {
+    "id": "tm383",
+    "question": "\"Nhà tạo lập thị trường\" (Market maker) như Priceline thường thu lợi nhuận từ nguồn nào?",
+    "options": [
+      "Doanh thu quảng cáo.",
+      "Bán dữ liệu khách hàng cho bên thứ ba.",
+      "Phí đăng ký thành viên.",
+      "Phí dịch vụ (Service fees)."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Nhà tạo lập thị trường (Market maker) như Priceline kết nối cung cầu trên thị trường số và thu lợi nhuận từ phí dịch vụ (Service fees)."
+  },
+  {
+    "id": "tm384",
+    "question": "Đặc điểm rõ nét nhất của mô hình thương mại điện tử doanh nghiệp với người tiêu dùng (B2C) là gì?",
+    "options": [
+      "Khả năng thiết lập mối quan hệ trực tiếp với khách hàng mà không có sự tham gia của khâu trung gian.",
+      "Đòi hỏi trình độ kỹ thuật và công nghệ cực kỳ phức tạp từ phía người tiêu dùng.",
+      "Sự tham gia bắt buộc của các cơ quan chính phủ làm trung gian kiểm soát.",
+      "Chỉ bán các sản phẩm và tác phẩm nghệ thuật đã được số hóa hoàn toàn."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Đặc điểm nổi bật nhất của B2C là doanh nghiệp thiết lập quan hệ trực tiếp với người tiêu dùng cuối mà không cần qua khâu trung gian truyền thống."
+  },
+  {
+    "id": "tm385",
+    "question": "Khi Amazon vận hành dưới hình thức \"Chợ điện tử\" (Marketplace), họ thu được những nguồn doanh thu nào từ các cửa hàng tham gia?",
+    "options": [
+      "Tiền bán hàng hóa trực tiếp.",
+      "Phí thiết kế website cho các cửa hàng.",
+      "Phí vận chuyển hàng hóa toàn cầu.",
+      "Hoa hồng (tính trên % giá trị giao dịch) và phí đăng ký cố định."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Khi vận hành dạng Chợ điện tử (Marketplace), Amazon thu phí hoa hồng theo % giá trị giao dịch và phí đăng ký cố định từ các gian hàng tham gia."
+  },
+  {
+    "id": "tm386",
+    "question": "Mô hình doanh thu của \"Sở giao dịch\" (Exchange) trong thương mại điện tử B2B là gì?",
+    "options": [
+      "Bán phần mềm quản lý chuỗi cung ứng.",
+      "Phí hoa hồng thông qua các giao dịch thành công giữa bên mua và bên bán.",
+      "Phí đăng ký sử dụng mạng lưới nội bộ.",
+      "Doanh thu từ việc cung cấp dịch vụ vận tải."
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Sở giao dịch (Exchange) trong B2B kết nối nhiều người mua – nhiều người bán trong ngành và thu phí hoa hồng trên mỗi giao dịch thành công."
+  },
+  {
+    "id": "tm387",
+    "question": "Tổ chức đã đưa ra các hướng dẫn cụ thể về ứng dụng Internet vào Kinh doanh quốc tế là",
+    "options": [
+      "APEC",
+      "OECD",
+      "UNCITRAL",
+      "WTO"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "OECD (Tổ chức Hợp tác và Phát triển Kinh tế) là tổ chức đưa ra các hướng dẫn cụ thể về ứng dụng Internet vào kinh doanh quốc tế.",
+    "examNote": "Một số tài liệu cũ ghi UNCITRAL (Luật mẫu TMĐT 1996), nhưng bộ đề chuẩn 'Tổng hợp trắc nghiệm TMĐT' chọn OECD (Tổ chức đưa ra các hướng dẫn cụ thể về ứng dụng Internet vào kinh doanh quốc tế)."
+  },
+  {
+    "id": "tm388",
+    "question": "Trong bảng xếp hạng mức độ cung cấp dịch vụ công trực tuyến trên Website/Portal của các địa phương năm 2010 thì địa phương được xếp hạng cao nhất là",
+    "options": [
+      "Yên Bái",
+      "Long An",
+      "Hậu Giang",
+      "Thừa Thiên Huế"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo bảng xếp hạng mức độ cung cấp dịch vụ công trực tuyến trên Website/Portal các địa phương năm 2010, Thừa Thiên Huế xếp hạng cao nhất."
+  },
+  {
+    "id": "tm389",
+    "question": "Website XYZ có dịch vụ giúp các cá nhân bán hàng cho các cá nhân khác và thu một khoản phí trên các giao dịch được thực hiện. Website XYZ là mô hình TMĐT nào?",
+    "options": [
+      "C2C",
+      "B2C",
+      "P2P",
+      "B2B"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Website làm trung gian cho các cá nhân bán hàng cho cá nhân khác và thu phí giao dịch là mô hình C2C (Consumer-to-Consumer)."
+  },
+  {
+    "id": "tm390",
+    "question": "Chỉ ra yếu tố KHÔNG phải lợi thế của Internet khi hỗ trợ các giao dịch về bất động sản.",
+    "options": [
+      "Dịch vụ qua mạng giảm nhu cầu đến tận nơi để xem",
+      "Thông tin chi tiết về sản phẩm rút ngắn thời gian ra quyết định mua",
+      "Sắp xếp các sản phẩm theo thuộc tính để đánh giá nhanh hơn",
+      "Xem sản phẩm qua mạng, tiết kiệm thời gian"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Bất động sản có giá trị lớn và gắn với vị trí thực tế nên dịch vụ qua mạng KHÔNG làm giảm nhu cầu khách hàng phải đến tận nơi xem trực tiếp."
+  },
+  {
+    "id": "tm391",
+    "question": "Đặc trưng nào KHÔNG phải của riêng thương mại điện tử.",
+    "options": [
+      "Thông tin thị trường trở thành công cụ cạnh tranh đắc lực",
+      "Sự tham gia của các cơ quan chứng thực là tất yếu",
+      "“Xoá nhoà” khái niệm biên giới quốc gia",
+      "Các bên giao dịch không cần gặp trực tiếp, không cần biết nhau từ trước"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Thông tin thị trường là công cụ cạnh tranh trong cả thương mại truyền thống lẫn TMĐT, không phải đặc trưng riêng chỉ có ở TMĐT."
+  },
+  {
+    "id": "tm392",
+    "question": "Theo BC TM ĐT trở ngại đối với ứng dụng của TMĐT của doanh nghiệp Việt Nam năm 2010 là.",
+    "options": [
+      "An ninh mạng chưa đảm bảo",
+      "Nhận thức của người dân về TMĐT thấp",
+      "Môi trường xã hội và tập quán kinh doanh",
+      "Hệ thống thanh toán điện tử chưa hoàn thiện"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo Báo cáo TMĐT Việt Nam năm 2010, trở ngại lớn nhất đối với ứng dụng TMĐT của doanh nghiệp Việt Nam là môi trường xã hội và tập quán kinh doanh."
+  },
+  {
+    "id": "tm393",
+    "question": "Chỉ ra hoạt động chưa hoàn hảo trong TMĐT",
+    "options": [
+      "Hợp đồng",
+      "Chào hàng",
+      "Hỏi hàng",
+      "Xác nhận"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Trong các khâu giao dịch TMĐT, hoạt động ký kết và thực hiện hợp đồng vẫn chưa hoàn hảo do tính phức tạp về điều khoản và pháp lý."
+  },
+  {
+    "id": "tm394",
+    "question": "Chỉ ra yếu tố không phải hạn chế của TMĐT",
+    "options": [
+      "Sự thống nhất về phần cứng, phần mềm",
+      "Vấn đề an toàn",
+      "Văn hoá của những người sử dụng Internet",
+      "Thói quen mua sắm truyền thống"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Sự thống nhất về phần cứng, phần mềm là điều kiện thuận lợi, không phải hạn chế (ngược lại, sự thiếu chuẩn hóa mới là hạn chế của TMĐT)."
+  },
+  {
+    "id": "tm395",
+    "question": "Theo dữ liệu dựa trên một cuộc khảo sát của Nielsen năm 2010 của hơn 27.000 người sử dụng Internet từ Bắc Mỹ, Nam Mỹ, Châu Á Thái Bình Dương, Châu Âu và Trung Đông thì mặt hàng được mua nhiều nhất trên Internet là",
+    "options": [
+      "Quần áo",
+      "Vé máy bay",
+      "Sách",
+      "Đồ điện tử"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo khảo sát toàn cầu năm 2010 của Nielsen trên hơn 27.000 người dùng Internet, Sách là mặt hàng được mua trực tuyến nhiều nhất."
+  },
+  {
+    "id": "tm396",
+    "question": "Chỉ ra thứ tự đúng của quá trình mặc cả, giao dịch trên mạng",
+    "options": [
+      "Tìm kiếm, lựa chọn, thương lượng, tiếp tục lựa chọn, thương lượng, hoàn thành giao dịch",
+      "Tìm kiếm, lựa chọn, thương lượng, hoàn thành giao dịch",
+      "Tìm kiếm, thương lượng, lựa chọn, tiếp tục lựa chọn và thương lượng",
+      "Tìm kiếm, thương lượng, lựa chọn, hoàn thành giao dịch"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Quy trình mặc cả, giao dịch trên mạng diễn ra lặp lại bước lựa chọn – thương lượng: Tìm kiếm → lựa chọn → thương lượng → tiếp tục lựa chọn → thương lượng → hoàn thành giao dịch."
+  },
+  {
+    "id": "tm397",
+    "question": "Cách gọi nào KHÔNG đúng bản chất thương mại điện tử:",
+    "options": [
+      "Cyber trade (Thương mại điều khiển học)",
+      "Tất cả các phương án đều đúng",
+      "Electronic Business (Kinh doanh điện tử)",
+      "Online trade (Thương mại trực tuyến)"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo đáp án chuẩn ngân hàng đề NEU, phương án được chọn là 'Tất cả các phương án đều đúng'.",
+    "examNote": "Ngân hàng đề gốc NEU chấm phương án 'Tất cả các phương án đều đúng' (lưu ý phân biệt theo nghĩa rộng/hẹp giữa E-Commerce và E-Business)."
+  },
+  {
+    "id": "tm398",
+    "question": "Yếu tố nào tác động trực tiếp nhất đến sự phát triển Thương mại điện tử.",
+    "options": [
+      "Các chương trình đào tạo về Thương mại điện tử",
+      "Cơ sở pháp lý",
+      "Nhận thức của người dân",
+      "Chính sách phát triển Thương mại điện tử"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Cơ sở pháp lý (khung luật về giao dịch điện tử, chữ ký số, bảo vệ người tiêu dùng) là yếu tố tác động trực tiếp nhất đến sự phát triển TMĐT."
+  },
+  {
+    "id": "tm399",
+    "question": "Chính phủ điện tử KHÔNG gồm hoạt động nào dưới đây.",
+    "options": [
+      "Cung cấp các tiện ích cho mọi công dân",
+      "Cung cấp các mẫu form của nhà nước",
+      "Cung cấp cổng truy cập vào thông tin của Chính phủ",
+      "Bán hàng hoá và dịch vụ"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chính phủ điện tử cung cấp thông tin, biểu mẫu hành chính và tiện ích dịch vụ công cho công dân, không thực hiện hoạt động bán hàng hóa và dịch vụ thương mại."
+  },
+  {
+    "id": "tm400",
+    "question": "Theo báo cáo TMĐT năm 2010, lý do lớn nhất mà các hộ gia đình tại Hà Nội chưa tham gia mua hàng trực tuyến là:",
+    "options": [
+      "Chưa có cơ hội",
+      "Thích mua theo cách truyền thống",
+      "Chưa nghe nói đến",
+      "Không biết cách"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo Báo cáo TMĐT năm 2010, lý do lớn nhất khiến các hộ gia đình tại Hà Nội chưa mua hàng trực tuyến là thói quen thích mua sắm theo cách truyền thống."
+  },
+  {
+    "id": "tm401",
+    "question": "Hình thức ứng dụng thương mại điện tử cao nhất trên thế giới hiện nay là.",
+    "options": [
+      "Giao dịch, chia sẻ thông tin và phối hợp hoạt động với các bên liên quan",
+      "Chấp nhận và xử lý các đơn đặt hàng tự động",
+      "Xử lý các đơn đặt hàng và thanh toán qua mạng",
+      "Thực hiện các giao dịch và chia sẻ thông tin với các đối tác, nhà cung cấp và KH"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Mức độ ứng dụng TMĐT cao nhất hiện nay là tích hợp toàn diện: giao dịch, chia sẻ thông tin và phối hợp hoạt động trực tuyến với tất cả các bên liên quan."
+  },
+  {
+    "id": "tm402",
+    "question": "Chỉ ra yếu tố không phải là lợi ích của TMĐT:",
+    "options": [
+      "Tăng phúc lợi xã hội",
+      "Khách hàng có nhiều sự lựa chọn hơn",
+      "Khung pháp lý mới, hoàn chỉnh hơn",
+      "Tiếp cận nhiều thị trường mới hơn"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Khung pháp lý mới, hoàn chỉnh hơn là yêu cầu/điều kiện để phát triển TMĐT chứ không phải lợi ích tự thân do TMĐT tạo ra."
+  },
+  {
+    "id": "tm403",
+    "question": "Theo cách hiểu chung hiện nay, TMĐT là việc sử dụng…….để tiến hành các hoạt động thương mại",
+    "options": [
+      "Các phương tiện điện tử và mạng Internet",
+      "Các phương tiện điện tử",
+      "Internet",
+      "Các mạng"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo cách hiểu chung hiện nay, TMĐT là việc sử dụng các phương tiện điện tử và mạng Internet để tiến hành các hoạt động thương mại."
+  },
+  {
+    "id": "tm404",
+    "question": "Chỉ ra yếu tố KHÔNG phải là lợi ích của Thương mại điện tử.",
+    "options": [
+      "Dịch vụ khách hàng tốt hơn",
+      "Giao dịch an toàn hơn",
+      "Giảm chi phí, tăng lợi nhuận",
+      "Tăng thêm cơ hội kinh doanh"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Giao dịch trên mạng đối mặt nhiều rủi ro lừa đảo và tấn công mạng nên 'giao dịch an toàn hơn' KHÔNG phải lợi ích của TMĐT."
+  },
+  {
+    "id": "tm405",
+    "question": "Theo thống kê của internetworldstats, tính đến 31/12/2011, tỷ lệ người dùng Internet tại đâu là cao nhất?",
+    "options": [
+      "Châu Mỹ",
+      "Châu Phi",
+      "Châu Á",
+      "Châu Âu"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo thống kê của InternetWorldStats tính đến 31/12/2011, Châu Á là khu vực chiếm tỷ lệ người dùng Internet cao nhất thế giới (hơn 44%)."
+  },
+  {
+    "id": "tm406",
+    "question": "Thành phần nào KHÔNG trực tiếp tác động đến sự phát triển Thương mại điện tử",
+    "options": [
+      "Chuyên gia tin học",
+      "Dân chúng",
+      "Nhà kinh doanh thương mại điện tử",
+      "Người biết sử dụng Internet"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Dân chúng nói chung không trực tiếp tác động bằng các nhóm tham gia trực tiếp như chuyên gia tin học, nhà kinh doanh TMĐT và người biết dùng Internet."
+  },
+  {
+    "id": "tm407",
+    "question": "Chỉ ra yếu tố KHÔNG phải khó khăn khi tham gia thương mại điện tử",
+    "options": [
+      "Nhân lực: Đội ngũ chuyên gia kém cả về số lượng và chất lượng",
+      "Vốn: thiếu vốn đầu tư xây dựng hạ tầng viễn thông",
+      "Thương mại truyền thống chưa phát triển",
+      "Nhận thức quá “đơn giản” về thương mại điện tử"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Thương mại truyền thống chưa phát triển KHÔNG phải khó khăn trực tiếp khi tham gia TMĐT (các khó khăn cốt lõi là nhân lực, vốn hạ tầng viễn thông và nhận thức quá đơn giản)."
+  },
+  {
+    "id": "tm408",
+    "question": "Chỉ ra hạn chế của Thương mại điện tử",
+    "options": [
+      "Yêu cầu về hệ thống phần cứng, phần mềm, nối mạng",
+      "Khó mở rộng ra thị trường quốc tế",
+      "Liên kết với hệ thống thông tin của nhà cung cấp, nhà phân phối",
+      "Khả năng hoạt động liên tục 24/7"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Yêu cầu đầu tư hệ thống phần cứng, phần mềm và kết nối mạng là một hạn chế kỹ thuật của TMĐT."
+  },
+  {
+    "id": "tm409",
+    "question": "Chỉ ra loại hình giao dịch Thương mại điện tử chưa phổ biến hiện nay",
+    "options": [
+      "B2C",
+      "G2C",
+      "B2B",
+      "B2G"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "So với B2B, B2C hay B2G, mô hình G2C (Chính phủ – Công dân) được xem là loại hình giao dịch TMĐT chưa phổ biến rộng rãi bằng trong đề gốc."
+  },
+  {
+    "id": "tm410",
+    "question": "Chỉ ra lợi ích của Thương mại điện tử:",
+    "options": [
+      "Khách hàng mua hàng có thể yên tâm hơn về an ninh TMĐT",
+      "TMĐT và các công nghệ liên quan ngày càng phát triển mạnh",
+      "Khắc phục hạn chế về đường truyền",
+      "Mọi người có thể giao tiếp, giao dịch dễ dàng hơn"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Lợi ích rõ nét của TMĐT là giúp mọi người giao tiếp, trao đổi thông tin và tiến hành giao dịch dễ dàng, nhanh chóng hơn mọi lúc mọi nơi."
+  },
+  {
+    "id": "tm411",
+    "question": "Chỉ ra giải pháp KHÔNG có chung tính chất với các giải pháp còn lại.",
+    "options": [
+      "Đầu tư phát triển nguồn nhân lực cho thương mại điện tử",
+      "Đầu tư phát triển hệ thống thông tin cho các tổ chức, doanh nghiệp",
+      "Luật hoá vấn đề bảo mật thông tin cá nhân",
+      "Xây dựng lộ trình cụ thể ứng dụng thương mại điện tử cho doanh nghiệp XNK"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Luật hóa bảo mật thông tin cá nhân là giải pháp thuộc nhóm pháp lý (tầm vĩ mô Nhà nước), khác tính chất với 3 giải pháp triển khai/đầu tư hạ tầng – nhân lực – lộ trình."
+  },
+  {
+    "id": "tm412",
+    "question": "Ai có thể cấp chứng thư số hợp pháp?",
+    "options": [
+      "Bất kỳ ai có khóa riêng tư",
+      "Doanh nghiệp có phần mềm chữ ký số",
+      "Tổ chức cung cấp dịch vụ chứng thực chữ ký số (CA - Certification Authority)",
+      "Cá nhân tự tạo chứng thư số"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chỉ tổ chức cung cấp dịch vụ chứng thực chữ ký số (CA - Certification Authority) được cấp phép mới có thẩm quyền cấp chứng thư số hợp pháp."
+  },
+  {
+    "id": "tm413",
+    "question": "Rủi ro lớn nhất khi sử dụng chữ ký điện tử là gì?",
+    "options": [
+      "Không được chấp nhận trong giao dịch điện tử",
+      "Không thể lưu trữ lâu dài",
+      "Không thể xác minh người ký",
+      "Mất quyền kiểm soát khóa riêng tư"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Rủi ro lớn nhất khi dùng chữ ký điện tử là mất quyền kiểm soát khóa riêng tư (private key), dẫn đến nguy cơ bị người khác ký giả mạo."
+  },
+  {
+    "id": "tm414",
+    "question": "Hàm băm (Hash Function) có vai trò gì trong chữ ký số?",
+    "options": [
+      "Giúp mở khóa tài liệu đã ký",
+      "Tạo ra một mã đại diện duy nhất cho nội dung văn bản",
+      "Xác định địa chỉ IP của người ký",
+      "Mã hóa toàn bộ nội dung văn bản"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Hàm băm (Hash Function) chuyển đổi nội dung văn bản thành một chuỗi mã băm đại diện có độ dài cố định và duy nhất để kiểm tra toàn vẹn."
+  },
+  {
+    "id": "tm415",
+    "question": "Chữ ký điện tử thường được sử dụng trong lĩnh vực nào?",
+    "options": [
+      "Chính phủ điện tử",
+      "Thương mại điện tử",
+      "Dịch vụ ngân hàng trực tuyến",
+      "Tất cả các đáp án trên"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký điện tử được ứng dụng rộng rãi trong Chính phủ điện tử, ngân hàng trực tuyến và thương mại điện tử."
+  },
+  {
+    "id": "tm416",
+    "question": "Chữ ký số khác chữ ký điện tử ở điểm nào?",
+    "options": [
+      "Chữ ký số sử dụng mật mã khóa công khai",
+      "Chữ ký số không được pháp luật công nhận",
+      "Chữ ký số có thể thay đổi nội dung sau khi ký",
+      "Chữ ký số không thể xác thực người ký"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký số là một dạng đặc biệt của chữ ký điện tử, hoạt động dựa trên hệ mật mã khóa công khai (mã hóa bất đối xứng)."
+  },
+  {
+    "id": "tm417",
+    "question": "Loại chữ ký điện tử nào có giá trị pháp lý cao nhất?",
+    "options": [
+      "Chữ ký quét từ giấy",
+      "Chữ ký hình ảnh",
+      "Chữ ký số",
+      "Chữ ký bằng mật khẩu"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Trong các loại chữ ký điện tử, chữ ký số (có chứng thư số do CA cấp) có mức độ bảo mật và giá trị pháp lý cao nhất."
+  },
+  {
+    "id": "tm418",
+    "question": "Điều gì xảy ra nếu khóa riêng tư của chữ ký điện tử bị mất?",
+    "options": [
+      "Người ký cần thu hồi chứng thư số cũ và đăng ký lại",
+      "Chữ ký điện tử vẫn hợp lệ",
+      "Không có ảnh hưởng gì",
+      "Người ký có thể cấp lại khóa riêng tư cũ"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Khi mất khóa riêng tư, người ký phải lập tức yêu cầu CA thu hồi chứng thư số cũ và đăng ký cấp cặp khóa/chứng thư số mới."
+  },
+  {
+    "id": "tm419",
+    "question": "Biện pháp nào giúp bảo vệ chữ ký điện tử khỏi bị đánh cắp?",
+    "options": [
+      "Sử dụng chứng thư số",
+      "Sử dụng phần mềm chống virus",
+      "Giữ bí mật khóa riêng tư",
+      "Tất cả các đáp án trên"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Để bảo vệ chữ ký điện tử cần kết hợp giữ bí mật khóa riêng tư, dùng chứng thư số hợp lệ và cài phần mềm chống virus."
+  },
+  {
+    "id": "tm420",
+    "question": "Nếu chữ ký số không hợp lệ khi kiểm tra, bạn nên làm gì?",
+    "options": [
+      "Ký lại tài liệu bằng chữ ký tay",
+      "Chia sẻ với nhiều người để kiểm tra",
+      "Liên hệ với tổ chức cấp chứng thư số để xác minh",
+      "Cứ sử dụng vì lỗi nhỏ không quan trọng"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Khi kiểm tra thấy chữ ký số không hợp lệ, cần liên hệ với tổ chức cấp chứng thư số (CA) để xác minh tình trạng chứng thư và danh tính."
+  },
+  {
+    "id": "tm421",
+    "question": "Chữ ký số có thể được sử dụng để ký những loại tài liệu nào?",
+    "options": [
+      "Hợp đồng điện tử",
+      "Email quan trọng",
+      "Hóa đơn điện tử",
+      "Tất cả các đáp án trên"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký số có thể dùng để ký hợp đồng điện tử, hóa đơn điện tử, tờ khai thuế và các email quan trọng."
+  },
+  {
+    "id": "tm422",
+    "question": "Cơ quan nào tại Việt Nam chịu trách nhiệm quản lý chữ ký điện tử?",
+    "options": [
+      "Bộ Khoa học và Công nghệ",
+      "Ngân hàng Nhà nước Việt Nam",
+      "Bộ Công an",
+      "Bộ Thông tin và Truyền thông"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Tại Việt Nam, Bộ Thông tin và Truyền thông là cơ quan quản lý nhà nước về chữ ký điện tử và dịch vụ chứng thực chữ ký số."
+  },
+  {
+    "id": "tm423",
+    "question": "Chữ ký điện tử thường sử dụng thuật toán mã hóa nào?",
+    "options": [
+      "RSA",
+      "MD5",
+      "AES",
+      "DES"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "RSA là thuật toán mã hóa bất đối xứng phổ biến nhất dùng trong tạo và xác thực chữ ký điện tử/chữ ký số (AES, DES là đối xứng; MD5 là hàm băm)."
+  },
+  {
+    "id": "tm424",
+    "question": "Một chữ ký số hợp lệ cần đáp ứng điều kiện nào?",
+    "options": [
+      "Được tạo bằng khóa riêng tư hợp lệ",
+      "Không bị sửa đổi sau khi ký",
+      "Có thể xác thực bằng chứng thư số",
+      "Tất cả các đáp án trên"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký số hợp lệ phải được tạo bằng khóa riêng tư hợp lệ, xác thực được bằng chứng thư số và dữ liệu không bị sửa đổi sau khi ký."
+  },
+  {
+    "id": "tm425",
+    "question": "SHA-256 là thuật toán dùng để làm gì trong chữ ký số?",
+    "options": [
+      "Giải mã nội dung chữ ký",
+      "Mã hóa dữ liệu",
+      "Sinh giá trị băm của văn bản",
+      "Xác định địa chỉ email người gửi"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "SHA-256 thuộc họ hàm băm mật mã SHA-2, dùng để sinh giá trị băm dài 256 bit đại diện cho toàn bộ văn bản trước khi ký số."
+  },
+  {
+    "id": "tm426",
+    "question": "Nếu khóa riêng tư của chữ ký số bị đánh cắp, điều gì sẽ xảy ra?",
+    "options": [
+      "Chữ ký số vẫn hợp lệ",
+      "Chứng thư số tự động hủy",
+      "Không có ảnh hưởng gì",
+      "Người khác có thể ký giả mạo"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Nếu khóa riêng tư bị đánh cắp, kẻ gian có thể dùng khóa đó để ký giả mạo danh nghĩa chủ sở hữu cho đến khi chứng thư số bị thu hồi."
+  },
+  {
+    "id": "tm427",
+    "question": "Chữ ký điện tử là gì?",
+    "options": [
+      "Một mã QR dùng để xác minh danh tính",
+      "Một kỹ thuật mã hóa tệp tin",
+      "Một hình thức chữ ký viết tay được số hóa",
+      "Một dạng dữ liệu điện tử gắn với văn bản để xác thực"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký điện tử là dữ liệu điện tử gắn liền hoặc kết hợp lô-gic với thông điệp dữ liệu nhằm xác nhận người ký và sự chấp thuận nội dung."
+  },
+  {
+    "id": "tm428",
+    "question": "Chữ ký điện tử có thể bị giả mạo không?",
+    "options": [
+      "Có, nếu khóa riêng tư bị đánh cắp",
+      "Không, vì chỉ có người ký mới có thể tạo chữ ký",
+      "Có, nhưng chỉ trong trường hợp dùng RSA",
+      "Không, vì nó hoàn toàn an toàn"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký điện tử vẫn có thể bị giả mạo nếu người dùng làm lộ hoặc bị đánh cắp khóa riêng tư."
+  },
+  {
+    "id": "tm429",
+    "question": "Chữ ký số giúp đảm bảo điều gì trong giao dịch điện tử?",
+    "options": [
+      "Tăng tốc độ truyền tải dữ liệu",
+      "Bảo mật, xác thực và tính toàn vẹn của dữ liệu",
+      "Thay thế hoàn toàn mật khẩu",
+      "Giảm kích thước tệp tin"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký số đảm bảo tính xác thực nguồn gốc (không thể chối bỏ), tính bảo mật và tính toàn vẹn của dữ liệu điện tử."
+  },
+  {
+    "id": "tm430",
+    "question": "Tại Việt Nam, chữ ký số có giá trị pháp lý không?",
+    "options": [
+      "Chỉ có giá trị trong giao dịch cá nhân",
+      "Có, nếu được cấp bởi tổ chức cung cấp dịch vụ chứng thực chữ ký số",
+      "Chỉ được chấp nhận trong một số ngành nhất định",
+      "Không, vì nó không có xác thực"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Tại Việt Nam, chữ ký số có đầy đủ giá trị pháp lý tương đương chữ ký tay/con dấu nếu được cấp bởi tổ chức CA hợp pháp và đáp ứng điều kiện luật định."
+  },
+  {
+    "id": "tm431",
+    "question": "Cách bảo vệ khóa riêng tư tốt nhất là gì?",
+    "options": [
+      "Lưu trên máy tính cá nhân",
+      "Chia sẻ với đồng nghiệp để dự phòng",
+      "Lưu trên thiết bị bảo mật như USB Token hoặc HSM",
+      "Ghi vào sổ tay cá nhân"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Cách an toàn nhất để bảo vệ khóa riêng tư là lưu trữ trong thiết bị phần cứng chuyên dụng như USB Token hoặc HSM."
+  },
+  {
+    "id": "tm432",
+    "question": "Chữ ký số hoạt động dựa trên loại mã hóa nào?",
+    "options": [
+      "Mã hóa XOR",
+      "Mã hóa đối xứng",
+      "Mã hóa một chiều",
+      "Mã hóa bất đối xứng"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký số dựa trên mật mã bất đối xứng (mã hóa khóa công khai): ký bằng khóa riêng tư, xác minh bằng khóa công khai."
+  },
+  {
+    "id": "tm433",
+    "question": "Một cách phổ biến để lưu trữ khóa riêng tư an toàn là gì?",
+    "options": [
+      "Lưu trên USB Token hoặc HSM (Hardware Security Module)",
+      "Lưu trên điện thoại cá nhân",
+      "Gửi qua email cho bản thân",
+      "Ghi vào sổ tay"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "USB Token hoặc HSM (Hardware Security Module) là phương tiện phần cứng chuẩn giúp khóa riêng tư không thể bị sao chép ra ngoài."
+  },
+  {
+    "id": "tm434",
+    "question": "Nguy cơ lớn nhất khi sử dụng chữ ký số là gì?",
+    "options": [
+      "Mất quyền kiểm soát khóa riêng tư",
+      "Không thể lưu trữ lâu dài",
+      "Không được pháp luật công nhận",
+      "Không thể xác minh danh tính người ký"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Nguy cơ lớn nhất khi dùng chữ ký số là mất quyền kiểm soát khóa riêng tư (bị lộ, mất thiết bị lưu khóa)."
+  },
+  {
+    "id": "tm435",
+    "question": "Mã băm của văn bản khi sử dụng thuật toán SHA-256 có độ dài bao nhiêu bit?",
+    "options": [
+      "256 bit",
+      "512 bit",
+      "128 bit",
+      "1024 bit"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Thuật toán băm SHA-256 luôn tạo ra chuỗi giá trị băm (hash digest) có độ dài cố định 256 bit (64 ký tự hex)."
+  },
+  {
+    "id": "tm436",
+    "question": "Trong giao dịch điện tử, chữ ký điện tử có giá trị pháp lý khi nào?",
+    "options": [
+      "Khi được tạo bằng phần mềm bất kỳ",
+      "Khi có chứng thực bởi tổ chức cung cấp dịch vụ chứng thực chữ ký số",
+      "Khi có chữ ký tay kèm theo",
+      "Khi được gửi qua email"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký điện tử/chữ ký số có giá trị pháp lý an toàn khi được chứng thực bởi tổ chức cung cấp dịch vụ chứng thực chữ ký số (CA) hợp pháp."
+  },
+  {
+    "id": "tm437",
+    "question": "Chữ ký số được sử dụng trong lĩnh vực nào?",
+    "options": [
+      "Hóa đơn điện tử",
+      "Hợp đồng điện tử",
+      "Giao dịch ngân hàng trực tuyến",
+      "Tất cả các đáp án trên"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký số được dùng phổ biến trong hóa đơn điện tử, hợp đồng điện tử và các giao dịch ngân hàng trực tuyến."
+  },
+  {
+    "id": "tm438",
+    "question": "Cơ quan nào tại Việt Nam chịu trách nhiệm quản lý chữ ký số?",
+    "options": [
+      "Bộ Công an",
+      "Bộ Khoa học và Công nghệ",
+      "Bộ Thông tin và Truyền thông",
+      "Ngân hàng Nhà nước"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Bộ Thông tin và Truyền thông là cơ quan quản lý nhà nước đối với hoạt động chứng thực chữ ký số tại Việt Nam."
+  },
+  {
+    "id": "tm439",
+    "question": "Thuật toán mã hóa phổ biến dùng trong chữ ký số là gì?",
+    "options": [
+      "DES",
+      "RSA",
+      "MD5",
+      "AES"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "RSA là thuật toán mật mã khóa công khai tiêu chuẩn dùng phổ biến nhất trong chữ ký số."
+  },
+  {
+    "id": "tm440",
+    "question": "Chữ ký số được tạo bằng cách nào?",
+    "options": [
+      "Mã hóa nội dung bằng khóa riêng tư",
+      "Sử dụng mật khẩu cá nhân",
+      "Mã hóa nội dung bằng khóa công khai",
+      "Sử dụng mã PIN"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký số được tạo ra bằng cách dùng khóa riêng tư của người ký để mã hóa (giá trị băm của) nội dung văn bản."
+  },
+  {
+    "id": "tm441",
+    "question": "Điều gì giúp phát hiện chữ ký số bị giả mạo?",
+    "options": [
+      "So sánh với chữ ký viết tay",
+      "Kiểm tra bằng phần mềm quét virus",
+      "Kiểm tra tính toàn vẹn của dữ liệu",
+      "Xác minh qua cuộc gọi điện thoại"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Kiểm tra tính toàn vẹn của dữ liệu (so sánh mã băm giải mã từ chữ ký bằng khóa công khai với mã băm tính lại từ văn bản) giúp phát hiện giả mạo/chỉnh sửa."
+  },
+  {
+    "id": "tm442",
+    "question": "Chữ ký điện tử có thể được sử dụng để ký loại tài liệu nào?",
+    "options": [
+      "Hóa đơn điện tử",
+      "Email",
+      "Hợp đồng thương mại",
+      "Tất cả các đáp án trên"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký điện tử có thể ký trên hóa đơn điện tử, hợp đồng thương mại điện tử và email giao dịch."
+  },
+  {
+    "id": "tm443",
+    "question": "Chữ ký điện tử hoạt động dựa trên mô hình mã hóa nào?",
+    "options": [
+      "Nén dữ liệu",
+      "Mã hóa đối xứng",
+      "Mã hóa bất đối xứng",
+      "Mã hóa một chiều"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký điện tử/chữ ký số hoạt động dựa trên mô hình mã hóa bất đối xứng (sử dụng cặp khóa công khai – bí mật)."
+  },
+  {
+    "id": "tm444",
+    "question": "Hàm băm (Hash Function) đóng vai trò gì trong chữ ký điện tử?",
+    "options": [
+      "Mở khóa tài liệu được ký",
+      "Tạo ra một giá trị duy nhất đại diện cho dữ liệu",
+      "Mã hóa toàn bộ nội dung văn bản",
+      "Xác định địa chỉ IP của người ký"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Hàm băm (Hash Function) tạo ra một giá trị đại diện duy nhất (dấu vân tay số) cho dữ liệu; chỉ cần đổi 1 ký tự mã băm sẽ thay đổi hoàn toàn."
+  },
+  {
+    "id": "tm445",
+    "question": "Cặp khóa trong chữ ký số bao gồm những gì?",
+    "options": [
+      "Khóa công khai và khóa riêng tư",
+      "Mật khẩu và mã PIN",
+      "Khóa bảo mật và mật khẩu",
+      "Mã QR và mã vạch"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Mỗi chủ thể chữ ký số sở hữu một cặp khóa liên kết toán học gồm khóa công khai (Public Key) và khóa riêng tư (Private Key)."
+  },
+  {
+    "id": "tm446",
+    "question": "Chữ ký số là gì?",
+    "options": [
+      "Một tập hợp dữ liệu dùng để xác thực danh tính điện tử",
+      "Một dạng chữ ký viết tay được số hóa",
+      "Một mã QR để quét danh tính",
+      "Một tệp hình ảnh chữ ký"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký số là tập hợp dữ liệu mật mã dùng để xác thực danh tính người ký và tính toàn vẹn của thông điệp điện tử."
+  },
+  {
+    "id": "tm447",
+    "question": "Yếu tố nào không phải là đặc điểm của chữ ký điện tử?",
+    "options": [
+      "Không thể giả mạo",
+      "Được tạo bằng thuật toán mã hóa",
+      "Có thể bị thay đổi sau khi ký mà không ai phát hiện",
+      "Có thể xác minh danh tính người ký"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký điện tử/số phát hiện ngay lập tức mọi sửa đổi sau khi ký, nên 'có thể bị thay đổi sau khi ký mà không ai phát hiện' là SAI."
+  },
+  {
+    "id": "tm448",
+    "question": "Chứng thư số (Digital Certificate) có tác dụng gì?",
+    "options": [
+      "Mã hóa nội dung văn bản",
+      "Xác thực danh tính của người ký",
+      "Giảm thời gian ký số",
+      "Nén tài liệu đã ký"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chứng thư số (Digital Certificate) do CA cấp giống như 'CCCD số', dùng để xác thực danh tính người ký gắn với khóa công khai tương ứng."
+  },
+  {
+    "id": "tm449",
+    "question": "Chữ ký điện tử giúp đảm bảo điều gì?",
+    "options": [
+      "Tăng tốc độ truyền tải dữ liệu",
+      "Tính bảo mật và xác thực của dữ liệu",
+      "Giảm dung lượng tệp tin",
+      "Thay thế hoàn toàn mật khẩu"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chữ ký điện tử đảm bảo tính bảo mật, xác thực danh tính người gửi và sự chấp thuận đối với nội dung dữ liệu."
+  },
+  {
+    "id": "tm450",
+    "question": "Trong mô hình AIDA, giai đoạn \"Action\" (Hành động) trên website thương mại điện tử tập trung tối ưu hóa yếu tố nào để tăng tỷ lệ chuyển đổi?",
+    "options": [
+      "Tăng thời gian chờ xử lý trang web",
+      "Yêu cầu khách hàng trả lời bài khảo sát 100 câu hỏi",
+      "Đăng tải thêm nhiều bài viết lịch sử thành lập công ty",
+      "Thiết kế nút \"Mua hàng / Thanh toán\" rõ ràng, quy trình đặt hàng và thanh toán đơn giản, nhanh chóng"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Giai đoạn Action (Hành động) trong mô hình AIDA tập trung tối ưu nút kêu gọi hành động (CTA) và quy trình đặt hàng – thanh toán đơn giản để chốt đơn."
+  },
+  {
+    "id": "tm451",
+    "question": "Vì sao việc áp dụng chiến lược định giá phân biệt theo khu vực địa lý (Geographic Price Discrimination) trên Internet gặp nhiều rào cản lớn?",
+    "options": [
+      "Do tính minh bạch thông tin trên Internet cao, người tiêu dùng dễ dàng tra cứu, so sánh giá giữa các khu vực và phát hiện sự chênh lệch",
+      "Do chi phí lưu kho trên Internet bằng không",
+      "Do tất cả các quốc gia đều sử dụng chung một loại tiền tệ",
+      "Do pháp luật quốc tế cấm doanh nghiệp niêm yết giá bán"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Tính minh bạch thông tin rất cao trên Internet giúp người dùng dễ dàng tra cứu, so sánh giá giữa các khu vực và phát hiện định giá phân biệt địa lý."
+  },
+  {
+    "id": "tm452",
+    "question": "Yếu tố \"Convenience\" (Sự tiện lợi - C3) trong mô hình 4C tập trung giải quyết vấn đề gì nhằm thay thế cho chữ P \"Place\" (Địa điểm / Phân phối)?",
+    "options": [
+      "Tăng giá bán sản phẩm để nâng cao hình ảnh thương hiệu",
+      "Tạo sự thuận tiện tối đa cho khách hàng trong việc tìm kiếm thông tin, mua sắm và nhận hàng mọi lúc mọi nơi",
+      "Tăng số lượng cửa hàng đại lý vật lý tại các trung tâm thương mại lớn",
+      "Bắt buộc khách hàng phải đến trực tiếp trụ sở doanh nghiệp để thanh toán"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Convenience (Sự tiện lợi) thay thế cho Place trong 4P, nhấn mạnh sự thuận tiện tối đa khi tìm kiếm, đặt mua và nhận hàng mọi lúc mọi nơi."
+  },
+  {
+    "id": "tm453",
+    "question": "Yếu tố \"Connection\" (Sự kết nối) trong mô hình 7C của website thương mại điện tử phản ánh điều gì?",
+    "options": [
+      "Số lượng nhân viên trực tổng đài tư vấn khách hàng",
+      "Mức độ liên kết giữa website với các trang web, nền tảng đối tác bên ngoài thông qua các đường dẫn (links)",
+      "Băng thông đường truyền kết nối Internet của máy chủ doanh nghiệp",
+      "Quy mô kho bãi chứa hàng hóa hữu hình"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Connection trong mô hình 7C phản ánh mức độ liên kết giữa website với các trang web và nền tảng đối tác bên ngoài thông qua đường dẫn (links)."
+  },
+  {
+    "id": "tm454",
+    "question": "Trong sự chuyển dịch từ mô hình 4P (truyền thống) sang mô hình 4C (E-Marketing), yếu tố \"Product\" (Sản phẩm) được thay thế bằng góc nhìn nào từ phía khách hàng?",
+    "options": [
+      "Cost to the Customer (Chi phí của khách hàng)",
+      "Customer Needs and Wants (Nhu cầu và mong muốn của khách hàng)",
+      "Communication (Sự giao tiếp, truyền thông)",
+      "Convenience (Sự tiện lợi)"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Khi chuyển từ 4P sang 4C, Product (Sản phẩm) được thay bằng Customer Needs and Wants (Nhu cầu và mong muốn của khách hàng)."
+  },
+  {
+    "id": "tm455",
+    "question": "Khi phân loại khách hàng trực tuyến thành hai nhóm \"Seekers\" (Người tìm hiểu) và \"Buyers\" (Người mua hàng), nhóm \"Seekers\" có nhu cầu cốt lõi nào khi vào website?",
+    "options": [
+      "Thu thập, so sánh thông tin sản phẩm, tính năng và đánh giá trước khi đưa ra quyết định mua",
+      "Tìm kiếm thông tin tuyển dụng của công ty",
+      "Yêu cầu doanh nghiệp giao hàng ngay lập tức trong 1 giờ",
+      "Đã quyết định mua và chỉ cần nút thanh toán nhanh"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Nhóm Seekers (Người tìm hiểu) truy cập web chủ yếu để thu thập, so sánh thông tin, tính năng và đánh giá sản phẩm trước khi quyết định mua."
+  },
+  {
+    "id": "tm456",
+    "question": "Khách hàng truy cập website thuộc nhóm \"Surfers\" (Thích tìm kiếm) theo McKinsey thường có hành vi ứng xử như thế nào?",
+    "options": [
+      "Chỉ vào web khi có mã giảm giá đặc biệt",
+      "Thích khám phá các trang web có nội dung phong phú, cập nhật thiết kế mới và tìm kiếm nhiều nguồn thông tin",
+      "Quyết định mua hàng ngay trong vòng 30 giây đầu tiên",
+      "Không bao giờ nhấp vào các đường liên kết quảng cáo"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo McKinsey, nhóm Surfers (Thích tìm kiếm) ưa khám phá website có nội dung phong phú, thiết kế mới mẻ và tìm kiếm đa nguồn thông tin."
+  },
+  {
+    "id": "tm457",
+    "question": "Mô hình tính chi phí quảng cáo CPA (Cost Per Action) được áp dụng khi người dùng thực hiện hành động cụ thể nào sau đây?",
+    "options": [
+      "Thực hiện một hành động mục tiêu được xác định trước như điền biểu mẫu đăng ký, tải ứng dụng hoặc hoàn tất mua hàng",
+      "Tắt trình duyệt web mà không xem sản phẩm",
+      "Chỉ cần nhìn thấy hình ảnh banner quảng cáo trên trang báo",
+      "Di chuyển con trỏ chuột qua hình ảnh sản phẩm"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "CPA (Cost Per Action) chỉ tính phí quảng cáo khi người dùng hoàn tất một hành động mục tiêu xác định trước (đăng ký form, tải app, mua hàng)."
+  },
+  {
+    "id": "tm458",
+    "question": "Cơ chế \"Opt-out\" trong Email Marketing mang lại quyền hạn nào cho người nhận thư quảng cáo?",
+    "options": [
+      "Cho phép người nhận chỉnh sửa nội dung bài viết của doanh nghiệp",
+      "Cho phép người nhận gửi thông báo hủy đăng ký, từ chối tiếp tục nhận các email quảng cáo tiếp theo",
+      "Cho phép người nhận yêu cầu doanh nghiệp tặng quà miễn phí",
+      "Cho phép người nhận chia sẻ mật khẩu email cho bên thứ ba"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Cơ chế Opt-out trong Email Marketing cho phép người nhận chủ động hủy đăng ký (unsubscribe), từ chối nhận tiếp email quảng cáo."
+  },
+  {
+    "id": "tm459",
+    "question": "Nhóm khách hàng nào theo phân loại của McKinsey & Company chỉ chiếm tỷ lệ nhỏ trong tổng số người dùng Internet nhưng lại chiếm thị phần áp đảo tại các sàn đấu giá trực tuyến như eBay?",
+    "options": [
+      "Surfers (Thích tìm kiếm)",
+      "Bargainers (Thích mặc cả)",
+      "Routiners (Thích thói quen)",
+      "Connectors (Thích hòa đồng)"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo phân loại McKinsey, nhóm Bargainers (Thích mặc cả) tuy chiếm tỷ lệ nhỏ nhưng chiếm thị phần áp đảo trên các sàn đấu giá như eBay."
+  },
+  {
+    "id": "tm460",
+    "question": "Dịch vụ \"Cơ hội kinh doanh điện tử\" (Electronic Trade Opportunity - ETO) gắn liền với hệ thống hỗ trợ xúc tiến thương mại quốc tế nào do LHQ (UNCTAD) khởi xướng?",
+    "options": [
+      "Các ngân hàng thương mại cổ phần",
+      "Mạng lưới bưu cục chuyển phát nhanh",
+      "Hệ thống các \"Tâm điểm thương mại\" (Trade Point)",
+      "Các hiệp hội người tiêu dùng địa phương"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Dịch vụ Cơ hội kinh doanh điện tử (ETO) gắn liền với mạng lưới Tâm điểm thương mại (Trade Point) do UNCTAD (LHQ) khởi xướng."
+  },
+  {
+    "id": "tm461",
+    "question": "Hiện tượng \"Loại bỏ trung gian\" (Disintermediation) trong kênh phân phối điện tử diễn ra khi nào?",
+    "options": [
+      "Doanh nghiệp đóng cửa toàn bộ website bán hàng trực tuyến",
+      "Doanh nghiệp sản xuất bán hàng trực tiếp tới người tiêu dùng cuối cùng qua mạng, bỏ qua các đại lý bán buôn, bán lẻ truyền thống",
+      "Cơ quan nhà nước thu hồi giấy phép kinh doanh của nhà sản xuất",
+      "Doanh nghiệp tuyển thêm nhiều đại lý trung gian phân phối mặt hàng"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Disintermediation (Loại bỏ/phi trung gian hóa) xảy ra khi nhà sản xuất bán thẳng tới người tiêu dùng cuối qua mạng, bỏ qua đại lý bán buôn/bán lẻ."
+  },
+  {
+    "id": "tm462",
+    "question": "Mô hình 7C dùng để đánh giá thiết kế và chức năng của website thương mại điện tử do Rayport và Jaworski đề xuất bao gồm những yếu tố nào?",
+    "options": [
+      "Product, Price, Place, Promotion, People, Process, Physical Evidence",
+      "Context, Content, Community, Customization, Communication, Connection, Commerce",
+      "Cost, Customer, Convenience, Communication, Control, Channel, Content",
+      "Capital, Capacity, Company, Customer, Competitor, Climate, Change"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Mô hình 7C của Rayport & Jaworski gồm: Context, Content, Community, Customization, Communication, Connection và Commerce."
+  },
+  {
+    "id": "tm463",
+    "question": "Trong mô hình 4C, chữ C thứ tư \"Communication\" (Sự truyền thông, giao tiếp) khác biệt như thế nào so với \"Promotion\" (Xúc tiến) trong 4P?",
+    "options": [
+      "Communication cấm doanh nghiệp sử dụng các hình thức quảng cáo trả phí",
+      "Communication chỉ thực hiện truyền thông một chiều từ doanh nghiệp tới công chúng",
+      "Communication nhấn mạnh sự đối thoại hai chiều, tương tác và xây dựng mối quan hệ lâu dài với khách hàng",
+      "Communication chỉ áp dụng cho các sản phẩm dịch vụ phi thương mại"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Khác với Promotion (truyền thông một chiều) trong 4P, Communication trong 4C nhấn mạnh đối thoại hai chiều, tương tác và xây dựng quan hệ lâu dài."
+  },
+  {
+    "id": "tm464",
+    "question": "Trong mô hình AIDA áp dụng thiết kế website TMĐT, giai đoạn \"Attention\" (Gây sự chú ý) thường được giải quyết bằng giải pháp kỹ thuật/thiết kế nào?",
+    "options": [
+      "Nút hủy đơn hàng đặt ở góc ẩn",
+      "Giao diện thiết kế đồ họa ấn tượng, banner hình ảnh nổi bật, tiêu đề thu hút ngay tại trang chủ",
+      "Quy trình điền thông tin thẻ ngân hàng phức tạp",
+      "Bảng điều khoản pháp lý dài 50 trang"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Giai đoạn Attention (Gây chú ý) trong AIDA được giải quyết bằng giao diện đồ họa ấn tượng, banner nổi bật và tiêu đề thu hút ngay trang chủ."
+  },
+  {
+    "id": "tm465",
+    "question": "Chiến lược \"Định giá động\" (Dynamic Pricing) trong thương mại điện tử cho phép doanh nghiệp thực hiện điều gì?",
+    "options": [
+      "Chỉ cho phép thanh toán bằng tiền mặt khi nhận hàng",
+      "Tự động điều chỉnh linh hoạt giá bán sản phẩm theo thời gian thực dựa trên mức độ cầu, tồn kho, thời điểm và dữ liệu hành vi người mua",
+      "Bắt buộc bán dưới giá vốn cho tất cả mọi khách hàng",
+      "Cố định một mức giá duy nhất trong suốt 10 năm"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Định giá động (Dynamic Pricing) cho phép tự động điều chỉnh giá bán theo thời gian thực dựa trên cung cầu, tồn kho, thời điểm và hành vi khách hàng."
+  },
+  {
+    "id": "tm466",
+    "question": "Trong mô hình 7C, yếu tố \"Community\" (Cộng đồng) trên website thương mại điện tử được thể hiện thông qua tính năng nào?",
+    "options": [
+      "Khả năng tích hợp cổng thanh toán trực tuyến qua ngân hàng",
+      "Cho phép người dùng trao đổi, bình luận, chia sẻ đánh giá và tương tác với nhau",
+      "Tốc độ tải trang web dưới 3 giây",
+      "Việc niêm yết công khai giấy phép đăng ký kinh doanh của doanh nghiệp"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Community (Cộng đồng) trong mô hình 7C thể hiện qua tính năng cho phép người dùng trao đổi, bình luận, đánh giá và tương tác với nhau."
+  },
+  {
+    "id": "tm467",
+    "question": "Mô hình tính chi phí quảng cáo CPC (Cost Per Click) trong E-Marketing nghĩa là doanh nghiệp quảng cáo chỉ phải trả tiền khi nào?",
+    "options": [
+      "Mỗi khi người dùng thực sự nhấp chuột vào liên kết quảng cáo",
+      "Mỗi khi doanh nghiệp đăng bài viết mới lên website",
+      "Mỗi khi người dùng hoàn tất việc thanh toán đơn hàng",
+      "Mỗi khi quảng cáo xuất hiện 1.000 lần trên màn hình người dùng"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "CPC (Cost Per Click) nghĩa là nhà quảng cáo chỉ trả tiền mỗi khi có người dùng thực sự nhấp chuột vào liên kết quảng cáo."
+  },
+  {
+    "id": "tm468",
+    "question": "Theo nghiên cứu phân đoạn thị trường của McKinsey & Company về hành vi người dùng Internet, nhóm khách hàng \"Simplifiers\" (Thích sự tiện lợi) có đặc điểm nổi bật nào?",
+    "options": [
+      "Chỉ truy cập mạng để tham gia các phiên đấu giá trực tuyến",
+      "Dành nhiều thời gian để lướt web tìm kiếm trải nghiệm mới",
+      "Ưa thích sự đơn giản, nhanh chóng, đề cao sự tiện lợi trong mua sắm và không muốn tốn thời gian",
+      "Thường xuyên chia sẻ thông tin cá nhân trên các diễn đàn cộng đồng"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo McKinsey, nhóm Simplifiers (Thích sự tiện lợi) chuộng sự đơn giản, nhanh chóng, thuận tiện trong mua sắm và không muốn tốn thời gian."
+  },
+  {
+    "id": "tm469",
+    "question": "Điểm khác biệt bản chất lớn nhất giữa Marketing điện tử và Marketing truyền thống nằm ở yếu tố nào?",
+    "options": [
+      "Khả năng thay thế hoàn toàn nhu cầu tiêu dùng sản phẩm hữu hình của xã hội",
+      "Môi trường hoạt động trên không gian mạng số hóa và khả năng tương tác hai chiều thời gian thực với khách hàng",
+      "Yêu cầu doanh nghiệp không cần sử dụng nguồn lực tài chính khi tiếp thị",
+      "Việc cắt giảm 100% chi phí sản xuất sản phẩm"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Điểm khác biệt bản chất nhất của E-Marketing so với Marketing truyền thống là môi trường không gian mạng số hóa và khả năng tương tác hai chiều thời gian thực."
+  },
+  {
+    "id": "tm470",
+    "question": "Chiến dịch tiếp thị lan tỏa (Viral Marketing) vận hành dựa trên nguyên lý cốt lõi nào?",
+    "options": [
+      "Thu thuê nhân viên phát tờ rơi tại các ngã tư đường phố",
+      "Gửi email trực tiếp cho từng khách hàng theo danh sách mua từ ngân hàng",
+      "Tạo ra nội dung hoặc công cụ hấp dẫn để chính người dùng tự nguyện chia sẻ, lan truyền cho bạn bè và cộng đồng",
+      "Doanh nghiệp chi tiền mua toàn bộ thời lượng quảng cáo giờ vàng trên truyền hình"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Viral Marketing (Tiếp thị lan tỏa) tạo nội dung/công cụ hấp dẫn để chính người dùng tự nguyện chia sẻ, lan truyền mạnh mẽ tới cộng đồng."
+  },
+  {
+    "id": "tm471",
+    "question": "Thư rác (Spam Email) trong hoạt động E-Marketing bị định nghĩa là loại email nào?",
+    "options": [
+      "Email chăm sóc khách hàng định kỳ sau khi mua hàng",
+      "Email xác nhận đơn hàng thành công từ website",
+      "Email thông báo thay đổi mật khẩu tài khoản",
+      "Email thương mại được gửi hàng loạt đến người nhận khi chưa có sự đồng ý hoặc vi phạm quy định pháp luật"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Spam Email (Thư rác) là email thương mại gửi hàng loạt cho người nhận khi chưa có sự đồng ý của họ hoặc vi phạm quy định pháp luật."
+  },
+  {
+    "id": "tm472",
+    "question": "Hiện tượng \"Tái lập trung gian\" (Reintermediation) trong E-Marketing xuất hiện dưới hình thức nào?",
+    "options": [
+      "Sự biến mất hoàn toàn của các công ty logistics và vận chuyển",
+      "Việc cấm sử dụng thẻ ngân hàng trong giao dịch",
+      "Việc quay trở lại sử dụng hoàn toàn chợ truyền thống",
+      "Sự ra đời của các trung gian điện tử mới như sàn giao dịch TMĐT, cổng so sánh giá, đại lý du lịch trực tuyến (OTA)"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Reintermediation (Tái lập trung gian) là sự xuất hiện của các trung gian điện tử mới như sàn TMĐT, cổng so sánh giá, đại lý du lịch trực tuyến (OTA)."
+  },
+  {
+    "id": "tm473",
+    "question": "Khả năng của một website thương mại điện tử trong việc tự động điều chỉnh giao diện, hiển thị ngôn ngữ hoặc gợi ý sản phẩm dựa trên lịch sử truy cập và sở thích cá nhân của từng khách hàng thể hiện yếu tố nào trong mô hình 7C?",
+    "options": [
+      "Connection (Liên kết)",
+      "Customization (Cá biệt hóa)",
+      "Context (Bối cảnh / Hình thức)",
+      "Commerce (Thương mại)"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Customization (Cá biệt hóa) trong 7C là khả năng website tự điều chỉnh giao diện, ngôn ngữ và gợi ý sản phẩm theo lịch sử và sở thích từng cá nhân."
+  },
+  {
+    "id": "tm474",
+    "question": "Mô hình \"Tiếp thị liên kết\" (Affiliate Marketing) trong E-Marketing hoạt động theo cơ chế thanh toán nào?",
+    "options": [
+      "Doanh nghiệp trả tiền cho người xem quảng cáo",
+      "Doanh nghiệp nhận tiền tài trợ từ đối tác quảng cáo",
+      "Doanh nghiệp trả tiền hoa hồng cho đối tác (publisher) khi họ giới thiệu được khách hàng thực hiện mua hàng thành công qua liên kết giới thiệu",
+      "Doanh nghiệp trả lương cố định hằng tháng cho nhân viên tiếp thị"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Affiliate Marketing trả hoa hồng cho đối tác (publisher) khi khách hàng mua hàng thành công thông qua đường liên kết giới thiệu của họ."
+  },
+  {
+    "id": "tm475",
+    "question": "Chỉ số CTR (Click-Through Rate - Tỷ lệ nhấp chuột) trong quảng cáo trực tuyến được tính toán theo công thức nào?",
+    "options": [
+      "(Tổng doanh thu / Tổng chi phí marketing) x 100%",
+      "(Số người mua hàng / Tổng số lượt truy cập website) x 100%",
+      "(Tổng số chi phí quảng cáo / Tổng số đơn hàng) x 100%",
+      "(Tổng số lượt nhấp chuột vào quảng cáo / Tổng số lượt hiển thị quảng cáo) x 100%"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "CTR (Click-Through Rate) = (Tổng số lượt nhấp chuột / Tổng số lượt hiển thị quảng cáo) × 100%."
+  },
+  {
+    "id": "tm476",
+    "question": "Mục tiêu cốt lõi của Marketing điện tử và Marketing truyền thống có điểm đồng nhất nào sau đây?",
+    "options": [
+      "Đều loại bỏ hoàn toàn các kênh phân phối trung gian trong chuỗi cung ứng",
+      "Đều sử dụng hạ tầng mạng Internet và công nghệ số để tiếp cận khách hàng",
+      "Đều hướng tới đối tượng trung tâm là khách hàng nhằm đạt các mục tiêu doanh số, lợi nhuận và thị phần",
+      "Đều tập trung triển khai các chiến lược tiếp thị đẩy trên truyền hình và báo in"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Cả Marketing điện tử và Marketing truyền thống đều có mục tiêu cốt lõi hướng tới khách hàng nhằm đạt doanh số, lợi nhuận và thị phần."
+  },
+  {
+    "id": "tm477",
+    "question": "Trong tiếp thị qua email (Email Marketing), cơ chế \"Opt-in\" được hiểu là gì?",
+    "options": [
+      "Doanh nghiệp tự do thu thập email trên mạng và gửi quảng cáo hàng loạt",
+      "Khách hàng gửi thư khiếu nại về chất lượng dịch vụ",
+      "Người nhận chủ động đăng ký và chấp thuận cho phép doanh nghiệp gửi email thông tin/quảng cáo",
+      "Việc doanh nghiệp tự động trừ tiền trong tài khoản của khách hàng sau khi gửi email"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Opt-in trong Email Marketing nghĩa là người nhận chủ động đăng ký và đồng ý cho phép doanh nghiệp gửi email thông tin/quảng cáo."
+  },
+  {
+    "id": "tm478",
+    "question": "Trong mô hình 4C của E-Marketing, yếu tố \"Cost to the Customer\" (C2) được sử dụng để thay thế cho chữ P nào trong mô hình 4P truyền thống?",
+    "options": [
+      "Promotion (Xúc tiến)",
+      "Product (Sản phẩm)",
+      "Place (Phân phối)",
+      "Price (Giá cả)"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Trong mô hình 4C, Cost to the Customer (C2 — Chi phí của khách hàng) thay thế cho chữ P 'Price' (Giá cả) trong 4P."
+  },
+  {
+    "id": "tm479",
+    "question": "Trong tiếp thị qua công cụ tìm kiếm (SEM - Search Engine Marketing), hai hợp phần quan trọng nhất cấu thành nên SEM là gì?",
+    "options": [
+      "Bán hàng qua tivi và Bán hàng qua đài phát thanh",
+      "Email spam và Quảng cáo tờ rơi",
+      "Tiếp thị nội bộ và Tiếp thị quan hệ công chúng",
+      "SEO (Tối ưu hóa công cụ tìm kiếm tự nhiên) và PPC (Quảng cáo trả phí theo lượt nhấp)"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "SEM (Search Engine Marketing) gồm 2 hợp phần cốt lõi: SEO (tối ưu tìm kiếm tự nhiên) và PPC (quảng cáo trả phí theo lượt nhấp)."
+  },
+  {
+    "id": "tm480",
+    "question": "Để bảo vệ thông tin thanh toán trực tuyến, cần làm gì?",
+    "options": [
+      "Chỉ sử dụng kết nối Wi-Fi công cộng để thanh toán",
+      "Không chia sẻ thông tin thẻ tín dụng với bên thứ ba không đáng tin cậy",
+      "Gửi thông tin thẻ qua email",
+      "Lưu mật khẩu thẻ ngân hàng trên trình duyệt"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Nguyên tắc cơ bản để bảo vệ thông tin thanh toán trực tuyến là tuyệt đối không chia sẻ thông tin thẻ tín dụng cho bên thứ ba không đáng tin cậy."
+  },
+  {
+    "id": "tm481",
+    "question": "Một doanh nghiệp thương mại điện tử có trách nhiệm gì trong việc bảo vệ khách hàng?",
+    "options": [
+      "Cung cấp môi trường mua sắm an toàn",
+      "Đảm bảo thông tin khách hàng không bị đánh cắp",
+      "Tuân thủ các quy định về bảo mật và thanh toán điện tử",
+      "Tất cả các đáp án trên"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Doanh nghiệp TMĐT có trách nhiệm tạo môi trường mua sắm an toàn, bảo vệ dữ liệu khách hàng và tuân thủ quy định bảo mật thanh toán."
+  },
+  {
+    "id": "tm482",
+    "question": "Phương thức tấn công mạng phổ biến nhất trong thương mại điện tử là gì?",
+    "options": [
+      "SQL Injection",
+      "DDoS (Tấn công từ chối dịch vụ)",
+      "Phishing (Lừa đảo trực tuyến)",
+      "Tất cả các đáp án trên"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "SQL Injection, DDoS và Phishing đều là những phương thức tấn công mạng phổ biến nhất nhắm vào hệ thống và người dùng TMĐT."
+  },
+  {
+    "id": "tm483",
+    "question": "Lừa đảo trực tuyến (phishing) thường sử dụng phương thức nào?",
+    "options": [
+      "Gửi email giả mạo để lừa người dùng cung cấp thông tin cá nhân",
+      "Tấn công từ chối dịch vụ (DDoS)",
+      "Hack trực tiếp vào tài khoản ngân hàng",
+      "Tạo virus để đánh cắp thông tin"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Phishing (Lừa đảo trực tuyến) thường dùng email/tin nhắn hoặc trang web giả mạo tổ chức uy tín để lừa người dùng cung cấp thông tin nhạy cảm."
+  },
+  {
+    "id": "tm484",
+    "question": "Hình thức thanh toán nào được coi là an toàn nhất trong thương mại điện tử?",
+    "options": [
+      "Thanh toán bằng tiền mặt khi nhận hàng",
+      "Cung cấp thông tin thẻ qua email",
+      "Chuyển khoản ngân hàng với xác thực hai lớp",
+      "Nhập thông tin thẻ trên website không có chứng chỉ SSL"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chuyển khoản ngân hàng có xác thực hai lớp (2FA/OTP) đảm bảo mức độ an toàn cao hơn so với gửi thẻ qua email hay nhập trên web không có SSL."
+  },
+  {
+    "id": "tm485",
+    "question": "Giao thức SET (Secure Electronic Transaction) trong thanh toán thương mại điện tử được phát triển bởi các tổ chức thẻ quốc tế hàng đầu nào?",
+    "options": [
+      "Visa và MasterCard",
+      "American Express và Discover",
+      "PayPal và 2CheckOut",
+      "Western Union và MoneyGram"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Giao thức thanh toán điện tử an toàn SET (Secure Electronic Transaction) do Visa và MasterCard đồng phát triển."
+  },
+  {
+    "id": "tm486",
+    "question": "Bản chất của cuộc tấn công từ chối dịch vụ phân tán (DDoS - Distributed Denial of Service) vào các website thương mại điện tử là gì?",
+    "options": [
+      "Mạo danh email của giám đốc để yêu cầu kế toán chuyển tiền cho đối tác",
+      "Sao chép toàn bộ cơ sở dữ liệu khách hàng và bán cho đối thủ cạnh tranh",
+      "Đánh cắp mật khẩu đăng nhập của người quản trị website để thay đổi giao diện",
+      "Huy động mạng lưới máy tính ma (botnet) gửi đồng loạt hàng loạt gói tin yêu cầu xử lý khiến hệ thống bị quá tải và ngưng trệ"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "DDoS huy động mạng máy tính ma (botnet) gửi đồng loạt lượng lớn yêu cầu khiến máy chủ/băng thông quá tải và ngưng phục vụ người dùng thật."
+  },
+  {
+    "id": "tm487",
+    "question": "Doanh nghiệp thương mại điện tử X muốn kết nối các chi nhánh và đối tác B2B truy cập an toàn vào hệ thống dữ liệu nội bộ qua mạng Internet công cộng với chi phí tiết kiệm hơn thuê đường truyền riêng. Doanh nghiệp X nên lựa chọn giải pháp hạ tầng nào?",
+    "options": [
+      "Mạng xã hội công cộng",
+      "Mạng riêng ảo (VPN - Virtual Private Network)",
+      "Kết nối quay số Modem truyền thống (Dial-up)",
+      "Cổng thông tin quảng cáo banner"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Mạng riêng ảo (VPN) tạo đường hầm mã hóa an toàn qua Internet công cộng, kết nối chi nhánh và đối tác B2B tiết kiệm hơn thuê kênh riêng."
+  },
+  {
+    "id": "tm488",
+    "question": "Theo nguyên lý của phương pháp mã hóa khóa công khai (PKI / Mã hóa bất đối xứng), cặp khóa được sử dụng trong quá trình mã hóa và giải mã có đặc điểm gì?",
+    "options": [
+      "Sử dụng hai khóa hoàn toàn độc lập và không có mối quan hệ toán học nào với nhau",
+      "Sử dụng một cặp khóa gồm khóa công khai để mã hóa và khóa bí mật tương ứng của chủ thể để giải mã",
+      "Chỉ sử dụng duy nhất một khóa dùng chung cho cả hai quá trình mã hóa và giải mã",
+      "Sử dụng mã PIN ngẫu nhiên do ngân hàng gửi qua tin nhắn SMS cho mỗi lần giao dịch"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "PKI / mã hóa bất đối xứng dùng cặp khóa liên kết toán học: khóa công khai (public key) để mã hóa và khóa bí mật (private key) tương ứng để giải mã."
+  },
+  {
+    "id": "tm489",
+    "question": "Điểm khác biệt cốt lõi về cơ chế bảo mật thông tin thẻ tín dụng giữa giao thức SET và giao thức SSL là gì?",
+    "options": [
+      "SET đảm bảo thông tin thẻ được chuyển thẳng tới cổng thanh toán/ngân hàng mà người bán không thể xem hay lưu trữ, còn SSL chỉ mã hóa đường truyền tới máy chủ người bán",
+      "SSL chỉ hoạt động trên mạng nội bộ LAN, còn SET hoạt động trên toàn mạng Internet",
+      "SET miễn phí hoàn toàn dịch vụ cho doanh nghiệp, còn SSL bắt buộc thu phí theo từng giao dịch",
+      "SSL yêu cầu sử dụng thẻ thông minh có gắn chip, còn SET chỉ áp dụng cho thẻ từ truyền thống"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "SET tách biệt thông tin đặt hàng và thông tin thẻ (chữ ký kép) nên người bán không thấy số thẻ; còn SSL chỉ mã hóa đường truyền từ trình duyệt tới máy chủ người bán."
+  },
+  {
+    "id": "tm490",
+    "question": "Nguyên nhân chính dẫn đến mất an toàn trong thương mại điện tử là gì?",
+    "options": [
+      "Thiếu bảo mật thông tin",
+      "Không có nhiều sản phẩm đa dạng",
+      "Hệ thống thanh toán chậm",
+      "Dịch vụ khách hàng kém"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Thiếu bảo mật thông tin là nguyên nhân cốt lõi dẫn đến mất an toàn, rò rỉ dữ liệu và gian lận trong TMĐT."
+  },
+  {
+    "id": "tm491",
+    "question": "Chứng chỉ SSL (Secure Sockets Layer) có vai trò gì?",
+    "options": [
+      "Giảm chi phí vận hành website",
+      "Mã hóa dữ liệu truyền giữa người dùng và máy chủ",
+      "Giúp trang web hiển thị quảng cáo tốt hơn",
+      "Tăng tốc độ tải trang"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chứng chỉ SSL/TLS giúp xác thực máy chủ và mã hóa toàn bộ dữ liệu truyền tải giữa trình duyệt người dùng và máy chủ website."
+  },
+  {
+    "id": "tm492",
+    "question": "Luật An ninh mạng của Việt Nam quy định gì về bảo vệ dữ liệu cá nhân?",
+    "options": [
+      "Khách hàng phải tự bảo vệ thông tin cá nhân, doanh nghiệp không chịu trách nhiệm",
+      "Doanh nghiệp phải có trách nhiệm bảo vệ thông tin cá nhân của khách hàng",
+      "Không có quy định nào về bảo vệ dữ liệu cá nhân",
+      "Dữ liệu cá nhân có thể được bán công khai nếu khách hàng đồng ý"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Luật An ninh mạng Việt Nam quy định doanh nghiệp cung cấp dịch vụ trên không gian mạng có trách nhiệm bảo vệ thông tin cá nhân của khách hàng."
+  },
+  {
+    "id": "tm493",
+    "question": "An toàn trong thương mại điện tử là gì?",
+    "options": [
+      "Đảm bảo giao dịch trực tuyến không bị tấn công hoặc lừa đảo",
+      "Chỉ áp dụng cho doanh nghiệp lớn",
+      "Chỉ liên quan đến bảo vệ dữ liệu cá nhân",
+      "Bảo vệ cửa hàng vật lý khỏi trộm cắp"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "An toàn trong TMĐT là đảm bảo các giao dịch và hệ thống trực tuyến vận hành tin cậy, không bị tấn công, đánh cắp dữ liệu hay lừa đảo."
+  },
+  {
+    "id": "tm494",
+    "question": "Yếu tố nào quan trọng nhất trong bảo mật thương mại điện tử?",
+    "options": [
+      "Giao diện thân thiện",
+      "Tốc độ tải trang",
+      "Xác thực, mã hóa và bảo vệ dữ liệu",
+      "Quảng cáo hiệu quả"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Ba trụ cột quan trọng nhất của bảo mật TMĐT là xác thực (authentication), mã hóa (encryption) và bảo vệ toàn vẹn/bí mật dữ liệu."
+  },
+  {
+    "id": "tm495",
+    "question": "Giao thức SSL (Secure Socket Layer) được ứng dụng phổ biến trong thương mại điện tử nhằm mục đích bảo mật nào sau đây?",
+    "options": [
+      "Tăng tốc độ đường truyền Internet của người dùng lên gấp đôi",
+      "Tự động thanh toán hóa đơn điện nước hàng tháng cho khách hàng",
+      "Kiểm tra chất lượng và nguồn gốc xuất xứ của hàng hóa hữu hình",
+      "Xác thực và mã hóa thông điệp dữ liệu truyền giữa trình duyệt của người mua và máy chủ của người bán"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Giao thức SSL giúp xác thực máy chủ và mã hóa thông điệp dữ liệu truyền giữa trình duyệt người mua và máy chủ người bán (HTTPS)."
+  },
+  {
+    "id": "tm496",
+    "question": "Một website bán hàng trực tuyến bị tin tặc liên tục truy cập trái phép từ các địa chỉ IP lạ bên ngoài để thăm dò lỗ hổng cơ sở dữ liệu. Thiết bị hoặc phần mềm nào đóng vai trò hàng rào bảo vệ kiểm soát toàn bộ luồng thông tin ra/vào mạng nội bộ?",
+    "options": [
+      "Phần mềm soạn thảo văn bản",
+      "Công cụ tìm kiếm (Search Engine)",
+      "Bộ cân bằng tải (Load Balancer)",
+      "Tường lửa (Firewall)"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Tường lửa (Firewall) đóng vai trò hàng rào kiểm soát, lọc các luồng lưu lượng mạng ra/vào để ngăn chặn truy cập trái phép từ bên ngoài."
+  },
+  {
+    "id": "tm497",
+    "question": "Khi nhận được email từ ngân hàng yêu cầu cung cấp thông tin tài khoản, bạn nên làm gì?",
+    "options": [
+      "Xóa email ngay lập tức mà không cần kiểm tra",
+      "Chia sẻ email đó với bạn bè để cảnh báo",
+      "Kiểm tra lại địa chỉ email gửi đến và liên hệ trực tiếp với ngân hàng",
+      "Nhập ngay thông tin theo hướng dẫn để tránh mất tài khoản"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Khi nhận email đáng ngờ từ ngân hàng yêu cầu cung cấp thông tin, cần kiểm tra kỹ địa chỉ người gửi và liên hệ trực tiếp tổng đài/kênh chính thức của ngân hàng."
+  },
+  {
+    "id": "tm498",
+    "question": "Công nghệ xác thực hai yếu tố (2FA) giúp bảo mật như thế nào?",
+    "options": [
+      "Giảm tốc độ đăng nhập tài khoản",
+      "Yêu cầu người dùng nhập mật khẩu hai lần",
+      "Chỉ áp dụng cho hệ thống ngân hàng",
+      "Cung cấp một lớp bảo vệ bổ sung bằng mã OTP hoặc sinh trắc học"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Xác thực hai yếu tố (2FA) bổ sung lớp bảo vệ thứ hai (mã OTP, ứng dụng xác thực hoặc sinh trắc học) bên cạnh mật khẩu truyền thống."
+  },
+  {
+    "id": "tm499",
+    "question": "Tấn công DDoS có thể gây ra hậu quả gì?",
+    "options": [
+      "Giảm tốc độ xử lý đơn hàng",
+      "Website bị quá tải và ngừng hoạt động",
+      "Đánh cắp thông tin cá nhân của khách hàng",
+      "Tăng doanh số bán hàng"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Hậu quả trực tiếp của tấn công DDoS là làm cạn kiệt tài nguyên, khiến website bị quá tải và ngừng hoạt động (mất tính sẵn sàng)."
+  },
+  {
+    "id": "tm500",
+    "question": "Hình thức tấn công Phishing (\"Kẻ giả mạo\") vào các khách hàng mua sắm trực tuyến và ngân hàng điện tử được thực hiện bằng thủ đoạn chính nào?",
+    "options": [
+      "Đột nhập trực tiếp vào kho hàng hữu hình của doanh nghiệp để lấy trộm hàng hóa",
+      "Gửi hàng loạt tập tin dung lượng lớn làm tràn bộ nhớ ổ cứng của máy tính cá nhân",
+      "Cắt đứt cáp quang biển để làm gián đoạn kết nối Internet toàn khu vực",
+      "Gửi email, tin nhắn pop-up hoặc tạo trang web giả mạo tổ chức uy tín để lừa người dùng cung cấp thông tin tài khoản và thẻ nhạy cảm"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Phishing sử dụng email, tin nhắn pop-up hoặc website giả mạo thương hiệu uy tín nhằm đánh lừa người dùng nhập thông tin tài khoản, mật khẩu và thẻ."
+  },
+  {
+    "id": "tm501",
+    "question": "Trang web giúp mọi người xem tìm hiểu chung về website và giới thiệu về website được gọi là gì?",
+    "options": [
+      "Trang giao dịch",
+      "Trang nội dung",
+      "Trang chủ",
+      "Trang trợ giúp"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Trang chủ (Home page) là trang mở đầu giúp khách truy cập tìm hiểu tổng quan và giới thiệu về website/doanh nghiệp."
+  },
+  {
+    "id": "tm502",
+    "question": "Sự khác biệt lớn nhất giữa một kế hoạch kinh doanh truyền thống và kế hoạch kinh doanh điện tử là gì",
+    "options": [
+      "Nhận thức được các quy tắc truyền thống không thể ứng dụng được khi kinh doanh trên mạng internet - understand that traditional rules do not apply when doing business on the internet.",
+      "Hiểu được mọi mặt về công nghệ cần thiết để triển khai một dự án - understand all aspects of the technology required to implement the plan.",
+      "Nhận thức được kinh doanh trong môi trường internet là kinh doanh trong một môi trường kinh doanh đặc thù - understand that the internet is an unique sales channel.",
+      "Phát triển một kế hoạch kinh doanh kéo dài ít nhất là 20 năm - develop a plan that spans at least twenty years."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo Turban, điểm khác biệt lớn nhất của kế hoạch kinh doanh điện tử là nhận thức Internet là một kênh bán hàng/môi trường kinh doanh đặc thù."
+  },
+  {
+    "id": "tm503",
+    "question": "Tất cả các dịch vụ nhằm đảm bảo khách hàng nhận được sản phẩm mà họ đặt mua qua mạng trong thời gian đã cam kết được gọi là gì?",
+    "options": [
+      "Thực hiện đơn hàng - order fulfillment.",
+      "back-office operations.",
+      "Vận tải - transport.",
+      "logistics."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Thực hiện đơn hàng (Order fulfillment) bao gồm toàn bộ các dịch vụ đảm bảo khách hàng nhận đúng sản phẩm đặt mua trong thời gian đã cam kết."
+  },
+  {
+    "id": "tm504",
+    "question": "Theo thống kê chung, tương quan giữa chi phí xây dựng và lắp đặt một hệ thống thương mại điện tử và chi phí vận hành và duy trì hệ thống có đặc điểm gì?",
+    "options": [
+      "Chi phí xây dựng và lắp đặt một hệ thống thương mại điện tử nhỏ hơn chi phí vận hành và duy trì hệ thống - It costs much more to operate and maintain an EC system than to build and install it.",
+      "Chi phí xây dựng và lắp đặt một hệ thống thương mại điện tử tương đương chi phí vận hành và duy trì hệ thống - It costs about as much time, effort, and money to operate and maintain as to build and install a system.",
+      "Không có một mối quan hệ tổng thể nào giữa chi phí xây dựng và lắp đặt một hệ thống thương mại điện tử và chi phí vận hành và duy trì hệ thống - There is no general relationship between the cost of building and installing an EC system and the cost of operating and maintaining it.",
+      "Chi phí xây dựng và lắp đặt một hệ thống thương mại điện tử lớn hơn chi phí vận hành và duy trì hệ thống - It costs much more to build and install an EC system than to operate and maintain it."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo thống kê trong giáo trình Turban, chi phí vận hành và duy trì một hệ thống TMĐT lớn hơn nhiều so với chi phí xây dựng và lắp đặt ban đầu."
+  },
+  {
+    "id": "tm505",
+    "question": "Việc xây dựng website nội bộ có những lợi ích sau, NGOẠI TRỪ:",
+    "options": [
+      "Cho phép công ty sử dụng chuyên gia nội bộ",
+      "Cho phép công ty mở rộng tầm kiểm soát hơn trong quy trình và các trang web đã hoàn thành",
+      "Cho phép công ty bảo hộ công nghệ độc quyền",
+      "Cung cấp tốc độ nhanh nhất ra thị trường"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Tự xây dựng website nội bộ (Insourcing) mất nhiều thời gian nên KHÔNG mang lại tốc độ nhanh nhất ra thị trường."
+  },
+  {
+    "id": "tm506",
+    "question": "Khi lập một dự án Thương mại điện tử, người lập dự án đầu tiên phải quan tâm đến những vấn đề nào?",
+    "options": [
+      "Chi phí để triển khai dự án - the cost of implementing the project.",
+      "Các nguồn lực về công nghệ hiện có có thể sử dụng cho dự án - the existing computer resources available for the project.",
+      "Vạch sẵn khung thời gian để triển khai và hoàn thành dự án - a time line for completion and implementation.",
+      "Xem xét mức độ phù hợp của dự án thương mại điện tử với chiến lược tổng thể của doanh nghiệp - how the ec project aligns with the organization’s overall business plans and processes."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Khi lập dự án TMĐT, bước quan tâm đầu tiên là xem xét mức độ phù hợp của dự án với chiến lược và quy trình kinh doanh tổng thể của doanh nghiệp."
+  },
+  {
+    "id": "tm507",
+    "question": "Một công ty, đại học, hoặc một tổ chức phi lợi nhuận hỗ trợ các doanh nghiệp tiềm năng trong giai đoạn đầu xây dựng và phát triển được gọi là gì?",
+    "options": [
+      "Lồng ấp - incubator",
+      "Doanh nhân - entrepreneur",
+      "Nhà đầu tư mạo hiểm - venture capitalist.",
+      "Nhà đầu tư thiên thần - angel investor."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Vườn ươm/Lồng ấp doanh nghiệp (Incubator) là công ty, trường đại học hoặc tổ chức phi lợi nhuận hỗ trợ startup trong giai đoạn đầu khởi nghiệp."
+  },
+  {
+    "id": "tm508",
+    "question": "Kỹ thuật phát triển các ứng dụng thương mại điện tử nào theo đó các ứng dụng được triển khai đồng bộ và tương thích với hệ thống của các đối tác?",
+    "options": [
+      "Tích hợp ứng dụng doanh nghiệp",
+      "Outsourcing",
+      "Leasing",
+      "Insourcing"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Tích hợp ứng dụng doanh nghiệp (EAI) giúp triển khai các ứng dụng đồng bộ và tương thích liền mạch với hệ thống nội bộ và hệ thống đối tác."
+  },
+  {
+    "id": "tm509",
+    "question": "Trong quá trình giao dịch điện tử, website bán hàng sử dụng các thông tin về sản phẩm, dịch vụ liên quan để đưa ra các chào bán cho khách hàng. Quá trình này được gọi là:",
+    "options": [
+      "Bình luận - comment.",
+      "Xúc tiến - promotion.",
+      "Bán sản phẩm dịch vụ liên quan - cross selling.",
+      "Bán thêm các sản phẩm dịch vụ khác - up selling."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Cross-selling (Bán chéo) là gợi ý thêm các sản phẩm, dịch vụ có liên quan bổ trợ cho sản phẩm khách hàng đang mua."
+  },
+  {
+    "id": "tm510",
+    "question": "Bước đầu tiên trong xây dựng dự án Thương mại điện tử là gì?",
+    "options": [
+      "Lựa chọn một phương án phát triển - select a development option.",
+      "Cài đặt, kiểm tra, kết nối, và triển khai các ứng dụng - install, test, connect, and deploy the application.",
+      "Thiết kế cấu trúc kinh doanh thương mại điện tử - create the ec architecture.",
+      "Xác định, đánh giá và lập kế hoạch xây dựng hệ thống thương mại điện tử - identify, justify, and plan the ec system."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Bước đầu tiên trong quy trình xây dựng dự án TMĐT là xác định, đánh giá tính khả thi và lập kế hoạch xây dựng hệ thống (Identify, justify, and plan)."
+  },
+  {
+    "id": "tm511",
+    "question": "Các trang web cung cấp thông tin về sản phẩm, dịch vụ, thông tin trong quá trình mua sắm, thông tin sau khi mua và dịch vụ sau bán được gọi là gì?",
+    "options": [
+      "Trang nội dung",
+      "Trang giao dịch",
+      "Trang chủ",
+      "Trang trợ giúp"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Trang nội dung (Content page) cung cấp thông tin chi tiết về sản phẩm, dịch vụ, hướng dẫn mua sắm và thông tin sau bán hàng."
+  },
+  {
+    "id": "tm512",
+    "question": "Một website với mục đích chính là cung cấp thông tin về doanh nghiệp và sản phẩm, dịch vụ được gọi là gì?",
+    "options": [
+      "Trang web cho phép giao dịch - transactional site.",
+      "Trang web nhằm thu hút khách hàng - attractor.",
+      "Trang web cung cấp thông tin - informational site.",
+      "Trang web tương tác - interactive site."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Informational site (Trang web cung cấp thông tin) có mục đích chính là giới thiệu về doanh nghiệp và danh mục sản phẩm, dịch vụ."
+  },
+  {
+    "id": "tm513",
+    "question": "Một nhà sản xuất lớn có tám nhà máy tại một số địa điểm khác nhau. Công ty có website giới thiệu từng nhà máy trên 10 năm nay, tại đó có thông tin đầy đủ về tên, địa chỉ, điện thoại, email liên hệ cho từng nhà máy. Những thông tin này không thay đổi từ khi website được xây dựng và công ty không có nhu cầu thay đổi các thông tin này. Đây là ví dụ về:",
+    "options": [
+      "Nội dung động - dynamic content.",
+      "Nội dung tĩnh - static content.",
+      "Nội dung đặc biệt - premium content.",
+      "Nội dung tối ưu - optimized content."
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Thông tin ít hoặc không thay đổi suốt nhiều năm (tên, địa chỉ, email nhà máy) là ví dụ điển hình về nội dung tĩnh (Static content)."
+  },
+  {
+    "id": "tm514",
+    "question": "Trong quá trình chuyển đổi từ thương mại truyền thống sang thương mại điện tử, vấn đề nào sau đây thường xảy ra?",
+    "options": [
+      "Sẽ có sự thay đổi về hình thức bên ngoài, tuy nhiên có rất ít thay đổi trong quá trình triển khai hay trong quyết định đầu tư vào cơ sở hạ tầng - there is a change in outlook, but rarely a change in procedures or investment in infrastructure.",
+      "Sẽ có sự thay đổi ngày càng nhiều về cách thức triển khai các hoạt động của doanh nghiệp - there are incremental changes to the ways things have always been done.",
+      "Sự thay đổi có thể chỉ ảnh hưởng đến một hoặc một số các phòng ban chức năng của doanh nghiệp - the change may affect only one or a few of the functional areas of the business.",
+      "Hầu hết mọi hoạt động của doanh nghiệp đều có thể phải thay đổi và cách thức làm truyền thống sẽ phải dẹp bỏ - there is always a sharp break with the past and every aspect of the business will probably change."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo giáo trình Turban, khi chuyển đổi sang TMĐT, sự thay đổi có thể chỉ ảnh hưởng trước hết đến một hoặc một số phòng ban chức năng của doanh nghiệp."
+  },
+  {
+    "id": "tm515",
+    "question": "Khi triển khai một dự án thương mại điện tử, việc chạy thử để đảm bảo các module trong toàn bộ dự án hoạt động phối hợp tốt với nhau gọi là gì?",
+    "options": [
+      "Kiểm tra khả năng tương tác - integration testing.",
+      "Kiểm tra khả năng sử dụng - usability testing.",
+      "Kiểm tra kết quả - acceptance testing.",
+      "Kiểm tra khả năng hoạt động - performance testing."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Kiểm thử tích hợp (Integration testing) chạy thử để đảm bảo các module trong toàn hệ thống phối hợp hoạt động chính xác với nhau."
+  },
+  {
+    "id": "tm516",
+    "question": "Vai trò của 3PL trong logistics đối với các công ty thương mại điện tử có đặc điểm gì?",
+    "options": [
+      "Rất quan trọng lúc trong giai đoạn khởi đầu của các doanh nghiệp, nhưng nhiều doanh nghiệp thương mại điện tử lớn hiện nay đang tự triển khai hệ thống logistics nội bộ - crucial at start-up, but many large e-commerce companies are now developing internal logistical components.",
+      "Tất cả các dịch vụ logistics phục vụ cho các công ty kinh doanh trực tuyến phải do các bên thứ ba cung cấp- all logistics services for online companies must be provided by 3PL suppliers.",
+      "Các doanh nghiệp thương mại điện tử phối hợp với các bên thứ ba để thực hiện các hoạt động logistics - 3PL suppliers coordinate internal and external logistics functions in e-commerce companies",
+      "Các doanh nghiệp thương mại điện tử ít khi sử dụng các bên thứ ba - 3PL suppliers are rarely used by e-commerce companies."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Nhà cung cấp logistics bên thứ ba (3PL) rất quan trọng khi doanh nghiệp TMĐT mới khởi nghiệp, nhưng nhiều hãng lớn sau đó tự xây dựng hạ tầng logistics nội bộ."
+  },
+  {
+    "id": "tm517",
+    "question": "Đối với những ứng dụng thương mại điện tử cần triển khai nhanh chóng, mất nhiều chi phí xây dựng và duy trì, vận hành hệ thống, lựa chọn nào sau đây là phù hợp nhất?",
+    "options": [
+      "Leasing",
+      "Outsourcing",
+      "Insourcing",
+      "Tích hợp ứng dụng doanh nghiệp"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Thuê dịch vụ (Leasing) là lựa chọn phù hợp nhất khi cần triển khai nhanh mà chi phí tự xây dựng và duy trì hệ thống quá cao."
+  },
+  {
+    "id": "tm518",
+    "question": "Mức độ thuận tiện của hệ thống nhằm giúp người dùng trung bình có thể sử dụng được dễ dàng được gọi là gì?",
+    "options": [
+      "Flexibility",
+      "User friendliness",
+      "Technological evolution.",
+      "Information requirements."
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "User friendliness (Tính thân thiện với người dùng) đo mức độ dễ sử dụng của hệ thống đối với người dùng trung bình."
+  },
+  {
+    "id": "tm519",
+    "question": "Ngược với giao dịch thương mại truyền thống theo kiểu đẩy-push, giao dịch thương mại điện tử thường theo kiểu kéo-pull và có đặc điểm là:",
+    "options": [
+      "Bắt đầu với việc tiến hành sản xuất sản phẩm để lưu kho - begin with manufacturing a product which is shipped to inventory",
+      "Khởi đầu với một đơn hàng - begins with an order.",
+      "Có số lượng hàng thành phẩm lưu kho lớn hơn - has a much larger finished goods inventory level.",
+      "Xây dựng kho hàng mà không cần quan tâm đến nhu cầu tiềm năng - builds inventory without regard for potential demand."
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Khác với mô hình đẩy (Push — sản xuất trước lưu kho), giao dịch TMĐT thường theo mô hình kéo (Pull — khởi đầu từ một đơn đặt hàng cụ thể)."
+  },
+  {
+    "id": "tm520",
+    "question": "Chiến lược thực hiện đơn hàng theo đó các linh kiện, bộ phận cấu thành sản phẩm được tập hợp từ nhiều hơn hai địa điểm được gọi là gì?",
+    "options": [
+      "Giao hàng tập trung - leveraged shipments.",
+      "Trì hoãn thực hiện đơn hàng - order postponement",
+      "Merge-in-transit.",
+      "Kho hàng lưu động - a rolling warehouse."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Merge-in-transit là chiến lược tập hợp các linh kiện/bộ phận của một đơn hàng từ nhiều hơn hai địa điểm trên đường vận chuyển rồi giao gộp cho khách."
+  },
+  {
+    "id": "tm521",
+    "question": "1 portal đóng vai trò cổng kết nối đến các portal và web khác của công ty đc gọi là?",
+    "options": [
+      "Cổng cung cấp sản phẩm tự phục vụ",
+      "Cổng thông tin nội bộ",
+      "Cổng thông tin doanh nghiệp",
+      "Cổng thông tin cá nhân"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Cổng thông tin doanh nghiệp (Corporate/Enterprise Portal) đóng vai trò cửa ngõ kết nối tập trung tới các portal và website khác của công ty."
+  },
+  {
+    "id": "tm522",
+    "question": "Một công ty lưu trữ website cung cấp nhiều dịch vụ lưu trữ khác nhau cho các loại hình doanh nghiệp khác nhau được gọi là gì?",
+    "options": [
+      "Pure web hosting service.",
+      "Isp hosting.",
+      "Self-hosting.",
+      "A storebuilder."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Pure web hosting service là công ty chuyên cung cấp đa dạng gói dịch vụ lưu trữ website cho nhiều loại hình doanh nghiệp."
+  },
+  {
+    "id": "tm523",
+    "question": "Một module của website cho phép khách truy cập và giao tiếp trực tuyến đồng thời với nhau được gọi là:",
+    "options": [
+      "Chat group",
+      "Diễn đàn thảo luận điện tử",
+      "Danh sách thảo luận qua email",
+      "Danh sách chung"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Chat group cho phép nhiều khách truy cập giao tiếp trực tuyến đồng thời theo thời gian thực."
+  },
+  {
+    "id": "tm524",
+    "question": "Trang web giúp khách hàng trong quá trình mua hàng được gọi là gì?",
+    "options": [
+      "Trang trợ giúp",
+      "Trang nội dung",
+      "Trang giao dịch",
+      "Trang chủ"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Trang giao dịch (Transaction page) là trang hỗ trợ khách hàng thực hiện các thao tác đặt hàng, giỏ hàng và thanh toán mua hàng."
+  },
+  {
+    "id": "tm525",
+    "question": "Những nội dung trên website cho phép truy cập miễn phí hoặc tự do được gọi là gì?",
+    "options": [
+      "Thông tin đặc biệt - premium content.",
+      "Thông tin thương mại - commodity content.",
+      "Thông tin nội bộ - local content.",
+      "Thông tin dành cho thành viên - member content."
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Commodity content (Thông tin thương mại phổ thông) là loại nội dung được cung cấp miễn phí, cho phép truy cập tự do trên website."
+  },
+  {
+    "id": "tm526",
+    "question": "Trong một cửa hàng trực tuyến B2C, chức năng cung cấp cho khách hàng thông tin về sản phẩm qua các phần mềm duyệt web gọi là gì?",
+    "options": [
+      "Chức năng đặt hàng trực tuyến - order entry function.",
+      "Chức năng thực hiện đơn hàng - order fulfillment function.",
+      "Chức năng giới thiệu sản phẩm - product presentation function",
+      "Chức năng thanh toán trực tuyến - electronic payment function."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Product presentation function (Chức năng giới thiệu sản phẩm) cung cấp thông tin, hình ảnh, mô tả sản phẩm cho khách hàng qua trình duyệt web."
+  },
+  {
+    "id": "tm527",
+    "question": "Việc lưu trữ website, theo đó các doanh nghiệp mua phần cứng, phần mềm, tuyển dụng nhân sự và đường truyền để lưu trữ các website của mình được gọi là gì?",
+    "options": [
+      "Using a storebuilder.",
+      "Mirror hosting.",
+      "ISP hosting.",
+      "Self-hosting."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Self-hosting là việc doanh nghiệp tự mua phần cứng, phần mềm, đường truyền và thuê nhân sự vận hành máy chủ lưu trữ website của riêng mình."
+  },
+  {
+    "id": "tm528",
+    "question": "Dr. Tang đặt mua một chiếc laptop tại Denn Computer qua website của công ty. Công ty xác nhận đơn hàng sau 10 phút và hạn giao hàng là 3 ngày. Mỗi ngày sau đó, Denn đều gửi cho Dr. Tang email thông báo về tình hình lắp ráp chiếc laptop theo yêu cầu đó. Khi hàng bắt đầu giao, Dr. Tang nhận được một email thông báo thời gian bắt đầu giao hàng. Đây là ví dụ về:",
+    "options": [
+      "Giao hàng - purchase dispatch.",
+      "Hỗ trợ trước khi mua hàng - pre-purchase support.",
+      "Hỗ trợ sau khi mua - postpurchase support.",
+      "Hỗ trợ khách hàng trong suốt quá trình mua hàng - customer support during purchase."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Việc xác nhận đơn hàng, cập nhật tiến độ lắp ráp và báo thời điểm giao hàng sau khi Dr. Tang đã đặt mua là hỗ trợ sau khi mua (Postpurchase support)."
+  },
+  {
+    "id": "tm529",
+    "question": "Khi đánh giá một gói ứng dụng thương mại điện tử, khả năng thu thập, lưu trữ, truy xuất thông tin và cấu trúc cơ sở dữ liệu của hệ thống đó cần được tiến hành cẩn thận. Quá trình đánh giá này gọi là gì?",
+    "options": [
+      "Flexibility.",
+      "User friendliness.",
+      "Technological evolution.",
+      "Information requirements"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Information requirements (Yêu cầu thông tin) đánh giá khả năng thu thập, lưu trữ, truy xuất dữ liệu và cấu trúc cơ sở dữ liệu của gói ứng dụng TMĐT."
+  },
+  {
+    "id": "tm530",
+    "question": "Việc website và các trang web trên đó được sắp xếp, đặt tên, liên kết để hỗ trợ quá trình xem và duyệt web hay tìm kiếm được gọi là gì?",
+    "options": [
+      "The web format",
+      "Cấu trúc thông tin",
+      "The web template",
+      "Thiết kế website"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Cấu trúc thông tin (Information architecture) là cách sắp xếp, đặt tên và liên kết các trang web giúp người dùng duyệt và tìm kiếm dễ dàng."
+  },
+  {
+    "id": "tm531",
+    "question": "Theo một số nghiên cứu, khách hàng cần có khả năng trở về trang chủ của website với điều kiện nào sau đây?",
+    "options": [
+      "Chỉ với một cái nhấp chuột",
+      "Hơn 3 cái nhấp chuột",
+      "Trong vòng 10 phút hoặc kém hơn",
+      "Không cần nhấp chuột"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo nghiên cứu khả năng sử dụng (usability), người dùng cần quay về trang chủ chỉ với 1 cú nhấp chuột (ví dụ bấm vào logo ở mọi trang)."
+  },
+  {
+    "id": "tm532",
+    "question": "Một module trên website cho phép người xem tự do đăng nhập, đặt câu hỏi, bình luận và trao đổi ý kiến gọi là:",
+    "options": [
+      "Danh sách chung",
+      "Chat group",
+      "Diễn đàn thảo luận điện tử",
+      "Danh sách thảo luận qua email"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Diễn đàn thảo luận điện tử (Discussion forum) là module cho phép người xem đăng nhập, đặt câu hỏi, bình luận và trao đổi ý kiến không đồng bộ."
+  },
+  {
+    "id": "tm533",
+    "question": "GS. Chi mua một e-book từ một nhà xuất bản qua mạng. Trong khi đang download tài liệu về thì máy tính gặp sự cố mất điện. Khi kết nối lại và bắt đầu download lại tài liệu thì nhận được thông báo rằng quá trình download đã hoàn tất. GS. Chi phải làm gì tiếp theo?",
+    "options": [
+      "Chức năng hỗ trợ về sản phẩm - product support function.",
+      "Chức năng cung cấp dịch vụ khách hàng - customer service function.",
+      "Chức năng giới thiệu sản phẩm - product presentation function",
+      "Chức năng thực hiện đơn hàng - order fulfillment function."
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Khi gặp sự cố tải e-book bị báo hoàn tất dù mất điện giữa chừng, GS. Chi cần liên hệ chức năng cung cấp dịch vụ khách hàng (Customer service function) để cấp lại lượt tải."
+  },
+  {
+    "id": "tm534",
+    "question": "Bán hàng, quảng cáo và hỗ trợ khách hàng trực tuyến là ví dụ về mảng hoạt động nào trong thương mại điện tử?",
+    "options": [
+      "Back-office operations.",
+      "Thực hiện đơn hàng - order fulfillment.",
+      "Dịch vụ khách hàng - customer service.",
+      "Hoạt động bán hàng - front-office operations."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Bán hàng, quảng cáo và hỗ trợ khách hàng trực tiếp thuộc hoạt động tiền sảnh/tuyến trước (Front-office operations)."
+  },
+  {
+    "id": "tm535",
+    "question": "Mỗi lần khách hàng đặt hàng một đĩa CD từ cửa hàng bán đĩa nhạc trực tuyến, phần mềm quản lý kho hàng thông báo rằng một chiếc đĩa loại đó đã được đặt hàng. Đây là ví dụ về:",
+    "options": [
+      "Chức năng thực hiện đơn hàng - order fulfillment function",
+      "Chức năng hỗ trợ sản phẩm - product support function.",
+      "Chức năng cung cấp dịch vụ khách hàng - customer service function",
+      "Chức năng đặt hàng trực tuyến - order entry function."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Hệ thống quản lý kho tự động ghi nhận đơn đặt đĩa CD để chuẩn bị xuất kho thuộc chức năng thực hiện đơn hàng (Order fulfillment function)."
+  },
+  {
+    "id": "tm536",
+    "question": "Cá nhân giàu có đóng góp quỹ và có thể là kiến thức chuyên môn trong giai đoạn đầu tiên xây dựng một doanh nghiệp mới được gọi là gì?",
+    "options": [
+      "Nhà đầu tư mạo hiểm - venture capitalist.",
+      "Lồng ấp - incubator",
+      "Nhà đầu tư thiên thần - angel investor.",
+      "Doanh nhân – entrepreneur"
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Nhà đầu tư thiên thần (Angel investor) là cá nhân giàu có góp vốn và thường chia sẻ cả kinh nghiệm/kiến thức chuyên môn cho startup ở giai đoạn rất sớm."
+  },
+  {
+    "id": "tm537",
+    "question": "Hệ thống đặt tên cho các máy tính kết nối vào Internet được gọi là gì?",
+    "options": [
+      "Domain name.",
+      "URL name.",
+      "Host name.",
+      "ISP address."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Domain name (Tên miền) là hệ thống đặt tên dễ nhớ bằng chữ tương ứng với địa chỉ IP của các máy tính/máy chủ kết nối Internet.",
+    "examNote": "File Word gốc bị lỗi ký tự gõ ('Hệ ` vào Internet...'), đã khôi phục nguyên văn chuẩn giáo trình Turban về Domain name."
+  },
+  {
+    "id": "tm538",
+    "question": "Bước đầu tiên trong việc xây dựng một đơn vị kinh doanh mới là gì?",
+    "options": [
+      "Tìm kiếm nguồn vốn cần thiết để đảm bảo sự thành công - find the money needed to make the business successful.",
+      "Xác định những nhu cầu hiện tại chưa được đáp ứng của người tiêu dùng hoặc doanh nghiệp - identify a consumer or business need that isn’t presently being met.",
+      "Xem xét toàn bộ các cơ hội kinh doanh hiện hữu - investigate all existing opportunities.",
+      "Xây dựng kế hoạch kinh doanh - write a business case."
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo Turban, bước đầu tiên khi xây dựng đơn vị kinh doanh mới là xác định nhu cầu hiện tại chưa được đáp ứng của người tiêu dùng hoặc doanh nghiệp."
+  },
+  {
+    "id": "tm539",
+    "question": "Trong thương mại điện tử, các hoạt động sau là ví dụ về hoạt động hỗ trợ khách hàng trực tuyến, NGOẠI TRỪ",
+    "options": [
+      "Cung cấp dữ liệu kịp thời ngay trên website - timeliness of data on the Web site.",
+      "Sự hiện diện của website - site availability.",
+      "Hỗ trợ đối với sản phẩm hư hỏng - product failure rate.",
+      "Thời gian trả lời - response time."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Tỷ lệ sản phẩm hư hỏng (product failure rate) thuộc chất lượng sản phẩm vật lý, KHÔNG phải chỉ tiêu hoạt động hỗ trợ khách hàng trực tuyến trên website."
+  },
+  {
+    "id": "tm540",
+    "question": "Với mức thiệt hại trên 1.2 tỷ USD, thiệt hại lớn nhất trong lịch sử các công ty dot.com xảy ra với:",
+    "options": [
+      "Webvan.",
+      "E-Toys.",
+      "Amazon.com.",
+      "Kozmo.com."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Webvan (siêu thị tạp hóa trực tuyến) phá sản năm 2001 với khoản lỗ trên 1,2 tỷ USD — vụ đổ vỡ lớn nhất lịch sử bong bóng dot.com."
+  },
+  {
+    "id": "tm541",
+    "question": "Khi đánh giá một dự án thương mại điện tử, việc đảm bảo hệ thống máy tính, hệ điều hành của hệ thống thương mại điện tử mới tương thích với hệ thống hiện tại được gọi là gì?",
+    "options": [
+      "Information requirements",
+      "Flexibility.",
+      "User friendliness.",
+      "Hardware and software resources."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Hardware and software resources đánh giá mức độ tương thích về máy tính, hệ điều hành và hạ tầng phần mềm mới với hệ thống hiện tại."
+  },
+  {
+    "id": "tm542",
+    "question": "1 chợ điện tử e-market liên kết nhiều người mua và nhiều người bán với nhau gọi là?",
+    "options": [
+      "Đấu thầu",
+      "Đấu giá",
+      "Mua sắm trực tuyến",
+      "Sàn giao dịch"
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Sàn giao dịch (Exchange) là chợ điện tử kết nối nhiều người mua với nhiều người bán trên cùng một nền tảng."
+  },
+  {
+    "id": "tm543",
+    "question": "Những nội dung thông tin không bao giờ được truy cập qua web được gọi là gì?",
+    "options": [
+      "Thông tin nội bộ - local content",
+      "Thông tin thương mại – commodity content",
+      "Thông tin đặc biệt – premium content",
+      "Thông tin dành cho thành viên – member content."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Local content (Thông tin nội bộ) là những dữ liệu chỉ dùng cục bộ bên trong doanh nghiệp, không bao giờ cho phép truy cập qua web."
+  },
+  {
+    "id": "tm544",
+    "question": "Kế toán và logistics là hai ví dụ về mảng hoạt động nào khi triển khai thương mại điện tử? Accounting and logistics are examples of:",
+    "options": [
+      "Dịch vụ vận chuyển - transportation services.",
+      "Thực hiện đơn hàng - order fulfillment",
+      "Back-office operations.",
+      "Dịch vụ khách hàng - customer service."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Kế toán, quản lý kho và logistics là các nghiệp vụ hậu cần tuyến sau (Back-office operations)."
+  },
+  {
+    "id": "tm545",
+    "question": "Việc tổ chức nhận hàng trả lại từ những khách hàng không hài lòng đến người cung cấp được gọi là gì?",
+    "options": [
+      "order fulfillment",
+      "logistics.",
+      "reverse logistics.",
+      "front-office operations."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Reverse logistics (Logistics ngược) là quy trình tổ chức tiếp nhận, vận chuyển và xử lý hàng hóa trả lại từ khách hàng về nhà cung cấp."
+  },
+  {
+    "id": "tm546",
+    "question": "Dr. Van truy cập một website ở đó có chức năng truy cập tiếp vào các thông tin được cá biệt hóa theo đúng nhu cầu của cô, đây là ví dụ về mô hình gì?",
+    "options": [
+      "Sàn giao dịch",
+      "Cổng thông tin",
+      "Trình duyệt",
+      "Cửa hàng trực tuyến"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Cổng thông tin (Portal) là cửa ngõ tập trung cho phép truy cập tiếp tới nhiều nguồn thông tin được cá biệt hóa theo nhu cầu người dùng."
+  },
+  {
+    "id": "tm547",
+    "question": "Một gói phần mềm tập hợp các công cụ thương mại điện tử, các module và components tích hợp với nhau trong một hệ thống thương mại điện tử gọi là gì?",
+    "options": [
+      "Một gói phần mềm theo chức năng",
+      "Trọn gói phần mềm về TMĐT",
+      "Phần mềm trang chủ bán hàng",
+      "Một catalog điện tử"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Trọn gói phần mềm về TMĐT (E-commerce suite) tích hợp sẵn các công cụ, module và thành phần cần thiết trong một hệ thống đồng bộ."
+  },
+  {
+    "id": "tm548",
+    "question": "Công ty Ecom Pro sản xuất và bán các loại hàng điện tử dưới nhiều nhãn hiệu khác nhau, có một số website riêng cho từng nhãn hiệu này. Công ty quyết định tập hợp tất cả các website riêng lẻ đó vào một website, từ đó liên kết đến các website riêng, bên cạnh đó cung cấp thông tin chung về công ty, thông tin hỗ trợ khách hàng, ban quản lý, lịch sử công ty… Đây là ví dụ về:",
+    "options": [
+      "Đấu thầu – a reserve auction.",
+      "Cổng thông tin – a portal.",
+      "Cửa hàng trực tuyến – a storefront",
+      "E-procurement"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Tập hợp tất cả website các nhãn hiệu riêng lẻ về một trang cửa ngõ chung kèm thông tin doanh nghiệp và hỗ trợ khách hàng là mô hình Cổng thông tin (Portal)."
+  },
+  {
+    "id": "tm549",
+    "question": "Trong quá trình giao dịch trực tuyến, website bán hàng cung cấp các phiếu mua hàng, phiếu giảm giá, dịch vụ miễn phí được gọi là gì?",
+    "options": [
+      "Bán thêm các sản phẩm dịch vụ khác - up selling.",
+      "Bán sản phẩm dịch vụ liên quan - cross selling.",
+      "Bình luận - comment.",
+      "Xúc tiến - promotion."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Cung cấp phiếu mua hàng, phiếu giảm giá và dịch vụ miễn phí để kích thích mua sắm là hoạt động xúc tiến (Promotion)."
+  },
+  {
+    "id": "tm550",
+    "question": "FTU lập ra danh mục các câu hỏi và câu trả lời mà sinh viên mới vào trường hay quan tâm dựa trên một điều tra quy mô trong vài năm. Đây là hình thức gì?",
+    "options": [
+      "Ứng dụng chiến lược khách hàng trung tâm - a customer-centric intelligence application.",
+      "Ứng dụng chiến lược giao tiếp với khách hàng - a customer-facing application.",
+      "Bảng câu hỏi - a FAQ page.",
+      "Hoạt động trực tuyến - online networking."
+    ],
+    "correct": [
+      2
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Danh mục câu hỏi thường gặp kèm câu trả lời chuẩn bị sẵn dựa trên thắc mắc phổ biến của sinh viên là trang FAQ (Frequently Asked Questions)."
+  },
+  {
+    "id": "tm551",
+    "question": "GS. Dang lên website của công ty DennVN để mua một chiếc máy tính. Trong quá trình mua hàng, GS. Dang lựa chọn linh kiện và cấu hình máy tính phù hợp và nhận được mức giá cụ thể đối với từng loại máy tính bà xem xét và thời hạn giao hàng đối với từng loại. Đây là ví dụ về hoạt động nào?",
+    "options": [
+      "Hỗ trợ sau khi mua - postpurchase support.",
+      "Hỗ trợ khách hàng trong suốt quá trình mua hàng - customer support during purchase.",
+      "Hỗ trợ trước khi mua - pre-purchase support.",
+      "Giao hàng - purchase dispatch."
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Công cụ cho phép chọn cấu hình, xem giá cụ thể và thời hạn giao hàng ngay trong lúc đang lựa chọn mua là hỗ trợ khách hàng trong suốt quá trình mua hàng."
+  },
+  {
+    "id": "tm552",
+    "question": "Yêu cầu về thống nhất “consistency” trong thiết kế website nhằm mục tiêu nào sau đây?",
+    "options": [
+      "Đảm bảo rằng các trang web phải nhất quán với nhau",
+      "Đảm bảo rằng tất cả visitors tìm thấy được những gì mà họ cần tìm",
+      "Đảm bảo rằng các khách hàng được đối xử như nhau khi họ tiếp xúc với dịch vụ khách hàng",
+      "Đảm bảo rằng các tin nhắn được gửi đến cho những khách hàng đã tiếp xúc với công ty là nhất quán"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Yêu cầu nhất quán (Consistency) trong thiết kế website nhằm đảm bảo bố cục, phong cách và điều hướng giữa các trang web nhất quán với nhau."
+  },
+  {
+    "id": "tm553",
+    "question": "Theo một số nghiên cứu, người xem website nên tìm được thông tin họ quan tâm với điều kiện nào sau đây?",
+    "options": [
+      "Chỉ với một cái nhấp chuột",
+      "Hơn 3 cái nhấp chuột",
+      "Không cần nhấp chuột",
+      "Trong vòng 10 phút hoặc kém hơn"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Theo bộ đề gốc Turban/NEU, câu hỏi này gắn với quy tắc tìm thông tin trong 3 cú nhấp chuột (file đề gốc ghi 'Hơn 3 cái nhấp chuột' và chấm đáp án này).",
+    "examNote": "Quy tắc chuẩn trong giáo trình Turban là 'trong vòng 3 cú nhấp chuột' (Three-Click Rule / ≤ 3 clicks), nhưng ngân hàng đề gốc dịch nhầm thành 'Hơn 3 cái nhấp chuột' và chấm đáp án này."
+  },
+  {
+    "id": "tm554",
+    "question": "Khi TS. Vu vừa hoàn thành đơn đặt hàng mua một hộp mực in cho máy in của mình, website của công ty TA lập tức đưa ra gợi ý về hộp mực màu cho loại máy in đó và các loại giấy in phù hợp. Đây là ví dụ về hình thức bán hàng nào?",
+    "options": [
+      "Bán thêm sản phẩm dịch vụ gia tăng - up-selling.",
+      "Thu hút khách hàng tiềm năng - prospecting.",
+      "Chương trình xác định khách hàng trung thành - a customer loyalty program.",
+      "Bán những sản phẩm liên quan - cross-selling."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Gợi ý mua thêm hộp mực màu và giấy in liên quan tới hộp mực in vừa đặt là hình thức bán chéo sản phẩm liên quan (Cross-selling)."
+  },
+  {
+    "id": "tm555",
+    "question": "Để triển khai dự án thương mại điện tử thành công, yếu tố nào sau đây đóng vai trò quan trọng nhất?",
+    "options": [
+      "Sự phối hợp giữa chuyên gia công nghệ, kinh doanh và thương mại điện tử",
+      "Ban lãnh đạo am hiểu thương mại điện tử",
+      "Đội ngũ kỹ sư tin học tốt",
+      "Đội ngũ chuyên gia thương mại điện tử"
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Yếu tố quan trọng nhất quyết định thành công của dự án TMĐT là sự phối hợp chặt chẽ giữa chuyên gia công nghệ, kinh doanh và thương mại điện tử."
+  },
+  {
+    "id": "tm556",
+    "question": "Dr. Hoa mua và download một phần mềm tường lửa trực tuyến. Sau khi cài đặt phần mềm này trên máy tính xong, cô phát hiện ra máy tính không thể kết nối Internet được. Dr. Hoa truy cập vào website của nhà cung cấp phần mềm, xem mục FAQ của phần mềm này và tìm được cách khắc phục sự cố. Đây là ví dụ minh họa hoạt động nào?",
+    "options": [
+      "Chức năng hỗ trợ về sản phẩm - product support function.",
+      "Chức năng giới thiệu sản phẩm - product presentation function.",
+      "Chức năng cung cấp dịch vụ khách hàng - customer service function.",
+      "Chức năng thực hiện đơn hàng - order fulfillment function."
+    ],
+    "correct": [
+      0
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Tra cứu mục FAQ trên website nhà cung cấp để khắc phục lỗi kỹ thuật sau khi cài phần mềm thuộc chức năng hỗ trợ về sản phẩm (Product support function)."
+  },
+  {
+    "id": "tm557",
+    "question": "Việc đánh giá khả năng mở rộng của hệ thống thương mại điện tử theo nhiều chiều khác nhau để có thể cung cấp thêm các sản phẩm dịch vụ mới được gọi là gì?",
+    "options": [
+      "Flexibility.",
+      "Hardware and software resources.",
+      "Information requirements",
+      "Scalability."
+    ],
+    "correct": [
+      3
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Scalability (Khả năng mở rộng) đánh giá khả năng hệ thống mở rộng theo nhiều chiều khi tăng lưu lượng hoặc bổ sung sản phẩm, dịch vụ mới."
+  },
+  {
+    "id": "tm558",
+    "question": "Một nhóm người cùng có một số mối quan tâm và giao tiếp với nhau qua email list đc gọi là gì?",
+    "options": [
+      "Chat group",
+      "Danh sách thảo luận qua email",
+      "Danh sách chung",
+      "Diễn đàn thảo luận điện tử"
+    ],
+    "correct": [
+      1
+    ],
+    "type": "single",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "sources": [
+      "DUONG-DOCX"
+    ],
+    "explanation": "Một nhóm người có chung mối quan tâm và giao tiếp trao đổi qua email list được gọi là Danh sách thảo luận qua email (Mailing/Discussion list)."
   }
 ];

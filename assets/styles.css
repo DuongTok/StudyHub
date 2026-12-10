@@ -491,6 +491,58 @@ button { font-family: inherit; cursor: pointer; }
 .option-btn.correct .option-key { background: var(--success); color: #fff; }
 .option-btn.wrong .option-key { background: var(--danger); color: #fff; }
 
+.option-shortcut {
+  flex-shrink: 0;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-muted);
+  color: var(--text-muted);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  display: inline-grid;
+  place-items: center;
+  margin-top: 2px;
+  opacity: 0.85;
+}
+
+.option-btn:hover:not(:disabled) .option-shortcut,
+.option-btn.selected .option-shortcut {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.kbd-hint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.85rem;
+}
+
+.kbd-hint kbd {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.1rem 0.38rem;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: var(--bg-muted);
+  color: var(--text-secondary);
+}
+
+@media (max-width: 640px) {
+  .option-shortcut,
+  .kbd-hint {
+    display: none;
+  }
+}
+
 /* Callouts */
 .callout {
   padding: 0.95rem 1.1rem;

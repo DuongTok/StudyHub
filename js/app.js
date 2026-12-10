@@ -324,6 +324,23 @@
     const qById = new Map(data.questions.map((q) => [q.id, q]));
     const ms = getMatrixSummary();
 
+    if (Array.isArray(data.customExams) && data.customExams.length) {
+      data.customExams.forEach((m) => {
+        presets.push({
+          id: m.id,
+          group: 'custom-fixed',
+          number: m.number,
+          name: m.name,
+          desc: m.desc || formatSourceSpread(m.sourceCounts) || `${m.questionIds.length} câu hỏi chọn lọc.`,
+          originalSourceCount: m.originalSourceCount,
+          sourceCounts: m.sourceCounts,
+          durationMin: m.durationMin || Math.max(25, Math.round(m.questionIds.length * 0.9)),
+          count: m.questionIds.length,
+          build: () => m.questionIds.map((id) => qById.get(id)).filter(Boolean),
+        });
+      });
+    }
+
     if (Array.isArray(data.matrixExams) && data.matrixExams.length) {
       data.matrixExams.forEach((m) => {
         presets.push({
@@ -1029,6 +1046,146 @@
     `;
   }
 
+  function getVisibleExamQuestions() {
+    const ex = state.exam;
+    if (!ex.active) return [];
+    const allQs = ex.active.questions;
+    return ex.submitted && ex.reviewWrongOnly
+      ? allQs.filter((q) => !isSelectionCorrect(ex.answers[q.id] || [], q.correct))
+      : allQs;
+  }
+
+  function selectPracticeOption(q, optIdx) {
+    if (!q || state.practice.checked[q.id] || optIdx < 0 || optIdx >= q.options.length) return;
+    if (q.type === 'single') {
+      state.practice.drafts[q.id] = [optIdx];
+      state.practice.checked[q.id] = true;
+      recordAnswer(q.id, isSelectionCorrect([optIdx], q.correct));
+    } else {
+      const cur = state.practice.drafts[q.id] || [];
+      state.practice.drafts[q.id] = cur.includes(optIdx)
+        ? cur.filter((x) => x !== optIdx)
+        : [...cur, optIdx];
+    }
+    render();
+  }
+
+  function stepPractice(delta, listLen) {
+    if (listLen <= 0) return;
+    const nextIdx = Math.max(0, Math.min(listLen - 1, state.practice.index + delta));
+    if (nextIdx === state.practice.index) return;
+    state.practice.index = nextIdx;
+    state.practice.flipped = false;
+    render();
+  }
+
+  function selectExamOption(q, optIdx) {
+    const ex = state.exam;
+    if (!q || !ex.active || ex.submitted || optIdx < 0 || optIdx >= q.options.length) return;
+    if (q.type === 'single') {
+      ex.answers[q.id] = [optIdx];
+    } else {
+      const cur = ex.answers[q.id] || [];
+      ex.answers[q.id] = cur.includes(optIdx)
+        ? cur.filter((x) => x !== optIdx)
+        : [...cur, optIdx];
+    }
+    render();
+  }
+
+  function stepExam(delta, visibleLen) {
+    const ex = state.exam;
+    if (!ex.active || visibleLen <= 0) return;
+    const nextIdx = Math.max(0, Math.min(visibleLen - 1, ex.index + delta));
+    if (nextIdx === ex.index) return;
+    ex.index = nextIdx;
+    render();
+  }
+
+  function handleQuizKeydown(e) {
+    if (!e || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (state.zoomImage) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        state.zoomImage = null;
+        render();
+      }
+      return;
+    }
+    if (state.ai?.modalOpen || isEssayMode()) return;
+    const t = e.target;
+    const tag = t && t.tagName ? t.tagName.toUpperCase() : '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || t?.isContentEditable) return;
+
+    const key = e.key || '';
+    const code = e.code || '';
+    let numIdx = -1;
+    if (key >= '1' && key <= '5') {
+      numIdx = Number(key) - 1;
+    } else if (key === 'Process' && !e.shiftKey && /^(Digit|Numpad)[1-5]$/.test(code)) {
+      numIdx = Number(code.slice(-1)) - 1;
+    }
+
+    if (state.view === 'practice') {
+      const pList = getPracticeList();
+      if (!pList.length) return;
+      const curPQ = pList[state.practice.index];
+      if (key === 'ArrowLeft') {
+        e.preventDefault();
+        stepPractice(-1, pList.length);
+        return;
+      }
+      if (key === 'ArrowRight') {
+        e.preventDefault();
+        stepPractice(1, pList.length);
+        return;
+      }
+      if (numIdx >= 0 && state.practice.mode !== 'flashcard' && curPQ && numIdx < curPQ.options.length) {
+        if (!state.practice.checked[curPQ.id]) {
+          e.preventDefault();
+          selectPracticeOption(curPQ, numIdx);
+        }
+        return;
+      }
+      if ((key === ' ' || key === 'Enter') && state.practice.mode === 'flashcard' && tag !== 'BUTTON' && tag !== 'A') {
+        e.preventDefault();
+        state.practice.flipped = !state.practice.flipped;
+        render();
+        return;
+      }
+      if (key === 'Enter' && curPQ && curPQ.type === 'multi' && !state.practice.checked[curPQ.id] && tag !== 'BUTTON' && tag !== 'A') {
+        const sel = state.practice.drafts[curPQ.id] || [];
+        if (sel.length > 0) {
+          e.preventDefault();
+          state.practice.checked[curPQ.id] = true;
+          recordAnswer(curPQ.id, isSelectionCorrect(sel, curPQ.correct));
+          render();
+        }
+      }
+      return;
+    }
+
+    if (state.view === 'exam' && state.exam.active) {
+      const visibleQs = getVisibleExamQuestions();
+      if (!visibleQs.length) return;
+      const curEQ = visibleQs[state.exam.index];
+      if (key === 'ArrowLeft') {
+        e.preventDefault();
+        stepExam(-1, visibleQs.length);
+        return;
+      }
+      if (key === 'ArrowRight') {
+        e.preventDefault();
+        stepExam(1, visibleQs.length);
+        return;
+      }
+      if (numIdx >= 0 && !state.exam.submitted && curEQ && numIdx < curEQ.options.length) {
+        e.preventDefault();
+        selectExamOption(curEQ, numIdx);
+      }
+    }
+  }
+
   function renderPractice() {
     const data = curData();
     const sub = curSubjectProgress();
@@ -1165,8 +1322,14 @@
             }
           </div>
           <div class="row-between">
-            <button class="btn btn-outline" id="prac-prev" ${p.index === 0 ? 'disabled' : ''}>← Thẻ trước</button>
-            <button class="btn btn-primary" id="prac-next" ${p.index >= list.length - 1 ? 'disabled' : ''}>Thẻ tiếp →</button>
+            <button class="btn btn-outline" id="prac-prev" title="Phím tắt: ←" ${p.index === 0 ? 'disabled' : ''}>← Thẻ trước</button>
+            <button class="btn btn-primary" id="prac-next" title="Phím tắt: →" ${p.index >= list.length - 1 ? 'disabled' : ''}>Thẻ tiếp →</button>
+          </div>
+          <div class="kbd-hint">
+            <span>Phím tắt:</span>
+            <kbd>←</kbd> <kbd>→</kbd> <span>chuyển thẻ</span>
+            <span>·</span>
+            <kbd>Space</kbd> <span>lật thẻ</span>
           </div>
         </div>
       `;
@@ -1219,9 +1382,10 @@
                   cls += ' selected';
                 }
                 return `
-                  <button class="${cls}" ${isChecked ? 'disabled' : ''} data-prac-opt="${idx}">
+                  <button class="${cls}" ${isChecked ? 'disabled' : ''} data-prac-opt="${idx}" title="Phím tắt: ${idx + 1}">
                     <span class="option-key">${LETTERS[idx]}</span>
                     <span style="flex:1;">${esc(opt)}</span>
+                    <span class="option-shortcut" aria-hidden="true">${idx + 1}</span>
                   </button>
                 `;
               })
@@ -1234,9 +1398,16 @@
               ${!isChecked ? `<button class="btn btn-outline btn-sm" id="prac-reveal">Xem đáp án</button>` : `<button class="btn btn-outline btn-sm" id="prac-redo">Làm lại câu này</button>`}
             </div>
             <div class="row">
-              <button class="btn btn-outline" id="prac-prev" ${p.index === 0 ? 'disabled' : ''}>← Trước</button>
-              <button class="btn btn-primary" id="prac-next" ${p.index >= list.length - 1 ? 'disabled' : ''}>Tiếp →</button>
+              <button class="btn btn-outline" id="prac-prev" title="Phím tắt: ←" ${p.index === 0 ? 'disabled' : ''}>← Trước</button>
+              <button class="btn btn-primary" id="prac-next" title="Phím tắt: →" ${p.index >= list.length - 1 ? 'disabled' : ''}>Tiếp →</button>
             </div>
+          </div>
+
+          <div class="kbd-hint">
+            <span>Phím tắt:</span>
+            <kbd>1</kbd>–<kbd>${curQ.options.length}</kbd> <span>chọn đáp án ${LETTERS[0]}–${LETTERS[curQ.options.length - 1] || LETTERS[3]}</span>
+            <span>·</span>
+            <kbd>←</kbd> <kbd>→</kbd> <span>chuyển câu trước / sau</span>
           </div>
 
           ${
@@ -1268,9 +1439,11 @@
     const sub = curSubjectProgress();
 
     if (!ex.active) {
+      const customFixed = presets.filter((p) => p.group === 'custom-fixed');
       const fixedMatrix = presets.filter((p) => p.group === 'matrix-fixed');
       const randomMatrix = presets.find((p) => p.group === 'matrix-random');
-      const otherPresets = presets.filter((p) => p.group !== 'matrix-fixed' && p.group !== 'matrix-random');
+      const otherPresets = presets.filter((p) => p.group !== 'custom-fixed' && p.group !== 'matrix-fixed' && p.group !== 'matrix-random');
+      const doneCustomCount = customFixed.filter((p) => sub.examHistory[p.id]).length;
       const doneMatrixCount = fixedMatrix.filter((p) => sub.examHistory[p.id]).length;
       const ms = getMatrixSummary();
 
@@ -1279,9 +1452,62 @@
           <div class="page-header">
             <div>
               <h1 class="page-title">Thi thử — ${esc(curSubjectMeta().name)}</h1>
-              <p class="page-desc">Bộ ${fixedMatrix.length || 10} đề chuẩn Ma trận chương trình (${ms.total} câu · ${ms.durationMin} phút) trải đều từ các nguồn đề chuẩn, tính giờ và chấm thang 10</p>
+              <p class="page-desc">Bộ ${fixedMatrix.length || 10} đề chuẩn Ma trận chương trình (${ms.total} câu · ${ms.durationMin} phút)${customFixed.length ? ` cùng ${customFixed.length} bộ đề riêng` : ''} — tính giờ và chấm thang 10</p>
             </div>
           </div>
+
+          ${
+            customFixed.length
+              ? `
+            <div class="stack-md">
+              <div class="row-between">
+                <div>
+                  <h2 style="margin:0;font-size:1.08rem;font-weight:800;">Bộ ${customFixed.length} Đề riêng (${esc(customFixed[0].name)} – ${esc(customFixed[customFixed.length - 1].name)})</h2>
+                  <div style="font-size:0.83rem;color:var(--text-secondary);margin-top:0.15rem;">
+                    Tổng ${customFixed.reduce((acc, p) => acc + p.count, 0)} câu trích từ file Word "câu hỏi", chia đều không trùng lặp · Đã hoàn thành ${doneCustomCount}/${customFixed.length} đề
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid-2">
+                ${customFixed
+                  .map((p) => {
+                    const hist = sub.examHistory[p.id];
+                    return `
+                      <div class="card stack-sm" style="justify-content:space-between;${hist ? 'border-color:var(--success);' : 'border-color:var(--primary);'}">
+                        <div>
+                          <div class="row-between" style="margin-bottom:0.45rem;">
+                            <div class="row">
+                              <span class="tag tag-primary">${esc(p.name)}</span>
+                              <span class="tag">${p.count} câu · ${p.durationMin}p</span>
+                            </div>
+                            ${
+                              hist
+                                ? `<span class="tag tag-success">Cao nhất: ${hist.bestScore10.toFixed(2)}/10</span>`
+                                : `<span class="tag">Chưa làm</span>`
+                            }
+                          </div>
+                          <h3 style="margin:0 0 0.3rem;font-size:1.01rem;font-weight:700;">${esc(p.name)}</h3>
+                          <p style="margin:0;font-size:0.8rem;color:var(--text-secondary);line-height:1.45;">
+                            ${esc(p.desc)}
+                          </p>
+                        </div>
+                        <div class="row-between" style="padding-top:0.35rem;">
+                          <span style="font-size:0.76rem;color:var(--text-muted);">
+                            ${hist ? `Đã làm ${hist.attempts} lượt (gần nhất ${hist.lastScore10.toFixed(2)})` : `${p.count} câu từ file "câu hỏi.docx"`}
+                          </span>
+                          <button class="btn ${hist ? 'btn-outline' : 'btn-primary'} btn-sm" data-exam-start="${p.id}">
+                            ${hist ? 'Thi lại' : 'Bắt đầu'}
+                          </button>
+                        </div>
+                      </div>
+                    `;
+                  })
+                  .join('')}
+              </div>
+            </div>`
+              : ''
+          }
 
           ${
             fixedMatrix.length
@@ -1392,10 +1618,7 @@
     }
 
     const allQs = ex.active.questions;
-    const visibleQs =
-      ex.submitted && ex.reviewWrongOnly
-        ? allQs.filter((q) => !isSelectionCorrect(ex.answers[q.id] || [], q.correct))
-        : allQs;
+    const visibleQs = getVisibleExamQuestions();
     if (ex.index >= visibleQs.length) ex.index = Math.max(0, visibleQs.length - 1);
     const curQ = visibleQs[ex.index];
     const answeredCount = allQs.filter((q) => (ex.answers[q.id] || []).length > 0).length;
@@ -1520,9 +1743,10 @@
                       cls += ' selected';
                     }
                     return `
-                      <button class="${cls}" ${ex.submitted ? 'disabled' : ''} data-exam-opt="${idx}">
+                      <button class="${cls}" ${ex.submitted ? 'disabled' : ''} data-exam-opt="${idx}" title="Phím tắt: ${idx + 1}">
                         <span class="option-key">${LETTERS[idx]}</span>
                         <span style="flex:1;">${esc(opt)}</span>
+                        <span class="option-shortcut" aria-hidden="true">${idx + 1}</span>
                       </button>
                     `;
                   })
@@ -1543,8 +1767,15 @@
               }
 
               <div class="row-between" style="margin-top:1.25rem;">
-                <button class="btn btn-outline" id="exam-prev" ${ex.index === 0 ? 'disabled' : ''}>← Trước</button>
-                <button class="btn btn-primary" id="exam-next" ${ex.index >= visibleQs.length - 1 ? 'disabled' : ''}>Tiếp →</button>
+                <button class="btn btn-outline" id="exam-prev" title="Phím tắt: ←" ${ex.index === 0 ? 'disabled' : ''}>← Trước</button>
+                <button class="btn btn-primary" id="exam-next" title="Phím tắt: →" ${ex.index >= visibleQs.length - 1 ? 'disabled' : ''}>Tiếp →</button>
+              </div>
+
+              <div class="kbd-hint">
+                <span>Phím tắt:</span>
+                <kbd>1</kbd>–<kbd>${curQ.options.length}</kbd> <span>chọn đáp án ${LETTERS[0]}–${LETTERS[curQ.options.length - 1] || LETTERS[3]}</span>
+                <span>·</span>
+                <kbd>←</kbd> <kbd>→</kbd> <span>chuyển câu trước / sau</span>
               </div>
 
               ${renderAiTutorDrawer(curQ, ex.answers[curQ.id] || [], ex.submitted || state.aiConfig.allowInActiveExam)}
@@ -1990,21 +2221,7 @@
     const curPQ = pList[state.practice.index];
     if (curPQ) {
       document.querySelectorAll('[data-prac-opt]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          if (state.practice.checked[curPQ.id]) return;
-          const optIdx = Number(btn.getAttribute('data-prac-opt'));
-          if (curPQ.type === 'single') {
-            state.practice.drafts[curPQ.id] = [optIdx];
-            state.practice.checked[curPQ.id] = true;
-            recordAnswer(curPQ.id, isSelectionCorrect([optIdx], curPQ.correct));
-          } else {
-            const cur = state.practice.drafts[curPQ.id] || [];
-            state.practice.drafts[curPQ.id] = cur.includes(optIdx)
-              ? cur.filter((x) => x !== optIdx)
-              : [...cur, optIdx];
-          }
-          render();
-        });
+        btn.addEventListener('click', () => selectPracticeOption(curPQ, Number(btn.getAttribute('data-prac-opt'))));
       });
       document.getElementById('prac-check-multi')?.addEventListener('click', () => {
         const sel = state.practice.drafts[curPQ.id] || [];
@@ -2031,16 +2248,8 @@
         render();
       });
     }
-    document.getElementById('prac-prev')?.addEventListener('click', () => {
-      state.practice.index = Math.max(0, state.practice.index - 1);
-      state.practice.flipped = false;
-      render();
-    });
-    document.getElementById('prac-next')?.addEventListener('click', () => {
-      state.practice.index = Math.min(pList.length - 1, state.practice.index + 1);
-      state.practice.flipped = false;
-      render();
-    });
+    document.getElementById('prac-prev')?.addEventListener('click', () => stepPractice(-1, pList.length));
+    document.getElementById('prac-next')?.addEventListener('click', () => stepPractice(1, pList.length));
     document.querySelectorAll('[data-prac-jump]').forEach((btn) => {
       btn.addEventListener('click', () => {
         state.practice.index = Number(btn.getAttribute('data-prac-jump'));
@@ -2053,10 +2262,7 @@
     // Exam events
     if (state.view === 'exam' && state.exam.active) {
       const ex = state.exam;
-      const visibleQs =
-        ex.submitted && ex.reviewWrongOnly
-          ? ex.active.questions.filter((q) => !isSelectionCorrect(ex.answers[q.id] || [], q.correct))
-          : ex.active.questions;
+      const visibleQs = getVisibleExamQuestions();
       const curEQ = visibleQs[ex.index];
 
       document.getElementById('exam-submit-btn')?.addEventListener('click', submitExam);
@@ -2072,19 +2278,7 @@
       });
       if (curEQ) {
         document.querySelectorAll('[data-exam-opt]').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            if (ex.submitted) return;
-            const optIdx = Number(btn.getAttribute('data-exam-opt'));
-            if (curEQ.type === 'single') {
-              ex.answers[curEQ.id] = [optIdx];
-            } else {
-              const cur = ex.answers[curEQ.id] || [];
-              ex.answers[curEQ.id] = cur.includes(optIdx)
-                ? cur.filter((x) => x !== optIdx)
-                : [...cur, optIdx];
-            }
-            render();
-          });
+          btn.addEventListener('click', () => selectExamOption(curEQ, Number(btn.getAttribute('data-exam-opt'))));
         });
         document.getElementById('exam-flag-btn')?.addEventListener('click', () => {
           const i = ex.flags.indexOf(curEQ.id);
@@ -2093,14 +2287,8 @@
           render();
         });
       }
-      document.getElementById('exam-prev')?.addEventListener('click', () => {
-        ex.index = Math.max(0, ex.index - 1);
-        render();
-      });
-      document.getElementById('exam-next')?.addEventListener('click', () => {
-        ex.index = Math.min(visibleQs.length - 1, ex.index + 1);
-        render();
-      });
+      document.getElementById('exam-prev')?.addEventListener('click', () => stepExam(-1, visibleQs.length));
+      document.getElementById('exam-next')?.addEventListener('click', () => stepExam(1, visibleQs.length));
       document.querySelectorAll('[data-exam-jump]').forEach((btn) => {
         btn.addEventListener('click', () => {
           ex.index = Number(btn.getAttribute('data-exam-jump'));
@@ -2493,6 +2681,14 @@
         reader.readAsText(file);
       });
     }
+  }
+
+  if (window.__studyhubKeyHandler && typeof document.removeEventListener === 'function') {
+    document.removeEventListener('keydown', window.__studyhubKeyHandler);
+  }
+  window.__studyhubKeyHandler = handleQuizKeydown;
+  if (typeof document.addEventListener === 'function') {
+    document.addEventListener('keydown', handleQuizKeydown);
   }
 
   render();
