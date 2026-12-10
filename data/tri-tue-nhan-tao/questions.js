@@ -156,7 +156,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trí tuệ nhân tạo là gì?",
     "options": [
       "Trí tuệ máy móc",
-      "Ngành của khoa học máy tính",
+      "Ngành thuộc KHMT",
       "Trí tuệ con người",
       "Nơ ron sinh học"
     ],
@@ -177,7 +177,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Hệ chuyên gia là:",
     "options": [
       "Hệ thống giải toán",
-      "Hệ thống máy tính mô phỏng khả năng ra quyết định và giải quyết vấn đề của chuyên gia trong một lĩnh vực cụ thể",
+      "Hệ mô phỏng chuyên gia",
       "Hệ thống truyền dữ liệu",
       "Hệ thống xử lý dữ liệu"
     ],
@@ -261,7 +261,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Vai trò của học máy là gì?",
     "options": [
       "Phát triển các phần mềm máy tính",
-      "Nghiên cứu và xây dựng các kĩ thuật cho phép các hệ thống có thể \"học\"",
+      "Nghiên cứu kỹ thuật giúp hệ thống tự \"học\"",
       "Nghiên cứu và phát triển các kĩ thuật tính toán",
       "Nghiên cứu và phát triển các robốt"
     ],
@@ -283,7 +283,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Một mạng máy tính",
       "Nơ ron của bộ não con người",
-      "Mô hình tính toán được xây dựng dựa trên các mạng nơ ron sinh học",
+      "Mô hình từ nơ ron sinh học",
       "Không có phương án nào đúng"
     ],
     "correct": [
@@ -303,7 +303,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trí tuệ con người trong lĩnh vực trí tuệ nhân tạo được hiểu đúng nhất là:",
     "options": [
       "Trí tuệ máy móc do con người tạo ra",
-      "Đã có các định nghĩa về trí tuệ con người",
+      "Đã có các định nghĩa cụ thể",
       "Độ thông minh của bộ não con người",
       "Chỉ có dấu hiệu nhận biết"
     ],
@@ -345,7 +345,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Người máy là?",
     "options": [
       "Một loại máy móc do con người tạo ra",
-      "Một loại máy có thể thực hiện những công việc tự động bằng sự điều khiển của máy tính",
+      "Máy thực hiện việc tự động nhờ máy tính điều khiển",
       "Một loại máy có thể thực hiện những công việc một cách tự động",
       "Không có phương án nào đúng"
     ],
@@ -366,7 +366,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Tác tử trong trí tuệ nhân tạo là gì?",
     "options": [
       "Một chương trình phần mềm có thể tự sao chép",
-      "Một thực thể có thể cảm nhận môi trường và hành động lên nó",
+      "Thực thể cảm nhận và tác động lên môi trường",
       "Một hệ thống lưu trữ dữ liệu lớn",
       "Một thuật toán tìm kiếm tối ưu"
     ],
@@ -387,7 +387,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Đa tác tử là:",
     "options": [
       "Một hệ thống gồm nhiều tác tử (agent) phụ thuộc nhau, để giải quyết một hoặc nhiều vấn đề chung khác nhau",
-      "Một hệ thống gồm nhiều tác tử (agent) độc lập, tương tác với nhau để giải quyết một vấn đề chung hoặc thực hiện một nhiệm vụ nào đó",
+      "Hệ thống gồm nhiều tác tử độc lập, tương tác nhau để giải quyết vấn đề chung",
       "Một hệ thống gồm các tác tử tự sao chép",
       "Một thuật toán tìm kiếm nào đó"
     ],
@@ -409,7 +409,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Độ đo hiệu năng (Performance measure)",
       "Môi trường (Environment)",
-      "Bộ điều khiển hành động (Action controller)",
+      "Bộ điều khiển (Action controller)",
       "Cảm biến (Sensor)"
     ],
     "correct": [
@@ -430,7 +430,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Bộ điều nhiệt cơ học",
       "Tác tử tìm kiếm Google",
-      "Robot có khả năng thích nghi với địa hình mới",
+      "Robot tự thích nghi",
       "Cửa tự động đóng mở"
     ],
     "correct": [
@@ -451,7 +451,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Tri thức thu thập từ quá khứ",
       "Mục tiêu dài hạn",
-      "Cảm nhận hiện tại và luật điều kiện-hành động",
+      "Cảm nhận hiện tại và luật",
       "Suy diễn logic phức tạp"
     ],
     "correct": [
@@ -472,7 +472,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Thực hiện chính xác lệnh đã lập trình",
       "Phản ứng nhanh với môi trường",
-      "Quyết định hành vi dựa trên kinh nghiệm riêng",
+      "Tự quyết định dựa trên kinh nghiệm",
       "Chạy các chương trình nền hiệu quả"
     ],
     "correct": [
@@ -535,7 +535,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Không cần cảm biến",
       "Không cần mục tiêu cụ thể",
-      "Cân nhắc mức độ lợi ích của các hành động",
+      "Đánh giá mức độ hữu ích",
       "Chỉ sử dụng bảng điều khiển"
     ],
     "correct": [
@@ -577,7 +577,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Có khả năng học tập từ dữ liệu lớn",
       "Không cần cảm biến",
-      "Lưu trữ trạng thái nội tại để phản ánh những phần không quan sát được của môi trường",
+      "Lưu trữ trạng thái nội tại",
       "Không cần bộ kích hoạt"
     ],
     "correct": [
@@ -660,7 +660,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Hệ thống GQVĐ:",
     "options": [
       "Chỉ có cơ sở dữ liệu",
-      "Vừa có cơ sở dữ liệu và vừa cơ sở tri thức",
+      "Có cả dữ liệu và tri thức",
       "Chỉ có cơ sở tri thức",
       "Không có phương án nào đúng"
     ],
@@ -723,7 +723,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Khi biểu diễn một vấn đề thông qua các trạng thái và các toán tử thì việc tìm lời giải của vấn đề được quy về việc:",
     "options": [
       "Tìm cây nghiệm",
-      "Tìm đường đi từ trạng thái ban đầu tới một trạng thái kết thúc nào đó",
+      "Tìm đường tới đích",
       "Tìm cây tìm kiếm",
       "Tìm cây nhị phân"
     ],
@@ -765,7 +765,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong kỹ thuật tìm kiếm theo chiều sâu, tại mỗi bước ta sẽ chọn trạng thái để phát triển là:",
     "options": [
       "Trạng thái được sinh ra trước các trạng thái chờ phát triển",
-      "Trạng thái được sinh ra sau cùng trong số các trạng thái chờ phát triển",
+      "Trạng thái được sinh ra sau cùng trong danh sách chờ",
       "Trạng thái được sinh ra ngẫu nhiên",
       "Trạng thái được sinh ra sau một số trạng thái chờ phát triển"
     ],
@@ -786,7 +786,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Đồ thị VÀ/HOẶC (AND/OR):",
     "options": [
       "Là mạng lưới giao thông",
-      "Mô tả việc quy vấn đề về các vấn đề con",
+      "Quy vấn đề về các vấn đề con",
       "Là mạng LAN",
       "Đồ thị biểu diễn hàm số toán học"
     ],
@@ -807,7 +807,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Mệnh đề là:",
     "options": [
       "Mệnh lệnh cần thực hiện",
-      "Phát biểu khẳng định tính ĐÚNG/SAI (True/False)",
+      "Phát biểu có tính ĐÚNG/SAI",
       "Câu phát biểu của người dùng",
       "Công cụ lập trình"
     ],
@@ -827,7 +827,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "id": "tt033",
     "question": "Câu trong lôgíc mệnh đề:",
     "options": [
-      "Được cấu tạo từ các ký hiệu sơ cấp theo các luật: Tất cả các ký hiệu mệnh đề, ký hiệu chân lý,…đều là câu",
+      "Được cấu tạo từ các ký hiệu sơ cấp theo luật cú pháp.",
       "Được cấu tạo từ các ký tự, dấu ngắt câu,…trong bảng từ điển",
       "Gồm chủ ngữ và vị ngữ.",
       "Không có phương án nào đúng."
@@ -891,7 +891,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Cú pháp trong lôgíc mệnh đề được hiểu là:",
     "options": [
       "Ngữ pháp của câu",
-      "Tập các ký hiệu và tập các luật xây dựng công thức",
+      "Ký hiệu và luật lập công thức",
       "Ngữ nghĩa của câu",
       "Quy định luật tạo ra biểu thức"
     ],
@@ -996,7 +996,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Ý nghĩa của các tính chất, các luật trong lôgíc mệnh đề:",
     "options": [
       "Cho biết các đặc trưng của biểu thức lôgíc.",
-      "Để biến đổi các biểu thức lôgíc về một trong các dạng chuẩn",
+      "Biến đổi biểu thức lôgíc về dạng chuẩn",
       "Cho biết tính phức tạp của biểu thức lôgíc",
       "Cho biết dạng chuẩn của biểu thức lôgíc"
     ],
@@ -1017,7 +1017,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Tri thức được hiểu là:",
     "options": [
       "Học thức của con người",
-      "Mô tả thế giới bên ngoài dưới dạng sao cho các máy tính thông minh có thể hiểu được",
+      "Mô tả thế giới để máy tính hiểu được",
       "Hiểu biết của con người về xã hội",
       "Các thông tin máy tính cung cấp cho con người"
     ],
@@ -1165,7 +1165,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Một mạng không dây (Wifi)",
       "Một mạng cục bộ LAN",
-      "Mạng ngữ nghĩa gồm các nút biểu diễn các sự kiện của đối tượng và giữa các nút có quan hệ với nhau bằng các cung",
+      "Các nút và cung quan hệ",
       "Một mạng nơ ron nhân tạo"
     ],
     "correct": [
@@ -1228,7 +1228,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Máy học như con người",
       "Máy bắt chước con người",
-      "Ngành khoa học nghiên cứu các thuật toán cho phép máy tính có thể học được các khái niệm",
+      "Thuật toán giúp máy tự học",
       "Lĩnh vực thuộc khoa học dữ liệu"
     ],
     "correct": [
@@ -1417,7 +1417,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Hiệu chỉnh các trọng số liên kết.",
       "Hiệu chỉnh hàm kích hoạt tại các nơ ron.",
-      "Hiệu chỉnh cấu trúc của ANN (số lớp, số nơ ron trong 1 lớp,….)",
+      "Hiệu chỉnh số lớp và số nơ ron của mạng.",
       "Hiệu chỉnh số tín hiệu vào tại các nơ ron."
     ],
     "correct": [
@@ -1583,7 +1583,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Giai đoạn 1972–1980 trong lịch sử phát triển TTNT (theo slide Chương 1) gắn liền với những thành tựu nổi bật nào?",
     "options": [
       "Sự ra đời của ngôn ngữ LISP và phép thử Turing",
-      "Xử lý ngôn ngữ tự nhiên (NLP), ngôn ngữ Prolog và các Hệ chuyên gia",
+      "Xử lý ngôn ngữ tự nhiên, Prolog và Hệ chuyên gia",
       "Sự xuất hiện của ChatGPT và mô hình ngôn ngữ lớn",
       "Giai đoạn bế tắc hoàn toàn về bộ nhớ và tốc độ xử lý"
     ],
@@ -1625,7 +1625,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Giải thuật di truyền (GA — Genetic Algorithm) được xây dựng dựa trên nguyên lý nào sau đây?",
     "options": [
       "Cấu trúc truyền tín hiệu của nơ-ron sinh học",
-      "Quá trình tiến hóa tự nhiên và nguyên tắc chọn lọc tự nhiên",
+      "Quá trình tiến hóa và chọn lọc tự nhiên",
       "Các luật suy diễn của lôgíc mệnh đề cổ điển",
       "Phép biến đổi Fourier trong xử lý tín hiệu số"
     ],
@@ -1646,7 +1646,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong giai đoạn 1970–1971, nguyên nhân chính khiến nghiên cứu Trí tuệ nhân tạo rơi vào bế tắc là gì?",
     "options": [
       "Thiếu các bài toán thực tế cần giải quyết",
-      "Hạn chế nghiêm trọng về dung lượng bộ nhớ và tốc độ tính toán của máy tính",
+      "Giới hạn về dung lượng bộ nhớ và tốc độ xử lý",
       "Chưa có ngôn ngữ lập trình bậc cao nào ra đời",
       "Các nhà khoa học ngừng nghiên cứu hoàn toàn về lôgíc"
     ],
@@ -1667,7 +1667,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Phép thử Turing (Turing Test) do Alan Turing đề xuất nhằm mục đích gì?",
     "options": [
       "Đo tốc độ tính toán phép nhân ma trận của bộ vi xử lý",
-      "Đánh giá xem một máy tính có thể thể hiện hành vi thông minh không phân biệt được với con người qua hội thoại hay không",
+      "Đánh giá hành vi thông minh của máy qua hội thoại",
       "Kiểm tra độ chính xác của hệ thống lưu trữ cơ sở dữ liệu",
       "Đo dung lượng bộ nhớ tối thiểu để chạy ngôn ngữ LISP"
     ],
@@ -1709,7 +1709,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Điểm khác biệt cốt lõi giữa việc định nghĩa 'Trí tuệ con người' và 'Trí tuệ máy' theo slide Chương 1 là gì?",
     "options": [
       "Trí tuệ máy đã có định nghĩa thống nhất duy nhất còn trí tuệ con người thì chưa",
-      "Trí tuệ con người đã có các định nghĩa cụ thể, còn trí tuệ máy chủ yếu được nhận diện qua các dấu hiệu và khả năng",
+      "Trí tuệ người đã có định nghĩa, trí tuệ máy nhận biết qua dấu hiệu",
       "Cả hai đều có công thức toán học tuyệt đối giống hệt nhau",
       "Trí tuệ máy chỉ áp dụng cho robot công nghiệp có cánh tay cơ khí"
     ],
@@ -1750,7 +1750,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Hệ thống MYCIN (chẩn đoán bệnh nhiễm khuẩn và đề xuất kháng sinh) là ví dụ kinh điển của lĩnh vực nào trong TTNT?",
     "options": [
-      "Hệ chuyên gia (Expert System)",
+      "Hệ chuyên gia",
       "Hệ thống giải trí",
       "Thị giác máy tính",
       "Điều khiển robot tự hành"
@@ -1772,7 +1772,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Theo slide Chương 1 & 3, sự khác biệt đặc trưng giữa bài toán CNTT truyền thống và bài toán Trí tuệ nhân tạo là gì?",
     "options": [
       "CNTT truyền thống không dùng máy tính, còn TTNT mới dùng máy tính",
-      "CNTT truyền thống thiên về tính toán, quản lý dữ liệu theo thuật toán xác định; TTNT thiên về chẩn đoán, lập luận tri thức, xử lý tri thức không chắc chắn và sáng tạo",
+      "CNTT chuyên tính toán, quản lý; TTNT chuyên lập luận và sáng tạo",
       "TTNT chỉ xử lý số nguyên, còn CNTT truyền thống xử lý văn bản",
       "Bài toán TTNT luôn có thời gian chạy nhanh hơn CNTT truyền thống"
     ],
@@ -1814,7 +1814,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Vì sao 'Hệ thống nhận dạng khuôn mặt FaceID' được xếp vào hệ thống Trí tuệ nhân tạo hiện đại (theo tài liệu FIT NEU)?",
     "options": [
       "Vì FaceID chỉ so sánh tên người dùng lưu trong bảng Excel",
-      "Vì FaceID sử dụng kỹ thuật nhận dạng mẫu, học máy và mạng nơ-ron để trích xuất đặc trưng và thích nghi thay đổi khuôn mặt",
+      "Vì FaceID dùng học máy và mạng nơ-ron nhận dạng mẫu",
       "Vì FaceID hoạt động hoàn toàn bằng công tắc cơ học",
       "Vì FaceID là một trình duyệt web có kết nối Internet"
     ],
@@ -1855,7 +1855,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Trong kiến trúc tác tử, sự khác nhau giữa 'Hàm tác tử' (Agent Function) và 'Chương trình tác tử' (Agent Program) là gì?",
     "options": [
-      "Hàm tác tử là mô tả toán học trừu tượng; Chương trình tác tử là phần mềm cài đặt cụ thể hàm đó trên phần cứng",
+      "Hàm tác tử là mô tả toán học; Chương trình là cài đặt",
       "Hàm tác tử là phần cứng; Chương trình tác tử là cảm biến",
       "Hai khái niệm hoàn toàn giống nhau, không phân biệt",
       "Chương trình tác tử chỉ tồn tại trong môi trường tĩnh"
@@ -1898,7 +1898,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Một tác tử học (Learning Agent) tiêu chuẩn gồm 4 thành phần chức năng nào sau đây?",
     "options": [
       "Cảm biến, Bộ kích hoạt, Môi trường và Bảng tra cứu",
-      "Thành phần học (Learning element), Thành phần thực thi (Performance element), Bộ phê bình (Critic) và Bộ sinh bài toán (Problem generator)",
+      "Thành phần học, Thực thi, Bộ phê bình và Bộ sinh bài toán",
       "Đầu vào, Lớp ẩn, Lớp ra và Hàm kích hoạt",
       "Cơ sở dữ liệu, Cơ sở tri thức, Luật sản xuất và Máy suy diễn"
     ],
@@ -1919,7 +1919,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong mô hình PEAS, chữ 'A' (Actuators) biểu thị thành phần nào của tác tử?",
     "options": [
       "Thuật toán học máy",
-      "Bộ kích hoạt / cơ cấu chấp hành tác động lên môi trường",
+      "Bộ kích hoạt hành động",
       "Kiến trúc mạng máy tính",
       "Độ chính xác trung bình"
     ],
@@ -1961,7 +1961,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong 5 cặp đặc điểm phân loại môi trường tác tử (slide Chương 2), cặp nào phản ánh số lượng tác tử cùng tồn tại và tương tác?",
     "options": [
       "Tĩnh vs Động",
-      "Đơn tác tử (Single-agent) vs Đa tác tử (Multi-agent)",
+      "Đơn tác tử vs Đa tác tử",
       "Xác định vs Không xác định",
       "Quan sát đầy đủ vs Quan sát từng phần"
     ],
@@ -1982,7 +1982,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Nhược điểm nghiêm trọng nhất của tác tử điều khiển bằng bảng tra cứu (Table-driven Agent) là gì?",
     "options": [
       "Không thể viết được bằng ngôn ngữ lập trình",
-      "Kích thước bảng bùng nổ theo cấp số nhân khi chuỗi cảm nhận dài, tốn bộ nhớ và không khả thi trong thực tế",
+      "Kích thước bảng bùng nổ theo cấp số nhân",
       "Không sử dụng được cảm biến",
       "Chỉ chạy được trên hệ đa tác tử"
     ],
@@ -2003,7 +2003,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong tác tử học (Learning Agent), vai trò của bộ phận Phê bình (Critic) là gì?",
     "options": [
       "Trực tiếp điều khiển động cơ tác động lên môi trường",
-      "Đánh giá mức độ tốt/xấu của hành động tác tử so với chuẩn hiệu năng và gửi phản hồi cho thành phần học",
+      "Đánh giá hành động theo chuẩn hiệu năng và gửi phản hồi",
       "Tự động tạo ra các tình huống mới để khám phá môi trường",
       "Lưu trữ toàn bộ bản đồ môi trường dưới dạng bảng tra cứu"
     ],
@@ -2023,7 +2023,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Trong tác tử học (Learning Agent), vai trò của Bộ sinh bài toán (Problem Generator) là gì?",
     "options": [
-      "Đề xuất các hành động thử nghiệm mới nhằm thu thập thêm kinh nghiệm khám phá thay vì chỉ lặp lại phương án cũ",
+      "Đề xuất hành động thử nghiệm mới để khám phá",
       "Xóa bớt các cảm biến không cần thiết",
       "Chấm điểm kết quả cuối cùng thay cho độ đo hiệu năng",
       "Ngăn không cho tác tử thay đổi tri thức đã có"
@@ -2045,7 +2045,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Một tác tử được gọi là 'tác tử hợp lý' (Rational Agent) khi nào?",
     "options": [
       "Khi nó biết trước hoàn toàn tương lai của môi trường",
-      "Khi với mỗi chuỗi cảm nhận, nó chọn hành động tối đa hóa giá trị kỳ vọng của độ đo hiệu năng dựa trên tri thức và cảm nhận hiện có",
+      "Khi chọn hành động tối đa hóa kỳ vọng độ đo hiệu năng dựa trên tri thức",
       "Khi nó không bao giờ mắc bất kỳ sai lầm nào ngay cả khi cảm biến bị hỏng",
       "Khi nó luôn chọn hành động ngẫu nhiên để tiết kiệm thời gian"
     ],
@@ -2066,7 +2066,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Khi nào tác tử phản xạ đơn giản (Simple Reflex Agent) dễ rơi vào vòng lặp vô hạn?",
     "options": [
       "Khi môi trường hoàn toàn quan sát được và tĩnh",
-      "Khi môi trường chỉ quan sát được từng phần nên hai trạng thái khác nhau tạo ra cùng một cảm nhận hiện tại",
+      "Khi môi trường chỉ quan sát được từng phần",
       "Khi tác tử có bộ nhớ lưu trạng thái nội tại",
       "Khi tác tử sử dụng hàm hữu ích (Utility)"
     ],
@@ -2087,7 +2087,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Vì sao với bài toán tìm đường giao hàng có nhiều tuyến cùng tới đích nhưng khác nhau về thời gian, chi phí xăng và độ an toàn, nên chọn Tác tử hướng lợi ích thay vì Tác tử hướng mục đích?",
     "options": [
       "Vì tác tử hướng mục đích không thể tìm được đường tới đích",
-      "Vì tác tử hướng mục đích chỉ phân biệt đạt/chưa đạt mục tiêu, còn tác tử hướng lợi ích dùng hàm hữu ích để cân nhắc và chọn phương án tối ưu nhất",
+      "Vì tác tử hướng lợi ích dùng hàm hữu ích chọn đường tối ưu",
       "Vì tác tử hướng lợi ích không cần cảm biến",
       "Vì tác tử hướng lợi ích chỉ cần dùng bảng tra cứu cố định"
     ],
@@ -2108,7 +2108,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Xét mô hình PEAS cho tác tử 'Xe taxi tự lái' (Automated Taxi Driver). Cặp (Actuators — Sensors) nào sau đây được xác định CHÍNH XÁC nhất?",
     "options": [
       "Actuators: Camera, Radar, GPS — Sensors: Vô lăng, Chân ga, Phanh, Còi",
-      "Actuators: Vô lăng, Chân ga, Phanh, Đèn xi-nhan, Còi — Sensors: Camera, Lidar/Radar, GPS, Cảm biến tốc độ",
+      "Actuators: Vô lăng, Chân ga, Phanh, Còi — Sensors: Camera, Radar, GPS",
       "Actuators: Đường phố, Hành khách — Sensors: An toàn, Nhanh chóng, Lợi nhuận",
       "Actuators: An toàn, Đúng luật — Sensors: Đường phố, Đèn giao thông"
     ],
@@ -2214,7 +2214,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Tác tử bảng tra cứu toàn bộ mọi ván cờ",
       "Tác tử phản xạ đơn giản không có bộ nhớ",
-      "Tác tử hướng mục đích (hoặc hướng lợi ích dùng hàm đánh giá thế cờ)",
+      "Tác tử hướng mục đích hoặc hướng lợi ích",
       "Tác tử chỉ có cảm biến mà không có bộ kích hoạt"
     ],
     "correct": [
@@ -2233,7 +2233,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Theo slide Chương 3, bốn phương pháp biểu diễn vấn đề cơ bản trong Trí tuệ nhân tạo gồm những gì?",
     "options": [
-      "Biểu diễn bằng KGTT, Quy về các bài toán con, Biểu diễn bằng lôgíc hình thức và Biểu diễn bằng đồ thị",
+      "KGTT, Quy về bài toán con, Lôgíc hình thức và Đồ thị",
       "Biểu diễn bằng bảng tính, Biểu đồ cột, Mạng LAN và HTML",
       "Chỉ có cây nhị phân và danh sách liên kết",
       "Hồi quy tuyến tính, K-means, SVM và PCA"
@@ -2255,7 +2255,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Hai chiến lược tìm kiếm lớn trên đồ thị không gian trạng thái là gì?",
     "options": [
       "Tìm kiếm tuyến tính và Tìm kiếm nhị phân",
-      "Tìm kiếm mù (không có thông tin) và Tìm kiếm heuristic (kinh nghiệm/có thông tin)",
+      "Tìm kiếm mù và Tìm kiếm heuristic (kinh nghiệm)",
       "Tìm kiếm tuần tự và Tìm kiếm song song",
       "Tìm kiếm có giám sát và Tìm kiếm không giám sát"
     ],
@@ -2318,7 +2318,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Thuật toán A* (A-Star) được định nghĩa ngắn gọn theo slide Chương 3 & FIT NEU là sự kết hợp của:",
     "options": [
       "Tìm kiếm theo chiều sâu + Hàm đánh giá h(u)",
-      "Tìm kiếm tốt nhất – đầu tiên (Best-First) + Hàm đánh giá f(u) = g(u) + h(u)",
+      "Best-First + Hàm đánh giá f(u) = g(u) + h(u)",
       "Tìm kiếm leo đồi + Hàm đánh giá f(u) = g(u) + h(u)",
       "Tìm kiếm mù BFS + Danh sách đóng"
     ],
@@ -2340,7 +2340,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "options": [
       "Tìm kiếm theo chiều rộng (BFS) + Hàm h(u)",
       "Tìm kiếm tốt nhất – đầu tiên (Best-First) + Hàm f(u)",
-      "Tìm kiếm leo đồi (Hill-Climbing) + Hàm đánh giá f(u) = g(u) + h(u) kèm ngưỡng cắt cận cost",
+      "Leo đồi + Hàm f(u) = g(u) + h(u) + biến cắt cận cost",
       "Đồ thị VÀ/HOẶC + Tìm kiếm ngẫu nhiên"
     ],
     "correct": [
@@ -2360,7 +2360,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong thuật toán A*, hàm đánh giá f(u) = g(u) + h(u) có ý nghĩa gì đối với đỉnh u?",
     "options": [
       "g(u) là ước lượng từ u tới đích; h(u) là độ dài thực tế từ đỉnh đầu tới u",
-      "g(u) là độ dài đường đi thực tế từ đỉnh ban đầu đến u; h(u) là ước lượng độ dài đường đi ngắn nhất từ u tới trạng thái đích",
+      "g(u) là độ dài thực tế từ đỉnh đầu tới u; h(u) là ước lượng từ u tới đích",
       "g(u) là số đỉnh con của u; h(u) là bậc của đồ thị",
       "Cả g(u) và h(u) đều là hằng số cố định bằng 1"
     ],
@@ -2381,7 +2381,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Điều kiện để hàm heuristic h(u) được gọi là 'chấp nhận được' (admissible) — đảm bảo thuật toán A* tìm ra đường đi tối ưu ngắn nhất — là gì?",
     "options": [
       "h(u) >= h*(u) với mọi đỉnh u (luôn đánh giá cao hơn thực tế)",
-      "0 <= h(u) <= h*(u) với mọi đỉnh u (không bao giờ đánh giá quá cao chi phí thực tế còn lại h*(u))",
+      "0 <= h(u) <= h*(u) với mọi đỉnh u (không đánh giá quá thực)",
       "h(u) = g(u) với mọi đỉnh u",
       "h(u) luôn lớn hơn chi phí đường đi từ đỉnh đầu đến đích"
     ],
@@ -2402,7 +2402,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Khi cài đặt danh sách các trạng thái chờ phát triển L trong BFS và DFS, thao tác thêm đỉnh con v của u vào L khác nhau như thế nào?",
     "options": [
       "BFS thêm vào ĐẦU danh sách L; DFS thêm vào CUỐI danh sách L",
-      "BFS thêm vào CUỐI danh sách L (hàng đợi FIFO); DFS thêm vào ĐẦU danh sách L (ngăn xếp LIFO)",
+      "BFS thêm vào CUỐI danh sách L; DFS thêm vào ĐẦU danh sách L",
       "Cả BFS và DFS đều thêm ngẫu nhiên vào giữa danh sách L",
       "Cả BFS và DFS đều sắp xếp toàn bộ L theo thứ tự bảng chữ cái"
     ],
@@ -2422,7 +2422,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Điểm khác biệt cốt lõi giữa tìm kiếm Tốt nhất – Đầu tiên (Best-First) và Leo đồi (Hill-Climbing) trong cách cập nhật danh sách L là gì?",
     "options": [
-      "Best-First sắp xếp TOÀN BỘ danh sách L tăng dần theo h; Leo đồi chỉ sắp xếp danh sách L1 gồm các đỉnh con của u rồi chèn L1 vào ĐẦU danh sách L",
+      "Best-First sắp xếp toàn bộ L theo h; Leo đồi chỉ sắp xếp L1 rồi chèn vào đầu L",
       "Leo đồi sắp xếp toàn bộ danh sách L; Best-First không sắp xếp gì cả",
       "Best-First không dùng hàm h(u); Leo đồi mới dùng hàm h(u)",
       "Leo đồi luôn đảm bảo tìm được đường đi ngắn nhất toàn cục, còn Best-First thì không"
@@ -2465,7 +2465,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong thuật toán Nhánh – Cận (Branch and Bound), khi tìm thấy một trạng thái đích u có chi phí g(u) < cost, thuật toán sẽ thực hiện hành động nào tiếp theo?",
     "options": [
       "Dừng thuật toán ngay lập tức và trả về u vì chắc chắn là tối ưu",
-      "Cập nhật cost = g(u), lưu lại nghiệm tạm thời và TIẾP TỤC duyệt danh sách L (cắt bỏ các nhánh có f(v) > cost) cho tới khi L rỗng",
+      "Cập nhật cost = g(u) và tiếp tục duyệt L tới khi rỗng",
       "Xóa toàn bộ danh sách L và bắt đầu lại từ đỉnh gốc",
       "Tăng giá trị h(u) lên gấp đôi"
     ],
@@ -2486,7 +2486,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong đồ thị VÀ/HOẶC (AND/OR), một đỉnh u KHÔNG phải đỉnh kết thúc được định nghĩa là GIẢI ĐƯỢC (GĐ) theo đệ quy khi nào?",
     "options": [
       "Nếu u là đỉnh VÀ thì chỉ cần 1 đỉnh con giải được; nếu u là đỉnh HOẶC thì mọi đỉnh con phải giải được",
-      "Nếu u là đỉnh VÀ thì MỌI đỉnh con của u đều giải được; nếu u là đỉnh HOẶC thì có ÍT NHẤT MỘT đỉnh con của u giải được",
+      "Nếu u là đỉnh VÀ thì mọi đỉnh con đều giải được; nếu u là đỉnh HOẶC thì có ít nhất 1 con giải được",
       "Khi u không có bất kỳ đỉnh con nào",
       "Khi tổng số cạnh đi ra từ u là số chẵn"
     ],
@@ -2507,7 +2507,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Nhược điểm kinh điển của thuật toán Leo đồi (Hill-Climbing) là gì?",
     "options": [
       "Luôn cần bộ nhớ lưu toàn bộ đồ thị lớn hơn BFS",
-      "Dễ bị mắc kẹt tại cực trị địa phương (local optimum), vùng bằng phẳng (plateau) hoặc không tìm được lời giải tối ưu toàn cục",
+      "Dễ bị mắc kẹt tại cực trị địa phương",
       "Không thể sử dụng hàm đánh giá h(u)",
       "Chỉ áp dụng được cho đồ thị có đúng 2 đỉnh"
     ],
@@ -2527,7 +2527,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Trong bài toán 'Đong nước' (cho 2 bình rỗng dung tích X lít và Y lít, cần đong đúng Z lít nước), cách biểu diễn trạng thái tự nhiên và phổ biến nhất trong KGTT là gì?",
     "options": [
-      "Một cặp số nguyên (x, y) thể hiện lượng nước hiện có trong bình 1 và bình 2 (0 <= x <= X, 0 <= y <= Y)",
+      "Cặp (x, y) biểu diễn lượng nước trong hai bình",
       "Một ma trận 8 × 8 đánh dấu vị trí các quân hậu",
       "Một chuỗi ký tự nhị phân dài 64 bit",
       "Một tập hợp các mệnh đề Horn"
@@ -2654,7 +2654,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong thuật toán Nhánh – Cận, giả sử đã tìm được một đường đi tạm thời tới đích với chi phí tốt nhất hiện tại là cost = 19. Khi xét tiếp một đỉnh u còn trong danh sách L có g(u) = 13 và h(u) = 8, thuật toán sẽ xử lý đỉnh u như thế nào?",
     "options": [
       "Phát triển tiếp tất cả các đỉnh con của u vì g(u) = 13 < 19",
-      "Cắt bỏ (không phát triển) nhánh đi qua u vì f(u) = g(u) + h(u) = 21 > cost = 19",
+      "Cắt bỏ nhánh qua u vì f(u) = 21 > cost = 19",
       "Cập nhật cost = 21 và dừng thuật toán",
       "Đưa u xuống cuối danh sách L để xét lại sau"
     ],
@@ -2737,7 +2737,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Cho bài toán quy về bài toán con với trạng thái đầu a, tập đỉnh kết thúc T = {b, c, e, g, h, i} và các toán tử (Bài 3 & 4 FIT NEU): R1: a → d, e, f; R4: d → b, c; R6: f → c, g. Hỏi bộ toán tử {R1, R4, R6} có tạo thành một cây nghiệm giải được bài toán a không?",
     "options": [
-      "Có, vì các đỉnh lá của cây nghiệm là {b, c, e, g} đều thuộc tập đỉnh kết thúc T",
+      "Có, vì mọi đỉnh lá {b, c, e, g} thuộc T",
       "Không, vì đỉnh d và f không nằm trong T",
       "Không, vì thiếu toán tử R2 và R3",
       "Không, vì đỉnh c xuất hiện hai lần"
@@ -2801,7 +2801,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong bài toán tìm đường đi ngắn nhất trên đồ thị, nếu ta chọn hàm heuristic h(u) = 0 với mọi đỉnh u, thì thuật toán A* sẽ suy biến thành thuật toán nào?",
     "options": [
       "Tìm kiếm theo chiều sâu (DFS)",
-      "Tìm kiếm chi phí đồng nhất (Uniform-Cost Search / Dijkstra) chỉ xét g(u)",
+      "Tìm kiếm chi phí đồng nhất (UCS)",
       "Tìm kiếm leo đồi (Hill-Climbing)",
       "Thuật toán hợp giải Robinson"
     ],
@@ -2822,7 +2822,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Cho bài toán 8-puzzle (sắp 8 ô số trên bảng 3×3). Nếu định nghĩa h1(u) là số ô số đang nằm sai vị trí so với trạng thái đích (không tính ô trống), nhận xét nào sau đây là ĐÚNG về h1(u)?",
     "options": [
       "h1(u) không chấp nhận được vì luôn lớn hơn số bước di chuyển thực tế",
-      "h1(u) là hàm heuristic chấp nhận được vì mỗi ô sai vị trí cần ít nhất 1 bước di chuyển để về đúng chỗ",
+      "h1(u) chấp nhận được vì mỗi ô sai cần ít nhất 1 bước để về đích",
       "h1(u) luôn bằng 0 với mọi trạng thái",
       "h1(u) chỉ dùng được cho thuật toán DFS"
     ],
@@ -2843,7 +2843,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Theo slide Chương 4, hai thuật toán chứng minh tự động tiêu biểu trên lôgíc mệnh đề là gì?",
     "options": [
       "Thuật toán A* và Thuật toán Nhánh – Cận",
-      "Thuật toán tách chuyển vế Vương Hạo (Wong. H) và Thuật toán hợp giải Robinson",
+      "Thuật toán Vương Hạo và Thuật toán hợp giải Robinson",
       "Thuật toán K-means và Thuật toán SVM",
       "Thuật toán Perceptron và Thuật toán lan truyền ngược"
     ],
@@ -2864,7 +2864,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong các luật suy diễn cơ bản của lôgíc mệnh đề, quy tắc từ hai tiền đề (p → q) và p suy ra kết luận q có tên gọi là gì?",
     "options": [
       "Modus Tollens",
-      "Modus Ponens (Luật tách)",
+      "Modus Ponens",
       "Luật phản chứng",
       "Luật phân phối"
     ],
@@ -2927,7 +2927,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong thuật toán tách chuyển vế Vương Hạo (Wong. H), một dòng/nhánh suy diễn dạng `VT ⇒ VP` được kết luận là ĐÚNG (chứng minh xong nhánh đó) khi nào?",
     "options": [
       "Khi cả VT và VP đều rỗng",
-      "Khi VT và VP chỉ còn các mệnh đề đơn và có ít nhất một mệnh đề chung xuất hiện ở cả hai vế (VT ∩ VP ≠ ∅)",
+      "Khi VT và VP chỉ còn mệnh đề đơn và VT ∩ VP ≠ ∅",
       "Khi VT chứa đúng 1 mệnh đề và VP chứa 2 mệnh đề",
       "Khi mọi mệnh đề ở VT đều mang dấu phủ định"
     ],
@@ -2948,7 +2948,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Để chứng minh `GT ⇒ KL` là ĐÚNG bằng thuật toán tách chuyển vế Vương Hạo, điều kiện cần và đủ trên cây tách nhánh là gì?",
     "options": [
       "Chỉ cần có ít nhất 1 nhánh lá được chứng minh đúng",
-      "TẤT CẢ mọi nhánh lá sau khi tách chuyển vế đều phải được chứng minh đúng (VT ∩ VP ≠ ∅)",
+      "Mọi nhánh lá sau khi tách đều được chứng minh đúng",
       "Số nhánh tách ra phải là số chẵn",
       "Không được xuất hiện phép tuyển (∨) ở vế phải"
     ],
@@ -2969,7 +2969,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Nguyên lý cốt lõi của thuật toán hợp giải Robinson khi chứng minh kết luận KL từ tập giả thiết GT là gì?",
     "options": [
       "Chứng minh trực tiếp bằng cách thêm KL vào GT",
-      "Chứng minh bằng phản chứng: đưa các giả thiết và PHỦ ĐỊNH của kết luận (¬KL) về dạng tuyển các literal, sau đó hợp giải để dẫn tới mâu thuẫn (câu rỗng ∅ / cặp c và ¬c)",
+      "Phản chứng: hợp giải GT ∪ {¬KL} tạo mâu thuẫn",
       "Lập bảng chân trị cho toàn bộ 2^n trường hợp",
       "Biến đổi mọi mệnh đề về dạng chuẩn tuyển DNF"
     ],
@@ -3032,7 +3032,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong thuật toán Vương Hạo, khi gặp dấu phủ định `¬a` ở Vế Trái (VT) hoặc Vế Phải (VP), ta xử lý như thế nào?",
     "options": [
       "Xóa bỏ hoàn toàn mệnh đề a khỏi cả hai vế",
-      "Chuyển sang vế đối diện và bỏ dấu phủ định (¬a ở VT chuyển thành a ở VP; ¬a ở VP chuyển thành a ở VT)",
+      "Chuyển a sang vế đối diện và bỏ phủ định",
       "Tách dòng thành 2 nhánh con giống nhau",
       "Đổi ¬a thành a ngay tại vế hiện tại"
     ],
@@ -3283,7 +3283,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Khi chứng minh `a, b, (a ∧ b) → c, (b ∧ c) → d ⇒ d` bằng thuật toán Vương Hạo (Bài 2 FIT NEU Chương 4), sau khi khử phép kéo theo `¬(a ∧ b) ∨ c` ở Vế Trái và tách nhánh theo dấu tuyển `∨`, hai nhánh con đầu tiên là gì?",
     "options": [
-      "Nhánh 1: `a, b, ¬(a ∧ b), (b ∧ c) → d ⇒ d`  và  Nhánh 2: `a, b, c, (b ∧ c) → d ⇒ d`",
+      "Nhánh 1: `a, b, ¬(a ∧ b), (b ∧ c) → d ⇒ d` và Nhánh 2: `a, b, c, (b ∧ c) → d ⇒ d`",
       "Nhánh 1: `a, b ⇒ d`  và  Nhánh 2: `c ⇒ d`",
       "Nhánh 1: `a, b, c ⇒ d`  và  Nhánh 2: `a, b, ¬c ⇒ d`",
       "Không tách nhánh vì dấu ∨ nằm ở Vế Trái"
@@ -3368,7 +3368,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Xét bài toán chứng minh `a ∨ b ⇒ a` bằng thuật toán Vương Hạo. Khi tách nhánh `a ∨ b` ở VT ta được hai nhánh `a ⇒ a` và `b ⇒ a`. Kết luận cuối cùng của thuật toán là gì?",
     "options": [
       "Chứng minh được (ĐÚNG) vì nhánh `a ⇒ a` đúng",
-      "KHÔNG chứng minh được (SAI) vì nhánh `b ⇒ a` có VT ∩ VP = ∅",
+      "Không chứng minh được vì nhánh `b ⇒ a` sai",
       "Cần đảo vế thành `a ⇒ b` để chứng minh tiếp",
       "Thuật toán bị lặp vô hạn"
     ],
@@ -3431,7 +3431,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong phương pháp biểu diễn tri thức bằng bộ ba O – A – V, ba chữ cái O, A, V lần lượt viết tắt của những gì?",
     "options": [
       "Output – Action – Variable",
-      "Object (Đối tượng) – Attribute (Thuộc tính) – Value (Giá trị)",
+      "Object – Attribute – Value",
       "Operator – Algorithm – Vector",
       "Order – Array – Vertex"
     ],
@@ -3452,7 +3452,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Cấu trúc cơ bản của một Hệ cơ sở tri thức / Hệ chuyên gia gồm hai thành phần cốt lõi nào?",
     "options": [
       "Bộ biên dịch và Trình thông dịch",
-      "Cơ sở tri thức (Knowledge Base) và Động cơ/Máy suy diễn (Inference Engine)",
+      "Cơ sở tri thức và Máy suy diễn",
       "Cảm biến và Bộ kích hoạt",
       "Lớp đầu vào và Lớp đầu ra"
     ],
@@ -3473,7 +3473,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Cơ chế hoạt động của kỹ thuật Suy diễn tiến (Forward Chaining) trên hệ luật sản xuất diễn ra theo chu trình nào?",
     "options": [
       "Xuất phát từ kết luận (đích), tìm ngược các luật có vế phải chứa đích để chứng minh vế trái",
-      "Xuất phát từ tập sự kiện ban đầu (GT), lặp bước so khớp (match) luật thỏa điều kiện và kích hoạt (execute) để thêm sự kiện mới vào GT cho tới khi đạt đích hoặc không còn luật nào áp dụng được",
+      "Xuất phát từ GT, lặp so khớp và kích hoạt luật để thêm sự kiện mới đến khi đạt đích",
       "Chọn ngẫu nhiên một luật bất kỳ rồi gán giá trị True",
       "Chuyển toàn bộ luật sang đồ thị vô hướng rồi chạy Prim"
     ],
@@ -3494,7 +3494,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Cơ chế hoạt động của kỹ thuật Suy diễn lùi (Backward Chaining) có đặc điểm nào sau đây?",
     "options": [
       "Dẫn bởi dữ liệu (data-driven): đi từ sự kiện ban đầu để sinh mọi hệ quả có thể",
-      "Dẫn bởi mục tiêu (goal-driven): xuất phát từ đích cần chứng minh p, tìm các luật sinh ra p rồi đệ quy chứng minh các điều kiện ở vế trái cho đến khi mọi điều kiện đều nằm trong tập sự kiện ban đầu",
+      "Dẫn bởi mục tiêu (goal-driven): đi ngược từ đích về tập sự kiện ban đầu",
       "Không cần tập luật sản xuất",
       "Luôn sinh ra nhiều sự kiện trung gian dư thừa hơn suy diễn tiến"
     ],
@@ -3514,7 +3514,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Theo slide Chương 5, Suy diễn tiến (Forward Chaining) thường phù hợp nhất với nhóm bài toán ứng dụng nào?",
     "options": [
-      "Lập kế hoạch, điều hành, giám sát, điều khiển và diễn dịch dữ liệu",
+      "Lập kế hoạch, điều hành, điều khiển và diễn dịch",
       "Chỉ dùng cho bài toán chứng minh định lý hình học",
       "Chỉ dùng khi không có bất kỳ sự kiện đầu vào nào",
       "Chỉ dùng cho mạng nơ-ron nhiều lớp"
@@ -3536,7 +3536,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Theo slide Chương 5, Suy diễn lùi (Backward Chaining) thường phù hợp nhất với nhóm bài toán ứng dụng nào?",
     "options": [
       "Tổng hợp toàn bộ dữ liệu cảm biến theo thời gian thực",
-      "Chẩn đoán bệnh, tìm lỗi hệ thống và kiểm chứng một giả thuyết/kết luận cụ thể",
+      "Chẩn đoán, tìm lỗi và kiểm chứng giả thuyết cụ thể",
       "Phân cụm dữ liệu không nhãn",
       "Vẽ đồ thị hàm số liên tục"
     ],
@@ -3557,7 +3557,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong phân loại tri thức định tính (slide Chương 5), 'Tri thức thủ tục' (Procedural knowledge) mô tả nội dung gì?",
     "options": [
       "Mô tả các sự vật, khái niệm và thuộc tính tĩnh của đối tượng",
-      "Mô tả CÁCH THỨC thực hiện một công việc, quy trình hay các bước giải quyết vấn đề (how-to)",
+      "Mô tả cách thức thực hiện quy trình và các bước giải quyết vấn đề",
       "Mô tả chiến lược lựa chọn luật ưu tiên khi có nhiều luật cùng thỏa mãn",
       "Mô tả các đại lượng đo đạc số học thuần túy"
     ],
@@ -3578,7 +3578,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong phân loại tri thức định tính (slide Chương 5), 'Tri thức điều khiển' (Control knowledge) giữ vai trò gì?",
     "options": [
       "Lưu trữ tên và thuộc tính của từng đối tượng",
-      "Chỉ dẫn chiến lược điều phối quá trình suy diễn, quyết định nên áp dụng luật/tri thức nào trước khi giải quyết xung đột",
+      "Điều phối quá trình suy diễn và chọn luật áp dụng",
       "Biểu diễn các con số nguyên trong bảng dữ liệu",
       "Thay thế hoàn toàn vai trò của tập sự kiện ban đầu"
     ],
@@ -3599,7 +3599,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong mạng ngữ nghĩa (Semantic Network), hai loại quan hệ phổ biến nhất dùng để biểu diễn tính phân cấp và kế thừa thuộc tính giữa các khái niệm là gì?",
     "options": [
       "Quan hệ 'AND' và 'OR'",
-      "Quan hệ 'IS-A' (là một) và 'HAS-A' / 'PART-OF' (có / là bộ phận của)",
+      "Quan hệ 'IS-A' và 'HAS-A'",
       "Quan hệ 'TCP' và 'UDP'",
       "Quan hệ 'FIFO' và 'LIFO'"
     ],
@@ -3619,7 +3619,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Ưu điểm nổi bật của phương pháp biểu diễn tri thức bằng Khung (Frame) so với bộ ba O-A-V rời rạc là gì?",
     "options": [
-      "Gom nhóm toàn bộ các khe (slot) thuộc tính của một đối tượng vào một cấu trúc thống nhất, hỗ trợ giá trị mặc định và kế thừa theo phân cấp",
+      "Gom thuộc tính vào các khe, hỗ trợ mặc định và kế thừa",
       "Không cần định nghĩa đối tượng hay thuộc tính",
       "Tự động giải được mọi bài toán học sâu không cần dữ liệu",
       "Chỉ tốn đúng 1 bit bộ nhớ cho mỗi đối tượng"
@@ -3640,7 +3640,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Trong hệ suy diễn luật sản xuất, khi tại một bước có NHIỀU hơn một luật cùng khớp với tập sự kiện hiện tại (tập xung đột — conflict set), ta cần áp dụng kỹ thuật gì?",
     "options": [
-      "Chiến lược giải quyết xung đột (như chọn luật đứng đầu, chọn luật đặc thù hơn, hoặc chọn luật chưa dùng)",
+      "Chiến lược giải quyết xung đột để chọn luật ưu tiên",
       "Xóa toàn bộ tập sự kiện hiện tại và kết luận bài toán vô nghiệm",
       "Chuyển đổi toàn bộ luật sang dạng DNF",
       "Dừng ngay chương trình vì bị lỗi cú pháp"
@@ -3683,7 +3683,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong bài tập FIT NEU Chương 5 (Bài 1), luật `r3: b ∨ c → e` chưa ở dạng chuẩn Horn (luật sản xuất chuẩn). Khi tách chuẩn hóa `r3` về dạng chuẩn Horn, ta thu được các luật nào?",
     "options": [
       "Một luật duy nhất: `b ∧ c → e`",
-      "Hai luật Horn: `r3a: b → e` và `r3b: c → e`",
+      "Hai luật: `b → e` và `c → e`",
       "Một luật duy nhất: `e → b ∧ c`",
       "Không thể đưa về dạng chuẩn Horn"
     ],
@@ -3703,7 +3703,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Cho tập sự kiện ban đầu GT = {a, b}, kết luận KL = {g} và tập luật (Bài 2 FIT NEU Chương 5): r1: a → c; r2: b → d; r3: c → e; r4: a ∧ d → e; r5: b ∧ c → f; r6: e ∧ f → g. Thực hiện Suy diễn tiến (mỗi bước ưu tiên chọn luật chỉ số nhỏ nhất chưa dùng trong tập SAT), thứ tự kích hoạt luật để chứng minh g là:",
     "options": [
-      "r1 → r2 → r3 → r5 → r6 (hoặc r1 → r3 → r5 → r6 nếu dùng LIFO/ưu tiên luật mới)",
+      "r1 → r2 → r3 → r5 → r6",
       "r6 → r5 → r3 → r1",
       "r1 → r2 → r4 → r6 (thiếu f)",
       "Không thể chứng minh được g từ GT = {a, b}"
@@ -3725,7 +3725,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Với tập luật ở bài trên (r1: a → c; r2: b → d; r3: c → e; r4: a ∧ d → e; r5: b ∧ c → f; r6: e ∧ f → g) và GT = {a, b}, số lượng luật TỐI THIỂU cần kích hoạt để suy diễn tiến ra được {g} là bao nhiêu?",
     "options": [
       "3 luật",
-      "4 luật (r1, r3, r5, r6)",
+      "4 luật",
       "5 luật",
       "6 luật"
     ],
@@ -3746,7 +3746,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Cho GT = {t, r}, KL = {s} và tập luật (Bài 3 FIT NEU Chương 5): r1: t → q; r2: q ∧ r → s. Khi chạy Suy diễn lùi để chứng minh {s}, bước đầu tiên hệ thống sẽ làm gì?",
     "options": [
       "Kích hoạt ngay r1 từ t để suy ra q",
-      "Tìm luật có vế phải là s (luật r2: q ∧ r → s), từ đó quy mục tiêu {s} về tập mục tiêu con {q, r}",
+      "Khớp r2 để quy mục tiêu {s} về {q, r}",
       "Thêm ¬s vào tập GT rồi hợp giải",
       "Kết luận ngay s sai vì s chưa nằm trong GT"
     ],
@@ -3808,7 +3808,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Cho mạng ngữ nghĩa có các cung: `Chim cánh cụt —(IS-A)→ Chim`, `Chim —(HAS)→ Cánh`, `Chim —(CAN)→ Bay`, và tại nút `Chim cánh cụt` có ghi đè `Chim cánh cụt —(CAN)→ Không bay`. Kết luận đúng theo cơ chế kế thừa (inheritance) là:",
     "options": [
-      "Chim cánh cụt có cánh (kế thừa từ Chim) và không bay (giá trị đặc thù tại nút con ghi đè nút cha)",
+      "Chim cánh cụt có cánh (kế thừa) nhưng không bay",
       "Chim cánh cụt bay được vì nút cha luôn ghi đè nút con",
       "Chim cánh cụt không có cánh vì đã có thuộc tính ghi đè",
       "Mạng ngữ nghĩa không biểu diễn được ngoại lệ"
@@ -3851,7 +3851,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Một hệ chuyên gia chẩn đoán lỗi mạng có 500 luật sản xuất nhưng người dùng chỉ muốn kiểm tra duy nhất 1 giả thuyết: 'Có phải máy tính đang bị lỗi DNS không?'. Chiến lược suy diễn nào tiết kiệm số bước kiểm tra nhất?",
     "options": [
       "Suy diễn tiến toàn bộ 500 luật rồi xem có sinh ra lỗi DNS không",
-      "Suy diễn lùi xuất phát từ mục tiêu 'Lỗi DNS' để chỉ kiểm tra các luật và triệu chứng liên quan trực tiếp",
+      "Suy diễn lùi từ mục tiêu 'Lỗi DNS' để kiểm tra luật liên quan",
       "Tìm kiếm theo chiều rộng trên toàn bộ cơ sở dữ liệu",
       "Biểu diễn bằng giải thuật di truyền"
     ],
@@ -3872,7 +3872,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Theo định nghĩa kinh điển của Tom Mitchell trong slide Chương 6, một bài toán học máy được mô tả bởi bộ ba (T, P, E) lần lượt là gì?",
     "options": [
       "Time (Thời gian), Process (Quy trình), Error (Sai số)",
-      "Task (Nhiệm vụ), Performance measure (Độ đo hiệu năng), Experience (Kinh nghiệm/Dữ liệu)",
+      "Task (Nhiệm vụ), Performance (Hiệu năng), Experience (Kinh nghiệm)",
       "Training (Huấn luyện), Prediction (Dự đoán), Evaluation (Đánh giá)",
       "Tree (Cây), Perceptron (Nơ-ron), Entropy (Độ hỗn loạn)"
     ],
@@ -3893,7 +3893,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong thực hành xây dựng mô hình học máy (slide Chương 6), tập dữ liệu ban đầu thường được phân hoạch thành 3 tập con không giao nhau nào?",
     "options": [
       "Input set, Hidden set, Output set",
-      "Tập huấn luyện (Training set), Tập kiểm định/tinh chỉnh (Validation set) và Tập kiểm thử (Test set)",
+      "Tập huấn luyện, Tập kiểm định và Tập kiểm thử",
       "Tập có giám sát, Tập không giám sát và Tập tăng cường",
       "Tập mờ, Tập rõ và Tập mức alpha"
     ],
@@ -3914,7 +3914,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Định lý 'Không có bữa trưa miễn phí' (No-Free-Lunch Theorem — Wolpert & Macready, 1997) trong Học máy khẳng định điều gì?",
     "options": [
       "Mạng nơ-ron sâu luôn vượt trội mọi thuật toán khác trên mọi tập dữ liệu",
-      "Không tồn tại một thuật toán học máy duy nhất nào là tốt nhất cho tất cả mọi bài toán và mọi tập dữ liệu",
+      "Không có thuật toán học máy nào là tốt nhất cho mọi bài toán",
       "Mọi thuật toán học máy đều cho độ chính xác giống hệt nhau trên cùng 1 tập dữ liệu",
       "Học không giám sát luôn tốt hơn học có giám sát"
     ],
@@ -3935,7 +3935,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong Giải thuật di truyền (GA — Genetic Algorithm), ba toán tử di truyền cơ bản tạo thế hệ mới gồm những gì?",
     "options": [
       "Hội, Tuyển và Phủ định",
-      "Chọn lọc (Selection), Lai ghép (Crossover) và Đột biến (Mutation)",
+      "Chọn lọc, Lai ghép và Đột biến",
       "Lan truyền thuận, Lan truyền ngược và Chuẩn hóa",
       "Huấn luyện, Kiểm định và Kiểm thử"
     ],
@@ -3956,7 +3956,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Mạng nơ-ron Hopfield (đề xuất năm 1982) có đặc điểm cấu trúc nào sau đây theo slide Chương 6?",
     "options": [
       "Mạng truyền thẳng nhiều lớp dùng lan truyền ngược",
-      "Mạng hồi quy 1 lớp, tự kết hợp (auto-associative), các đầu vào/ra dạng lưỡng cực {-1, +1}, đường chéo ma trận trọng số w_ii = 0",
+      "Mạng hồi quy 1 lớp, lưỡng cực {-1, +1} với w_ii = 0",
       "Mạng chỉ có 1 nơ-ron duy nhất dùng hàm sigmoid",
       "Mạng chỉ áp dụng cho bài toán hồi quy tuyến tính liên tục"
     ],
@@ -3977,7 +3977,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong lý thuyết tập mờ (slide Chương 6), Giá (Support) của tập mờ A trên vũ trụ U được định nghĩa là tập rõ nào?",
     "options": [
       "Tập các phần tử x ∈ U có độ thuộc μ_A(x) = 1",
-      "Tập các phần tử x ∈ U có độ thuộc μ_A(x) > 0 (ký hiệu A_0^0)",
+      "Tập các phần tử x ∈ U có độ thuộc μ_A(x) > 0",
       "Tập các phần tử x ∈ U có độ thuộc μ_A(x) >= 0.5",
       "Tập các phần tử x ∈ U có độ thuộc μ_A(x) = 0"
     ],
@@ -3997,7 +3997,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Hiện tượng 'Quá khớp' (Overfitting) trong Học máy xảy ra khi nào?",
     "options": [
-      "Mô hình đạt độ chính xác rất cao trên tập huấn luyện nhưng dự đoán kém trên tập kiểm thử (khả năng tổng quát hóa kém)",
+      "Mô hình tốt trên tập huấn luyện nhưng kém trên tập kiểm thử",
       "Mô hình dự đoán kém trên cả tập huấn luyện lẫn tập kiểm thử",
       "Tập dữ liệu huấn luyện có quá ít thuộc tính đầu vào",
       "Mô hình dự đoán đúng 100% trên cả tập huấn luyện và tập kiểm thử"
@@ -4018,7 +4018,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Phân biệt hai bài toán chính trong Học có giám sát: Phân lớp (Classification) và Hồi quy (Regression)?",
     "options": [
-      "Phân lớp dự đoán nhãn đầu ra RỜI RẠC (lớp/danh mục); Hồi quy dự đoán giá trị đầu ra LIÊN TỤC (số thực)",
+      "Phân lớp dự đoán nhãn rời rạc; Hồi quy dự đoán giá trị số thực liên tục",
       "Phân lớp là học không giám sát; Hồi quy là học có giám sát",
       "Phân lớp dự đoán giá trị số thực liên tục; Hồi quy dự đoán nhãn rời rạc",
       "Cả hai đều không sử dụng dữ liệu gán nhãn khi huấn luyện"
@@ -4040,7 +4040,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Mạng Perceptron một lớp (Rosenblatt, 1960) có hạn chế toán học kinh điển nào?",
     "options": [
       "Không thể học được bất kỳ hàm logic nào, kể cả AND và OR",
-      "Chỉ phân lớp chính xác các tập dữ liệu TÁCH BIỆT TUYẾN TÍNH (linearly separable), không biểu diễn được hàm XOR",
+      "Chỉ phân lớp tách biệt tuyến tính, không biểu diễn XOR",
       "Không có thuật toán cập nhật trọng số",
       "Chỉ chạy được với 1 đầu vào duy nhất"
     ],
@@ -4061,7 +4061,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Theo slide Chương 6 về Mạng nơ-ron nhiều lớp lan truyền ngược (BPNN), khả năng xấp xỉ hàm của mạng có 1 lớp ẩn và 2 lớp ẩn như thế nào?",
     "options": [
       "1 lớp ẩn chỉ xấp xỉ được hàm bậc nhất; 2 lớp ẩn chỉ xấp xỉ được hàm bậc hai",
-      "Mạng 1 lớp ẩn có thể xấp xỉ mọi hàm liên tục; mạng 2 lớp ẩn có thể xấp xỉ mọi hàm bất kỳ (kể cả không liên tục) với độ chính xác tùy ý",
+      "1 lớp ẩn xấp xỉ mọi hàm liên tục; 2 lớp ẩn xấp xỉ mọi hàm bất kỳ",
       "Số lớp ẩn không ảnh hưởng gì đến khả năng biểu diễn hàm",
       "Mạng lan truyền ngược không có lớp ẩn"
     ],
@@ -4082,7 +4082,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Sự khác biệt quan trọng giữa tính chất của Tập mờ (Fuzzy Set) và Tập rõ (Crisp Set) đối với luật bù là gì?",
     "options": [
       "Với tập mờ A, luôn có A ∪ Ā = U và A ∩ Ā = ∅ giống hệt tập rõ",
-      "Với tập mờ A nói chung, A ∪ Ā ≠ U và A ∩ Ā ≠ ∅ (không thỏa luật bài trung và luật phi mâu thuẫn của tập rõ)",
+      "Với tập mờ A nói chung, A ∪ Ā ≠ U và A ∩ Ā ≠ ∅",
       "Tập mờ không định nghĩa được phép bù Ā",
       "Độ thuộc của phần tử trong tập mờ có thể lớn hơn 1 hoặc nhỏ hơn 0"
     ],
@@ -4124,7 +4124,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
     "question": "Trong Giải thuật di truyền (GA), vai trò chính của toán tử Đột biến (Mutation) là gì?",
     "options": [
       "Loại bỏ tất cả cá thể tốt nhất khỏi quần thể",
-      "Tạo ra sự đa dạng di truyền mới, giúp thuật toán tránh bị kẹt tại cực trị địa phương",
+      "Tạo đa dạng di truyền và tránh kẹt ở cực trị địa phương",
       "Thay thế hoàn toàn hàm đánh giá độ thích nghi (Fitness)",
       "Đảm bảo quần thể luôn giữ nguyên không đổi qua mọi thế hệ"
     ],
@@ -4144,7 +4144,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Trong Học máy, điểm khác nhau giữa Học tăng cường (Reinforcement Learning) và Học có giám sát (Supervised Learning) là gì?",
     "options": [
-      "Học tăng cường học thông qua tương tác với môi trường và nhận tín hiệu thưởng/phạt (reward/penalty) thay vì được cấp sẵn cặp (đầu vào, nhãn đúng) cho từng bước",
+      "Học qua tương tác môi trường và thưởng/phạt thay vì dùng nhãn",
       "Học tăng cường không có mục tiêu tối ưu hóa nào",
       "Học tăng cường chỉ dùng cho bài toán phân tích bảng Excel tĩnh",
       "Học có giám sát không dùng dữ liệu có nhãn"
@@ -4186,7 +4186,7 @@ window.SUBJECT_DATA['tri-tue-nhan-tao'].questions = [
   {
     "question": "Trong mô hình một nơ-ron nhân tạo, hai hàm thành phần chính xử lý các tín hiệu đầu vào s_j kèm trọng số w_j để tạo đầu ra là gì?",
     "options": [
-      "Hàm tổng có trọng số Net = ∑(w_j × s_j) và Hàm kích hoạt (hàm truyền) out = g(Net)",
+      "Hàm tổng trọng số và Hàm kích hoạt",
       "Hàm hợp max và Hàm giao min",
       "Hàm chi phí g(u) và Hàm heuristic h(u)",
       "Hàm chọn lọc và Hàm đột biến"

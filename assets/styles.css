@@ -1176,3 +1176,113 @@ button { font-family: inherit; cursor: pointer; }
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ==================== ESSAY MODE (PTTKHT) ==================== */
+.essay-scenario-box {
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
+}
+.essay-step-list {
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  background: var(--primary-soft);
+  border: 1px solid var(--border);
+}
+.essay-sol-block {
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+.essay-rubric-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.essay-rubric-item:hover {
+  border-color: var(--primary);
+}
+.essay-rubric-item.checked {
+  border-color: var(--success);
+  background: var(--success-soft, rgba(35, 139, 102, 0.08));
+}
+.essay-rubric-item input[type="checkbox"] {
+  margin-top: 0.2rem;
+  accent-color: var(--primary);
+}
+.essay-timer-bar {
+  position: sticky;
+  top: 0.75rem;
+  z-index: 20;
+  border-color: var(--primary);
+}
+
+.pttk-img-section {
+  margin-top: 0.75rem;
+}
+.pttk-img-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.75rem;
+}
+.pttk-img-card {
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--surface);
+  cursor: zoom-in;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.pttk-img-card:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+.pttk-img-card img {
+  display: block;
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  background: var(--surface-2);
+}
+.pttk-img-card figcaption {
+  padding: 0.5rem 0.65rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border);
+}
+.pttk-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(15, 18, 28, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+.pttk-lightbox-inner {
+  max-width: 96vw;
+  max-height: 94vh;
+  display: flex;
+  flex-direction: column;
+}
+.pttk-lightbox-inner img {
+  max-width: 94vw;
+  max-height: 84vh;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+}

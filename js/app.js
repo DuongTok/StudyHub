@@ -71,6 +71,19 @@
   const persisted = loadPersisted();
 
   const defaultAiModels = window.StudyAI?.DEFAULT_MODELS || ['gemini-3.8-flash', 'gemini-3.5-flash-lite'];
+  const localAiCfg = window.STUDYHUB_LOCAL_CONFIG || {};
+  const hasPersistedKey = !!(persisted.aiConfig?.apiKey || '').trim();
+  const initialAiKey = hasPersistedKey ? persisted.aiConfig.apiKey : (localAiCfg.apiKey || '');
+  const initialAiModel = hasPersistedKey
+    ? (persisted.aiConfig?.model || localAiCfg.model || defaultAiModels[0])
+    : (localAiCfg.model || persisted.aiConfig?.model || defaultAiModels[0]);
+  const baseAvailableModels =
+    Array.isArray(persisted.aiConfig?.availableModels) && persisted.aiConfig.availableModels.length
+      ? [...persisted.aiConfig.availableModels]
+      : [...defaultAiModels];
+  if (initialAiModel && !baseAvailableModels.includes(initialAiModel)) {
+    baseAvailableModels.unshift(initialAiModel);
+  }
 
   const initialSubjectId = SUBJECTS.some((s) => s.id === persisted.subjectId)
     ? persisted.subjectId
@@ -83,11 +96,9 @@
     mobileMenuOpen: false,
     bySubject: persisted.bySubject || {}, // { [subjectId]: { progress: {}, bookmarks: [], aiNotes: [], aiChats: {} } }
     aiConfig: {
-      apiKey: persisted.aiConfig?.apiKey || '',
-      model: persisted.aiConfig?.model || defaultAiModels[0],
-      availableModels: Array.isArray(persisted.aiConfig?.availableModels) && persisted.aiConfig.availableModels.length
-        ? persisted.aiConfig.availableModels
-        : [...defaultAiModels],
+      apiKey: initialAiKey,
+      model: initialAiModel,
+      availableModels: baseAvailableModels,
       allowInActiveExam: !!persisted.aiConfig?.allowInActiveExam,
     },
     ai: {
@@ -183,6 +194,14 @@
 
   function curData() {
     return SUBJECT_DATA[state.subjectId] || { topics: [], sources: [], questions: [], knowledge: [] };
+  }
+
+  function isEssayMode() {
+    return curSubjectMeta()?.examMode === 'essay' || curData()?.examMode === 'essay';
+  }
+
+  function essayApi() {
+    return { state, curSubjectMeta, curData, curSubjectProgress, persist, render, ICONS };
   }
 
   function curSubjectProgress() {
@@ -438,6 +457,7 @@
   function switchSubject(subjectId) {
     if (subjectId === state.subjectId) return;
     stopExamTimer();
+    window.StudyEssayUI?.stopTimer(state);
     state.subjectId = subjectId;
     state.view = 'overview';
     state.mobileMenuOpen = false;
@@ -738,15 +758,23 @@
   function renderSidebar() {
     const subj = curSubjectMeta();
     const data = curData();
-    const isEmpty = data.questions.length === 0 && data.knowledge.length === 0;
+    const essayMode = isEssayMode();
+    const isEmpty = data.questions.length === 0 && data.knowledge.length === 0 && !(data.essays || []).length;
     const hasKey = !!(state.aiConfig.apiKey || '').trim();
 
-    const navItems = [
-      { id: 'overview', label: 'Tổng quan', icon: ICONS.home },
-      { id: 'knowledge', label: 'Tổng hợp kiến thức', icon: ICONS.book },
-      { id: 'practice', label: 'Luyện tập', icon: ICONS.play },
-      { id: 'exam', label: 'Thi thử', icon: ICONS.check },
-    ];
+    const navItems = essayMode
+      ? [
+          { id: 'overview', label: 'Tổng quan', icon: ICONS.home },
+          { id: 'knowledge', label: 'Hướng dẫn vẽ 5 biểu đồ', icon: ICONS.book },
+          { id: 'practice', label: 'Tập vẽ theo từng đề', icon: ICONS.play },
+          { id: 'exam', label: 'Thi thử 75 phút', icon: ICONS.check },
+        ]
+      : [
+          { id: 'overview', label: 'Tổng quan', icon: ICONS.home },
+          { id: 'knowledge', label: 'Tổng hợp kiến thức', icon: ICONS.book },
+          { id: 'practice', label: 'Luyện tập', icon: ICONS.play },
+          { id: 'exam', label: 'Thi thử', icon: ICONS.check },
+        ];
 
     return `
       <div class="mobile-bar">
@@ -773,7 +801,10 @@
           <div class="subject-list">
             ${SUBJECTS.map((s) => {
               const sData = SUBJECT_DATA[s.id] || { questions: [] };
-              const qLen = sData.questions.length;
+              const isEssaySubj = s.examMode === 'essay' || sData.examMode === 'essay';
+              const qLen = (sData.questions || []).length;
+              const exLen = (sData.essayExams || []).length;
+              const countLabel = isEssaySubj ? (exLen > 0 ? `${exLen} đề` : 'Tự luận') : qLen > 0 ? `${qLen} câu` : 'Trống';
               const isAct = s.id === state.subjectId;
               return `
                 <button class="subject-btn ${isAct ? 'active' : ''}" data-switch-subject="${s.id}">
@@ -781,7 +812,7 @@
                     <span class="subject-dot" style="background:${s.accent};"></span>
                     <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(s.name)}</span>
                   </span>
-                  <span class="subject-count">${qLen > 0 ? `${qLen} câu` : 'Trống'}</span>
+                  <span class="subject-count">${countLabel}</span>
                 </button>
               `;
             }).join('')}
@@ -1668,6 +1699,24 @@
                         : ''
                     }
                     ${
+                      Array.isArray(sec.images) && sec.images.length
+                        ? `<div class="pttk-img-section">
+                             <div style="font-weight:700;font-size:0.86rem;color:var(--primary);margin-bottom:0.45rem;">Hình ảnh minh họa thực tế trên giấy thi (bấm vào ảnh để phóng to)</div>
+                             <div class="pttk-img-grid">
+                               ${sec.images
+                                 .map(
+                                   (im) => `
+                                   <figure class="pttk-img-card" data-zoom-img="${esc(im.src)}" data-zoom-cap="${esc(im.caption || '')}">
+                                     <img src="${esc(im.src)}" alt="${esc(im.caption || 'Hình minh họa')}" loading="lazy" />
+                                     <figcaption>${esc(im.caption || '')}</figcaption>
+                                   </figure>`
+                                 )
+                                 .join('')}
+                             </div>
+                           </div>`
+                        : ''
+                    }
+                    ${
                       sec.code
                         ? `<div class="code-wrap">
                              <button class="copy-btn" data-copy-sec="${si}">Copy</button>
@@ -1733,19 +1782,20 @@
   function render() {
     document.documentElement.setAttribute('data-theme', state.theme);
     const data = curData();
-    const isEmpty = data.questions.length === 0 && data.knowledge.length === 0;
+    const essayMode = isEssayMode() && !!window.StudyEssayUI;
+    const isEmpty = data.questions.length === 0 && data.knowledge.length === 0 && !(data.essays || []).length;
 
     let mainHTML = '';
     if (isEmpty) {
       mainHTML = renderEmptySubject();
     } else if (state.view === 'overview') {
-      mainHTML = renderOverview();
+      mainHTML = essayMode ? window.StudyEssayUI.renderOverview(essayApi()) : renderOverview();
     } else if (state.view === 'knowledge') {
       mainHTML = renderKnowledge();
     } else if (state.view === 'practice') {
-      mainHTML = renderPractice();
+      mainHTML = essayMode ? window.StudyEssayUI.renderPractice(essayApi()) : renderPractice();
     } else if (state.view === 'exam') {
-      mainHTML = renderExam();
+      mainHTML = essayMode ? window.StudyEssayUI.renderExam(essayApi()) : renderExam();
     }
 
     document.getElementById('app').innerHTML = `
@@ -1756,9 +1806,22 @@
         </main>
       </div>
       ${renderAiSettingsModal()}
+      ${
+        state.zoomImage
+          ? `<div class="pttk-lightbox" id="pttk-lightbox">
+               <div class="pttk-lightbox-inner">
+                 <div class="row-between" style="margin-bottom:0.5rem;">
+                   <span style="font-weight:700;font-size:0.9rem;color:#fff;">${esc(state.zoomImage.caption || 'Hình ảnh minh họa')}</span>
+                   <button class="btn btn-outline btn-sm" id="pttk-lightbox-close" style="background:#fff;color:#111;">Đóng</button>
+                 </div>
+                 <img src="${esc(state.zoomImage.src)}" alt="${esc(state.zoomImage.caption || '')}" />
+               </div>
+             </div>`
+          : ''
+      }
     `;
     bindEvents();
-    if (state.view === 'knowledge') {
+    if (state.view === 'knowledge' || essayMode) {
       window.StudyVisuals?.mountAll(document.getElementById('app'));
     } else {
       window.StudyVisuals?.unmountAll();
@@ -1819,7 +1882,18 @@
 
     document.querySelectorAll('[data-kb-practice]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const cfg = curChapterToFilter()[btn.getAttribute('data-kb-practice')] || { lecture: 'all', topic: 'all' };
+        const chId = btn.getAttribute('data-kb-practice');
+        if (isEssayMode()) {
+          const dt = (curData().diagramTypes || []).find((d) => d.chapterId === chId);
+          if (!state.essayPractice) state.essayPractice = { examId: 'all', diagramType: 'all', index: 0, showSolution: {}, showScenario: false };
+          state.essayPractice.examId = 'all';
+          state.essayPractice.diagramType = dt ? dt.id : 'all';
+          state.essayPractice.index = 0;
+          state.view = 'practice';
+          render();
+          return;
+        }
+        const cfg = curChapterToFilter()[chId] || { lecture: 'all', topic: 'all' };
         state.practice.mode = 'all';
         state.practice.topic = cfg.topic || 'all';
         state.practice.lecture = cfg.lecture || 'all';
@@ -1829,6 +1903,30 @@
         state.view = 'practice';
         render();
       });
+    });
+
+    if (isEssayMode() && window.StudyEssayUI) {
+      window.StudyEssayUI.bindEvents(essayApi());
+    }
+
+    document.querySelectorAll('[data-zoom-img]').forEach((el) => {
+      el.addEventListener('click', () => {
+        state.zoomImage = {
+          src: el.getAttribute('data-zoom-img'),
+          caption: el.getAttribute('data-zoom-cap') || '',
+        };
+        render();
+      });
+    });
+    document.getElementById('pttk-lightbox-close')?.addEventListener('click', () => {
+      state.zoomImage = null;
+      render();
+    });
+    document.getElementById('pttk-lightbox')?.addEventListener('click', (e) => {
+      if (e.target.id === 'pttk-lightbox') {
+        state.zoomImage = null;
+        render();
+      }
     });
 
     document.querySelectorAll('[data-exam-start]').forEach((btn) => {

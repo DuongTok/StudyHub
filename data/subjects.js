@@ -22,10 +22,20 @@ window.APP_SUBJECTS = [
     accent: '#e06b98',
   },
   {
+    id: 'phan-tich-thiet-ke-he-thong',
+    code: 'PTTKHT',
+    name: 'Phân tích thiết kế hệ thống',
+    subtitle: 'Thi tự luận giấy · Ôn tập lý thuyết trọng tâm, sơ đồ & bài tập tình huống',
+    accent: '#c25d8a',
+    examMode: 'essay',
+    disabled: true,
+  },
+  {
     id: 'an-toan-thong-tin',
     code: 'ATTT',
     name: 'An toàn thông tin',
     subtitle: 'Mã hóa, Chứng thực, Bảo mật mạng & Hệ thống',
     accent: '#238b66',
+    disabled: true,
   },
 ];

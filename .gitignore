@@ -9,3 +9,4 @@ desktop.ini
 ~$*.xlsx
 *.tmp
 .DS_Store
+js/local-config.js

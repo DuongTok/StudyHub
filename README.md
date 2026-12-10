@@ -278,9 +278,55 @@ Trước khi báo hoàn thành với người dùng, **BẮT BUỘC** chạy ki�
 - Tích hợp vào [subjects.js](file:///D:/o_D/Học/Trac_Nghiem/data/subjects.js) (giữ nguyên `Trí tuệ nhân tạo` đang mở và `Quản trị mạng` ở trạng thái `disabled: true`), [index.html](file:///D:/o_D/Học/Trac_Nghiem/index.html) và [app.js](file:///D:/o_D/Học/Trac_Nghiem/js/app.js).
 - Xác minh bằng Node VM: toàn bộ kiểm thử **Hệ thống TMĐT** + **68/68 kiểm thử Visuals TTNT** + **476/476 kiểm thử ứng dụng TTNT** đều vượt qua 100% (giữ tại máy cục bộ, chưa đẩy lên GitHub theo yêu cầu người dùng).
 
-### Phiên bản 4.1 — Cân bằng độ dài đáp án A/B/C/D môn Hệ thống TMĐT (`2026-12-09`)
-- Rà soát và viết lại cân bằng độ dài cho toàn bộ **158 câu hỏi bị lệch độ dài** trong [questions.js](file:///D:/o_D/Học/Trac_Nghiem/data/he-thong-tmdt/questions.js) (giữ nguyên 100% ID `tm001`–`tm226`, chỉ số `correct`, giải thích và tính chính xác học thuật/pháp lý):
-  - Tỷ lệ đáp án đúng dài nhất giảm từ **73,0% (166/226)** xuống **23,9% (54/226)** (đúng chuẩn ngẫu nhiên 25% của trắc nghiệm 4 lựa chọn).
-  - Tỷ lệ đáp án đúng ngắn nhất tăng từ **7,5% (17/226)** lên **26,5% (60/226)**.
-  - Tỷ lệ độ dài trung bình (`đáp án đúng / trung bình 3 nhiễu`) giảm từ **1,71x** về đúng **0,997x**; số câu lệch độ dài còn **0/226**.
-- Xác minh bằng Node VM: **2.606/2.606** kiểm thử Hệ thống TMĐT + **68/68** Visuals + **476/476** ứng dụng vượt qua hoàn toàn.
+### Phiên bản 4.1 — Vô hiệu hóa và xóa dữ liệu `Quản trị mạng` & `An toàn thông tin` (`2026-12-04`)
+- Đặt cờ `disabled: true` cho cả `quan-tri-mang` và `an-toan-thong-tin` trong `data/subjects.js` (chỉ giữ lại 2 môn đang hoạt động: `Trí tuệ nhân tạo` và `Hệ thống TMĐT`).
+- Gỡ bỏ các thẻ `<script>` nạp dữ liệu `data/quan-tri-mang/*` và `data/an-toan-thong-tin/index.js` khỏi `index.html`.
+- Xóa các thư mục dữ liệu và tài liệu gốc trên ổ đĩa cục bộ: `data/quan-tri-mang/`, `data/an-toan-thong-tin/`, và `Quản trị mạng/`.
+- Xác minh bằng Node VM: 2 môn còn lại (`tri-tue-nhan-tao`: 207 câu, 10 đề; `he-thong-tmdt`: 226 câu, 10 đề) tải sạch không lỗi cú pháp, không hiển thị các môn đã vô hiệu hóa và tự fallback về `Trí tuệ nhân tạo` nếu `localStorage` cũ đang trỏ tới môn đã vô hiệu hóa.
+
+### Phiên bản 4.2 — Hỗ trợ cấu hình AI cục bộ (`js/local-config.js`) (`2026-12-04`)
+- Thêm hỗ trợ `window.STUDYHUB_LOCAL_CONFIG` trong `js/app.js` và nạp `js/local-config.js` trong `index.html` để tự động nhận Gemini API Key & model mặc định (`gemini-3.5-flash-lite`) ở máy cục bộ mà không hardcode key vào mã nguồn chính.
+- Thêm `js/local-config.js` vào `.gitignore` để tránh lộ khóa API nếu đẩy mã nguồn lên Git.
+- Xác minh bằng Node VM và kiểm tra kết nối trực tiếp tới `gemini-3.5-flash-lite` (HTTP 200).
+
+### Phiên bản 4.3 — Cân bằng độ dài đáp án đúng chống đoán mẹo (`2026-12-05`)
+- Rà soát toàn bộ ngân hàng câu hỏi của 2 môn đang hoạt động (`data/tri-tue-nhan-tao/questions.js` và `data/he-thong-tmdt/questions.js`), giữ nguyên 100% các đáp án nhiễu, `id`, chỉ số `correct` và phần giải thích `explanation`.
+- Viết lại súc tích các đáp án đúng bị dài nổi bật so với các đáp án nhiễu (giữ nguyên đầy đủ ý nghĩa học thuật, công thức, số liệu và tính đúng duy nhất):
+  - **Trí tuệ nhân tạo:** cập nhật **101/207 câu** — tỷ lệ đáp án đúng là dài nhất giảm từ **58.9%** (122 câu) xuống **11.6%** (24 câu); số câu vượt ngưỡng `>1.25×` & `+12` ký tự giảm từ **90** xuống **1** (câu công thức tách nhánh Vương Hạo `tt150`).
+  - **Hệ thống TMĐT:** cập nhật **155/226 câu** — tỷ lệ đáp án đúng là dài nhất giảm từ **73.5%** (166 câu) xuống **5.3%** (12 câu); số câu vượt ngưỡng `>1.25×` & `+12` ký tự giảm từ **135** xuống **0**.
+- Xác minh bằng Node VM: `ALL_VERIFICATION_CHECKS_PASSED` (0 câu rỗng, 0 lỗi `correct`, 0 trùng đáp án, toàn bộ 20 đề ma trận hợp lệ).
+
+### Phiên bản 5.0 — Thêm mục Ôn tập Tự luận giấy môn Phân tích Thiết kế Hệ thống (PTTKHT · K62–2026) (`2026-12-06`)
+- Khảo sát và tổng hợp đầy đủ 3 kho tài liệu Google Drive của môn Phân tích & Thiết kế Hệ thống ĐH KTQD (lưu tại `Phân tích thiết kế hệ thống/`), bao gồm 5 Slide cũ, 6 Slide mới K62–K63, `Vở ghi.pdf` (21 trang), 2 bài thi thật đạt 9,0/10đ (có bút đỏ chấm điểm), 3 bộ Chữa đề (IT63A, IT63B, Cô Diệp) và **Đề thi cuối kỳ 2026** (Website bán vé sự kiện MLT · 75 phút · 5 câu).
+- Thêm môn `phan-tich-thiet-ke-he-thong` (`examMode: 'essay'`) vào `data/subjects.js` và tạo bộ dữ liệu chuyên biệt:
+  - `data/phan-tich-thiet-ke-he-thong/knowledge.js`: 7 phần cẩm nang cầm tay chỉ việc từ con số 0 (Cấu trúc đề 2026 & Top 6 lỗi cô Diệp trừ điểm + công thức vẽ 6 loại biểu đồ).
+  - `data/phan-tich-thiet-ke-he-thong/essays.js`: 7 đề thi thật chuẩn NEU (2022–2026, mỗi đề đúng 10,0đ / 75 phút) với 29 câu hướng dẫn vẽ từng bước trên giấy, đáp án chuẩn chi tiết, lỗi hay gặp và barem tick tự chấm điểm.
+- Tạo mới `js/visuals-pttk.js` (6 widget sơ đồ UML SVG tương tác: `pttk-usecase-guide`, `pttk-activity-guide`, `pttk-class-guide`, `pttk-sequence-guide`, `pttk-ui-guide`, `pttk-deployment-guide`) và `js/essay-ui.js` (chế độ giao diện tự luận giấy: Tổng quan lộ trình 3 bước, Tập vẽ theo từng đề kèm Gia sư AI, Phòng thi thử tự luận giấy 75 phút đếm ngược & tự chấm barem).
+- Tích hợp sạch vào `index.html`, `assets/styles.css`, và `js/app.js` (không ảnh hưởng 2 môn trắc nghiệm hiện có).
+- Xác minh bằng Node VM: `ALL_PTTKHT_AND_STUDYHUB_TESTS_PASSED` (cả 3 môn, 7 chương, 7 đề thi thật, 29 câu vẽ, 6 widget SVG và toàn bộ luồng thi/chấm điểm đều vượt qua 100%).
+
+### Phiên bản 5.1 — Bổ sung ảnh bài thi thật 9,0đ (có phóng to) & Bỏ phần Thiết kế Giao diện UI (`2026-12-06`)
+- Bỏ phần Thiết kế Giao diện (UI Wireframe) khỏi môn `phan-tich-thiet-ke-he-thong` (gỡ `pttk-ch5-ui` trong `knowledge.js`, gỡ loại `ui` & câu `e04` trong `essays.js`, phân bổ lại 4 câu biểu đồ UML của Đề 2026 MLT đủ 10,0 điểm) — tập trung gọn vào **5 loại biểu đồ UML** (`Use Case`, `Activity`, `Class`, `Sequence`, `Deployment`).
+- Sao chép 8 ảnh minh họa thực tế (Đề cuối kỳ 2026 + 4 ảnh bài 9,0đ Chu Linh + 3 ảnh bài 9,0đ K62 có bút đỏ cô Diệp) vào `assets/pttk-samples/` và gắn trực tiếp vào từng chương hướng dẫn (`knowledge.js`), từng câu tập vẽ và đáp án thi thử (`essay-ui.js`).
+- Thêm tính năng **Lightbox phóng to toàn màn hình** khi bấm vào bất kỳ ảnh minh họa nào (`js/app.js`, `assets/styles.css`).
+- Xác minh bằng Node VM: `ALL_IMAGE_AND_5DIAGRAM_CHECKS_PASSED` (6 chương, 5 loại biểu đồ, 7 đề 10,0đ, 28 câu vẽ, 8/8 tệp ảnh tồn tại hợp lệ).
+
+### Phiên bản 5.2 — Dọn dẹp & xóa dữ liệu môn Phân tích thiết kế hệ thống sau khi ôn xong (`2026-12-08`)
+- Đặt `disabled: true` cho `phan-tich-thiet-ke-he-thong` trong `data/subjects.js` và gỡ 5 thẻ `<script>` liên quan khỏi `index.html`.
+- Xóa toàn bộ thư mục/tệp tài liệu và dữ liệu môn PTTKHT trên máy cục bộ: `Phân tích thiết kế hệ thống/`, `data/phan-tich-thiet-ke-he-thong/`, `assets/pttk-samples/`, `js/visuals-pttk.js`, `js/essay-ui.js`.
+- Xác minh bằng Node VM: `ALL_CLEANUP_CHECKS_PASSED` — còn lại 2 môn đang hoạt động (`Trí tuệ nhân tạo` và `Hệ thống TMĐT`), tự fallback sạch nếu `localStorage` cũ đang trỏ tới `phan-tich-thiet-ke-he-thong`.
+
+### Phiên bản 5.3 — Bổ sung 60 câu & 3 Bộ đề thi mẫu phong cách LMS NEU (Hệ thống TMĐT) (`2026-12-10`)
+- Thêm nguồn mới `LMS-NEU` (*Bộ đề mẫu LMS NEU — Song ngữ & Tình huống*) và bổ sung **60 câu hỏi mới (`tm227`–`tm286`)** vào `data/he-thong-tmdt/questions.js` (nâng tổng ngân hàng Hệ thống TMĐT từ 226 lên **286 câu**, giữ nguyên toàn bộ `tm001`–`tm226`): gồm trọn bộ 15 câu mẫu LMS NEU người dùng cung cấp + 45 câu tình huống doanh nghiệp song ngữ Anh–Việt mới hoàn toàn, cân bằng độ dài đáp án và phân bổ đáp án đúng `[16, 16, 14, 14]`.
+- Thêm **3 bộ đề thi thử LMS NEU** (`TMDT-LMS-01`, `TMDT-LMS-02`, `TMDT-LMS-03` — mỗi đề 30 câu / 30 phút) lên đầu danh sách trong `data/he-thong-tmdt/matrix-exams.js` (tổng 13 bộ đề).
+- Xác minh bằng Node VM: `ALL_LMS_NEU_CHECKS_PASSED` (0 lỗi cú pháp, 0 câu rỗng, 0 lỗi `correct`, 0 trùng đáp án, toàn bộ 13 bộ đề hợp lệ).
+
+### Phiên bản 5.4 — Bổ sung 80 câu mới & 3 Bộ đề thi thử 40 câu chuẩn Đề mẫu (Hệ thống TMĐT) (`2026-12-10`)
+- Biên soạn bổ sung **80 câu hỏi mới (`tm287`–`tm366`)** vào `data/he-thong-tmdt/questions.js` (nâng tổng ngân hàng Hệ thống TMĐT lên **366 câu**, nguồn `LMS-NEU` đạt 140 câu) tựa theo toàn bộ các bộ đề người dùng gửi (Đề mẫu 40 câu PDF, An ninh TMĐT, E-Marketing 7C/4C/McKinsey, Chữ ký số USB Token/Bộ TT&TT, Mô hình doanh thu 85% B2B, Tổng quan & Luật GDĐT Đ.13/NĐ 52/2013, bao gồm **3 bài toán tính tay RSA** và bài toán tính **CTR/CPA**). Phân bố A/B/C/D hoàn hảo `[20, 20, 20, 20]`, cân bằng độ dài 4 lựa chọn.
+- Thêm **3 Bộ đề thi thử 40 câu / 45 phút** (`TMDT-MAU-01`, `TMDT-MAU-02`, `TMDT-MAU-03`) lên đầu danh sách trong `data/he-thong-tmdt/matrix-exams.js` (nâng tổng lên **16 bộ đề**).
+- Xác minh bằng Node VM: `ALL_366_QUESTIONS_AND_16_EXAMS_PASSED` (0 lỗi cú pháp, 0 câu rỗng, 0 lỗi `correct`, 0 trùng đáp án, toàn bộ 16 bộ đề hợp lệ).
+
+### Phiên bản 5.5 — Chuẩn hóa 100% 12 Bộ đề Hệ thống TMĐT đúng Ma trận K66 (`2026-12-10`)
+- Tái cấu trúc `data/he-thong-tmdt/matrix-exams.js` thành **12 bộ đề cố định (`TMDT-DE-01` – `TMDT-DE-12`) chuẩn 100% từng ô Ma trận K66**: đúng **50 câu · 45 phút**, phân bổ 6 chương `10 / 10 / 8 / 8 / 6 / 8` và 3 mức Bloom `12 Nhớ (24%) · 18 Hiểu (36%) · 20 Vận dụng (40%)`.
+- Trong đó 3 đề đầu (`TMDT-DE-01` – `TMDT-DE-03`) ưu tiên tối đa nguồn `LMS-NEU` / Đề mẫu (`50/50`, `50/50`, `48/50` câu mới); toàn bộ 12 đề phủ **364/366 câu duy nhất (99,5%)** với độ trùng lặp trung bình chỉ `3,8/50` câu (tối đa `12/50`).
+- Xác minh bằng Node VM: `ALL_12_EXAMS_100%_MATRIX_COMPLIANT` & `APP_VM_OK`.

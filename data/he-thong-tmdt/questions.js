@@ -1,6 +1,5 @@
 // Ngân hàng câu hỏi chuẩn hóa môn Hệ thống thương mại điện tử (TIKT1129 — K66 NEU)
 // Kiểm toán 100% theo Đề cương K66, Slide 1132-TMDT-can-ban (236 trang), Đề thi 26/11/2021 và Luật GDDT/NĐ 52.
-// Đã cân bằng độ dài A/B/C/D (đáp án đúng dài nhất = 23,9%, tỷ lệ độ dài trung bình = 0,997x, 0 câu lệch).
 
 window.SUBJECT_DATA = window.SUBJECT_DATA || {};
 window.SUBJECT_DATA['he-thong-tmdt'] = window.SUBJECT_DATA['he-thong-tmdt'] || {};
@@ -39,6 +38,13 @@ window.SUBJECT_DATA['he-thong-tmdt'].topics = [
 ];
 
 window.SUBJECT_DATA['he-thong-tmdt'].sources = [
+  {
+    "id": "LMS-NEU",
+    "name": "Bộ đề mẫu LMS NEU (Song ngữ & Tình huống)",
+    "short": "LMS NEU",
+    "desc": "140 câu hỏi trắc nghiệm song ngữ, tình huống doanh nghiệp, tính toán RSA/CTR/CPA và đề mẫu chuẩn LMS NEU (tm227–tm366).",
+    "durationMin": 30
+  },
   {
     "id": "DE-THI-NEU",
     "name": "Đề thi thật NEU & Tình huống Vận dụng",
@@ -153,7 +159,7 @@ window.SUBJECT_DATA['he-thong-tmdt'].matrixSpec = [
 
 window.SUBJECT_DATA['he-thong-tmdt'].matrixDurationMin = 45;
 
-window.SUBJECT_DATA['he-thong-tmdt'].searchPlaceholder = "Tìm kiếm (VD: MSDP, chữ ký số, SET, WordPress, NĐ 52, Điều 19...)...";
+window.SUBJECT_DATA['he-thong-tmdt'].searchPlaceholder = 'Tìm kiếm (VD: MSDP, chữ ký số, SET, WordPress, NĐ 52, Điều 19...)...';
 
 window.SUBJECT_DATA['he-thong-tmdt'].questions = [
   {
@@ -203,10 +209,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm003",
     "question": "Theo mô hình 3 chiều số hóa của Efraim Turban, một giao dịch được phân loại thành TMĐT thuần túy, TMĐT một phần hay thương mại truyền thống dựa trên ba yếu tố nào?",
     "options": [
-      "Giá cả bán lẻ, Kênh phân phối trực tiếp và Hoạt động xúc tiến",
-      "Sản phẩm, Quy trình giao dịch và Đại lý phân phối hay giao nhận",
-      "Người mua cá nhân, Người bán lẻ và Cơ quan quản lý nhà nước",
-      "Phần cứng máy chủ, Đường truyền Internet và Cơ sở dữ liệu web"
+      "Giá cả, Kênh phân phối và Hoạt động xúc tiến bán hàng",
+      "Sản phẩm, Quy trình giao dịch và Đại lý phân phối",
+      "Người mua, Người bán và Cơ quan quản lý nhà nước",
+      "Phần cứng máy chủ, Đường truyền Internet và Hệ quản trị cơ sở dữ liệu"
     ],
     "correct": [
       1
@@ -248,9 +254,9 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "question": "Thuật ngữ 'Brick-and-mortar' dùng để chỉ loại hình doanh nghiệp nào?",
     "options": [
       "Doanh nghiệp kết hợp cả cửa hàng truyền thống và kênh bán hàng trực tuyến",
-      "Doanh nghiệp chuyên sản xuất vật liệu xây dựng giao dịch trên các sàn B2B",
-      "Doanh nghiệp chỉ hoạt động kinh doanh trực tuyến, không có cửa hàng vật lý",
-      "Doanh nghiệp kinh doanh hoàn toàn truyền thống tại các cửa hàng vật lý"
+      "Doanh nghiệp chuyên sản xuất vật liệu xây dựng kinh doanh trên sàn B2B",
+      "Doanh nghiệp chỉ hoạt động trực tuyến, không có cửa hàng vật lý",
+      "Doanh nghiệp chỉ kinh doanh theo phương thức truyền thống tại cửa hàng"
     ],
     "correct": [
       3
@@ -269,10 +275,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm006",
     "question": "Doanh nghiệp vừa vận hành hệ thống cửa hàng vật lý vừa triển khai website bán hàng trực tuyến được gọi là mô hình gì?",
     "options": [
-      "Pure-play (Doanh nghiệp hoạt động trực tuyến thuần túy)",
-      "Brick-and-mortar (Doanh nghiệp truyền thống thuần túy)",
-      "Drop-shipping (Bán lẻ trung gian không lưu trữ kho hàng)",
-      "Click-and-mortar (Kết hợp trực tuyến và truyền thống)"
+      "Pure-play (Doanh nghiệp ảo hoàn toàn)",
+      "Brick-and-mortar (Truyền thống thuần túy)",
+      "Drop-shipping thuần túy",
+      "Click-and-mortar (Trực tuyến & vật lý)"
     ],
     "correct": [
       3
@@ -357,10 +363,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm010",
     "question": "Theo Laudon & Traver, đặc trưng 'Tính phổ biến' (Ubiquity) của công nghệ TMĐT có nghĩa là gì?",
     "options": [
-      "Mọi sản phẩm bán trên Internet đều có mức giá niêm yết giống nhau toàn cầu",
-      "Mọi website TMĐT đều dùng chung bộ giao thức kết nối kỹ thuật TCP/IP và HTTP",
-      "Website truyền tải đồng thời văn bản, hình ảnh, âm thanh và video đa phương tiện",
-      "Thị trường TMĐT hiện diện ở mọi nơi, mọi lúc 24/7, vượt giới hạn không gian"
+      "Mọi sản phẩm trên Internet đều có giá bán giống hệt nhau trên toàn thế giới",
+      "Mọi website TMĐT đều sử dụng chung bộ giao thức kỹ thuật TCP/IP và HTTP",
+      "Website có thể truyền tải đồng thời văn bản, hình ảnh, âm thanh và video",
+      "Thị trường TMĐT hiện diện mọi lúc, mọi nơi, không giới hạn không gian"
     ],
     "correct": [
       3
@@ -444,10 +450,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm014",
     "question": "Nhận định nào sau đây phân biệt CHÍNH XÁC nhất giữa Thương mại điện tử (E-Commerce) và Kinh doanh điện tử (E-Business)?",
     "options": [
-      "E-Commerce có phạm vi rộng hơn E-Business vì bao gồm cả giao dịch tiền mặt và chuyển khoản tại cửa hàng",
-      "E-Business chỉ áp dụng trong bán lẻ B2C tới người tiêu dùng, còn E-Commerce chỉ áp dụng trong giao dịch B2B",
-      "E-Commerce và E-Business là hai thuật ngữ hoàn toàn đồng nhất về phạm vi, không có sự khác biệt về bản chất",
-      "E-Business rộng hơn E-Commerce, bao gồm cả mua bán trực tuyến lẫn quy trình nội bộ và cộng tác điện tử"
+      "E-Commerce có phạm vi rộng hơn E-Business vì bao gồm cả giao dịch tiền mặt tại cửa hàng",
+      "E-Business chỉ áp dụng cho giao dịch B2C, còn E-Commerce chỉ áp dụng cho B2B",
+      "E-Commerce và E-Business là hai khái niệm hoàn toàn đồng nhất, không có sự khác biệt",
+      "E-Business rộng hơn E-Commerce, gồm cả mua bán trực tuyến và quy trình nội bộ số hóa"
     ],
     "correct": [
       3
@@ -466,10 +472,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm015",
     "question": "Điểm khác biệt cốt lõi nhất về CHỦ THỂ tham gia giữa giao dịch Thương mại điện tử so với Thương mại truyền thống là gì?",
     "options": [
-      "Bắt buộc hai bên mua và bán phải gặp mặt trực tiếp tại trụ sở để ký xác nhận đơn hàng",
-      "Loại bỏ hoàn toàn vai trò của người bán vì hệ thống máy tính tự động sản xuất hàng hóa",
-      "Không cần sự tham gia của hệ thống ngân hàng thanh toán hay các đơn vị vận chuyển hàng",
-      "Xuất hiện thêm bên thứ ba gồm nhà cung cấp hạ tầng mạng, trung tâm thanh toán và tổ chức CA"
+      "Bắt buộc hai bên mua và bán phải gặp mặt trực tiếp để xác nhận đơn hàng",
+      "Loại bỏ hoàn toàn vai trò của người bán vì máy tính tự sản xuất hàng hóa",
+      "Không cần sự tham gia của hệ thống ngân hàng hay đơn vị vận chuyển",
+      "Có thêm bên thứ ba (nhà mạng, thanh toán, CA) ngoài người mua và bán"
     ],
     "correct": [
       3
@@ -488,10 +494,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm016",
     "question": "Hiện tượng 'Giảm trung gian' (Disintermediation) trong Thương mại điện tử mang lại tác động nào?",
     "options": [
-      "Ngừng hoàn toàn việc sử dụng cổng thanh toán điện tử và các hãng chuyển phát hàng hóa",
-      "Nhà sản xuất bán trực tiếp cho người tiêu dùng qua mạng, cắt bớt khâu đại lý truyền thống",
-      "Mở rộng thêm nhiều tầng đại lý vật lý nhằm gia tăng độ phủ phân phối khắp các tỉnh thành",
-      "Buộc tất cả doanh nghiệp thương mại phải chuyển đổi từ bán lẻ B2C sang bán buôn B2B"
+      "Ngừng hoàn toàn việc sử dụng cổng thanh toán điện tử và đơn vị chuyển phát",
+      "Nhà sản xuất bán trực tiếp cho người tiêu dùng, cắt bớt khâu trung gian",
+      "Tăng thêm nhiều tầng đại lý vật lý để phủ sóng khắp các tỉnh thành",
+      "Buộc mọi doanh nghiệp phải chuyển từ bán lẻ B2C sang bán buôn B2B"
     ],
     "correct": [
       1
@@ -510,10 +516,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm017",
     "question": "Trong B2B, sự khác biệt giữa Sàn giao dịch điện tử theo chiều dọc (Vertical e-Marketplace) và theo chiều ngang (Horizontal e-Marketplace) là gì?",
     "options": [
-      "Sàn dọc chỉ phục vụ khách hàng cá nhân B2C quy mô nhỏ, còn sàn ngang chỉ phục vụ doanh nghiệp lớn B2B",
-      "Sàn dọc chuyên giao dịch các hàng hóa và phần mềm số hóa, còn sàn ngang chỉ giao dịch hàng hóa vật lý",
-      "Sàn dọc do cơ quan Chính phủ trực tiếp quản lý vận hành, còn sàn ngang do doanh nghiệp tư nhân sở hữu",
-      "Sàn dọc chuyên sâu một ngành cụ thể, còn sàn ngang cung cấp hàng hóa dùng chung cho nhiều ngành"
+      "Sàn dọc chỉ phục vụ khách hàng cá nhân B2C, còn sàn ngang phục vụ doanh nghiệp B2B",
+      "Sàn dọc giao dịch hàng hóa số hóa, còn sàn ngang chỉ giao dịch hàng hóa vật lý",
+      "Sàn dọc do Chính phủ quản lý, còn sàn ngang do tư nhân điều hành",
+      "Sàn dọc chuyên sâu một ngành cụ thể; sàn ngang cung cấp hàng dùng chung đa ngành"
     ],
     "correct": [
       3
@@ -531,10 +537,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm018",
     "question": "Trong các đặc trưng công nghệ TMĐT, 'Mật độ thông tin' (Information Density) gia tăng dẫn tới hệ quả kinh tế trực tiếp nào?",
     "options": [
-      "Giới hạn chặt chẽ số lượng nhà cung cấp được phép tham gia vào cùng một thị trường trực tuyến",
-      "Giảm mạnh chi phí thu thập, xử lý, lưu trữ thông tin và nâng cao độ minh bạch về giá cả",
-      "Làm tăng chi phí tìm kiếm thông tin khiến người tiêu dùng khó so sánh giá giữa các người bán",
-      "Buộc tất cả các website thương mại điện tử phải áp dụng một cấu trúc giao diện giống hệt nhau"
+      "Giới hạn số lượng người bán được phép tham gia vào cùng một thị trường trực tuyến",
+      "Giảm chi phí thu thập, xử lý thông tin và tăng tính minh bạch về giá trên thị trường",
+      "Làm tăng chi phí tìm kiếm thông tin khiến người tiêu dùng khó so sánh giá giữa các nhà cung cấp",
+      "Buộc tất cả website phải sử dụng một giao diện đồ họa giống nhau hoàn toàn"
     ],
     "correct": [
       1
@@ -553,10 +559,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm019",
     "question": "Sự khác biệt giữa Dịch vụ công trực tuyến Mức độ 3 và Mức độ 4 theo Nghị định 43/2011/NĐ-CP nằm ở điểm nào?",
     "options": [
-      "Mức độ 4 cho phép thanh toán và nhận kết quả trực tuyến/bưu điện, còn Mức độ 3 làm tại trụ sở cơ quan",
-      "Mức độ 3 chỉ cho phép tra cứu thông tin hành chính, còn Mức độ 4 mới cho tải biểu mẫu về máy",
-      "Mức độ 3 chỉ cung cấp cho công dân (G2C), còn Mức độ 4 chỉ cung cấp riêng cho doanh nghiệp (G2B)",
-      "Mức độ 4 bắt buộc người dân nộp bản giấy có chữ ký công chứng trước khi tải hồ sơ lên cổng mạng"
+      "Mức 4 cho thanh toán lệ phí và nhận kết quả trực tuyến/bưu điện, Mức 3 thì không",
+      "Mức độ 3 chỉ cho phép xem thông tin, còn Mức độ 4 mới cho phép tải biểu mẫu về máy",
+      "Mức độ 3 dành cho công dân (G2C), còn Mức độ 4 chỉ dành cho doanh nghiệp (G2B)",
+      "Mức độ 4 yêu cầu người dân phải có chữ ký tay công chứng trước khi gửi hồ sơ"
     ],
     "correct": [
       0
@@ -574,10 +580,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm020",
     "question": "Trong mô hình B2B, 'Mua sắm điện tử' (e-Procurement / Buy-side B2B) mang lại lợi ích nổi bật nào cho bên mua?",
     "options": [
-      "Chỉ phù hợp áp dụng cho các giao dịch mua sắm bán lẻ có giá trị nhỏ dưới 1 triệu đồng",
-      "Tập trung nhiều nhà cung cấp báo giá cạnh tranh, giảm chi phí và rút ngắn chu kỳ đặt hàng",
-      "Bắt buộc doanh nghiệp bên mua phải nhập hàng duy nhất từ một nhà cung cấp độc quyền cố định",
-      "Loại bỏ hoàn toàn nhu cầu kiểm định chất lượng nguyên vật liệu đầu vào của doanh nghiệp"
+      "Chỉ áp dụng được cho giao dịch bán lẻ giá trị nhỏ dưới 1 triệu đồng",
+      "Tạo cạnh tranh báo giá giữa nhà cung cấp, giảm chi phí và thời gian đặt hàng",
+      "Bắt buộc bên mua phải nhập hàng duy nhất từ một nhà cung cấp độc quyền cố định",
+      "Loại bỏ nhu cầu kiểm tra chất lượng hàng hóa đầu vào của doanh nghiệp"
     ],
     "correct": [
       1
@@ -596,10 +602,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm021",
     "question": "Yếu tố nào sau đây KHÔNG thuộc nhóm hạn chế về mặt KỸ THUẬT của Thương mại điện tử?",
     "options": [
-      "Các tiêu chuẩn an ninh, bảo mật và độ tin cậy của hệ thống vẫn phải liên tục được nâng cấp",
-      "Khó khăn khi tích hợp phần mềm TMĐT mới với hệ thống cơ sở dữ liệu cũ sẵn có của doanh nghiệp",
-      "Băng thông viễn thông và tốc độ đường truyền Internet vẫn chưa đồng đều ở nhiều khu vực",
-      "Thói quen thích xem tận tay sản phẩm và tâm lý e ngại thanh toán trước của khách hàng"
+      "Các tiêu chuẩn an ninh, bảo mật và độ tin cậy hệ thống vẫn đang liên tục phải cập nhật",
+      "Khó khăn khi tích hợp phần mềm TMĐT mới với hệ thống cơ sở dữ liệu cũ của doanh nghiệp",
+      "Băng thông viễn thông và tốc độ đường truyền Internet chưa đồng đều ở một số khu vực",
+      "Thói quen xem hàng trực tiếp và tâm lý e ngại thanh toán trước của người tiêu dùng"
     ],
     "correct": [
       3
@@ -618,10 +624,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm022",
     "question": "Vì sao 'Chuẩn chung toàn cầu' (Universal Standards — TCP/IP, HTTP, HTML) lại được xem là lợi thế lớn của TMĐT?",
     "options": [
-      "Cho phép các doanh nghiệp công nghệ độc quyền khóa chặt khách hàng bằng định dạng phần cứng riêng",
-      "Ngăn chặn tuyệt đối mọi hình thức tấn công mạng, virus và mã độc lây lan trên môi trường Internet",
-      "Giảm mạnh chi phí gia nhập thị trường và chi phí tìm kiếm nhờ mọi hệ thống đều tương thích nhau",
-      "Đảm bảo mọi quốc gia trên thế giới áp dụng thống nhất một mức thuế suất giá trị gia tăng duy nhất"
+      "Cho phép doanh nghiệp độc quyền khóa chặt khách hàng bằng định dạng phần cứng riêng",
+      "Ngăn chặn hoàn toàn mọi hình thức tấn công mạng và mã độc trên Internet",
+      "Giảm chi phí gia nhập thị trường và tìm kiếm nhờ mọi hệ thống tương thích nhau",
+      "Đảm bảo mọi quốc gia trên thế giới áp dụng chung một mức thuế suất giá trị gia tăng"
     ],
     "correct": [
       2
@@ -640,10 +646,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm023",
     "question": "Sự khác biệt giữa 'Mạng ngoại bộ' (Extranet) và 'Mạng nội bộ' (Intranet) trong hạ tầng TMĐT doanh nghiệp là gì?",
     "options": [
-      "Extranet cấp quyền truy cập có kiểm soát cho đối tác bên ngoài; Intranet chỉ phục vụ nhân viên nội bộ",
-      "Extranet vận hành độc lập không dùng bộ giao thức TCP/IP; Intranet bắt buộc triển khai trên nền TCP/IP",
-      "Extranet là mạng công cộng mở hoàn toàn không cần xác thực; Intranet yêu cầu truy cập bằng tên miền .vn",
-      "Intranet chỉ ứng dụng cho giao dịch cá nhân C2C; Extranet chỉ ứng dụng trong dịch vụ công trực tuyến G2C"
+      "Extranet mở rộng cho đối tác bên ngoài; Intranet chỉ dành cho nội bộ",
+      "Extranet không sử dụng giao thức TCP/IP còn Intranet bắt buộc dùng TCP/IP",
+      "Extranet là mạng mở công khai ai cũng vào được không cần mật khẩu",
+      "Intranet chỉ dùng cho giao dịch C2C còn Extranet chỉ dùng cho G2C"
     ],
     "correct": [
       0
@@ -662,10 +668,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm024",
     "question": "Phân biệt 'Cá nhân hóa' (Personalization) và 'Tùy biến sản phẩm' (Customization) trong TMĐT:",
     "options": [
-      "Cá nhân hóa là cho khách tự chọn màu sắc sản phẩm; Tùy biến là gửi cùng một email tiếp thị hàng loạt",
-      "Cá nhân hóa chỉ áp dụng trong sàn giao dịch B2B; Tùy biến chỉ áp dụng cho dịch vụ công trực tuyến G2C",
-      "Cá nhân hóa điều chỉnh thông điệp theo hồ sơ cá nhân; Tùy biến thay đổi sản phẩm theo yêu cầu riêng",
-      "Cả hai khái niệm đều nhằm ẩn danh hoàn toàn thông tin cá nhân của khách hàng trong quá trình mua sắm"
+      "Cá nhân hóa là cho khách tự chọn màu áo, còn Tùy biến là gửi email hàng loạt giống nhau",
+      "Cá nhân hóa chỉ dùng trong B2B, còn Tùy biến chỉ dùng trong G2C",
+      "Cá nhân hóa điều chỉnh thông điệp theo cá nhân; Tùy biến thay đổi sản phẩm theo yêu cầu",
+      "Hai khái niệm này đều có nghĩa là ẩn danh thông tin khách hàng khi mua sắm"
     ],
     "correct": [
       2
@@ -683,10 +689,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm025",
     "question": "Trong các yếu tố cấu thành hạ tầng TMĐT, vì sao Hạ tầng Pháp lý giữ vai trò không thể thiếu dù công nghệ đã rất phát triển?",
     "options": [
-      "Đảm bảo mọi doanh nghiệp khởi nghiệp TMĐT đều chắc chắn đạt lợi nhuận ngay trong năm tài chính đầu tiên",
-      "Công nhận giá trị pháp lý của thông điệp dữ liệu, hợp đồng điện tử, chữ ký số và bảo vệ các bên tranh chấp",
-      "Loại bỏ hoàn toàn nhu cầu cài đặt tường lửa, chứng chỉ SSL và phần mềm mã hóa dữ liệu trên máy chủ",
-      "Thay thế trực tiếp chức năng truyền dẫn và định tuyến gói tin của hạ tầng mạng viễn thông Internet"
+      "Đảm bảo mọi doanh nghiệp TMĐT đều chắc chắn có lãi ngay trong năm đầu tiên",
+      "Công nhận giá trị pháp lý giao dịch điện tử, chữ ký số và giải quyết tranh chấp",
+      "Loại bỏ nhu cầu sử dụng tường lửa và phần mềm mã hóa dữ liệu",
+      "Thay thế hoàn toàn chức năng định tuyến gói tin của hạ tầng viễn thông Internet"
     ],
     "correct": [
       1
@@ -705,10 +711,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm026",
     "question": "Tại sao mô hình TMĐT B2C thường gặp rào cản cao hơn B2B trong khâu giao nhận chặng cuối (Last-mile delivery) ở các nước đang phát triển?",
     "options": [
-      "Các giao dịch bán lẻ B2C không được phép ký hợp đồng sử dụng dịch vụ của hãng chuyển phát bên thứ ba",
-      "Đơn hàng B2C giá trị nhỏ, phân tán nhiều địa chỉ lẻ, tỷ lệ thu tiền mặt (COD) và hoàn hàng còn cao",
-      "Các doanh nghiệp bán lẻ B2C chưa thể xây dựng website có chức năng giỏ hàng và tính phí ship tự động",
-      "Khách hàng tiêu dùng B2C không đặt mua hàng hóa vật lý mà chỉ giao dịch các phần mềm số qua mạng"
+      "Giao dịch B2C không được phép sử dụng dịch vụ của các hãng chuyển phát thứ ba",
+      "Đơn hàng nhỏ lẻ, giao phân tán nhiều địa chỉ, tỷ lệ COD và hoàn hàng cao",
+      "Các công ty B2C không thể xây dựng website có chức năng giỏ hàng trực tuyến",
+      "Khách hàng B2C không bao giờ mua hàng hóa vật lý mà chỉ mua phần mềm số"
     ],
     "correct": [
       1
@@ -792,10 +798,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm030",
     "question": "Tập đoàn bán lẻ kết nối trực tiếp hệ thống ERP/SCM của mình với hàng trăm nhà cung cấp qua mạng để tự động chia sẻ dữ liệu bán hàng theo thời gian thực và tự động bổ sung hàng tồn kho. Đây là giai đoạn nào của TMĐT?",
     "options": [
-      "Giai đoạn khởi tạo trang thông tin tĩnh (Static Web)",
-      "Kinh doanh cộng tác (Collaborative Commerce)",
-      "Thương mại điện tử bán lẻ ngang hàng (C2C)",
-      "Thương mại điện tử thông tin (i-Commerce)"
+      "Giai đoạn khởi tạo trang web tĩnh",
+      "Kinh doanh cộng tác (c-Business)",
+      "TMĐT bán lẻ C2C",
+      "TMĐT thông tin (i-Commerce)"
     ],
     "correct": [
       1
@@ -902,10 +908,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm035",
     "question": "Một tập đoàn sản xuất lớn mở cổng đấu thầu điện tử công khai yêu cầu cung cấp 500 tấn bao bì, mời hàng chục nhà cung cấp nộp báo giá giảm dần để chọn đơn vị giá tốt nhất. Hình thức này gọi là:",
     "options": [
-      "Đấu giá ngược trong mua sắm điện tử B2B (Reverse Auction)",
-      "Đấu giá xuôi trực tuyến (Forward Auction) mô hình C2C",
-      "Mô hình tiếp thị liên kết hoa hồng (Affiliate Marketing)",
-      "Mô hình bán lẻ hàng tiêu dùng trực tuyến (B2C E-tailing)"
+      "Đấu giá ngược (Reverse Auction) trong B2B",
+      "Đấu giá xuôi (Forward Auction) trong mô hình C2C",
+      "Mô hình tiếp thị liên kết Affiliate",
+      "Mô hình bán lẻ trực tuyến B2C"
     ],
     "correct": [
       0
@@ -946,10 +952,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm037",
     "question": "Một chuỗi siêu thị điện máy có hơn 100 cửa hàng trên toàn quốc đầu tư thêm website bán hàng online cho phép khách đặt mua trên mạng và chọn nhận hàng ngay tại cửa hàng gần nhất (Click & Collect). Doanh nghiệp này đang áp dụng mô hình tổ chức nào?",
     "options": [
-      "Click-and-mortar (Kết hợp trực tuyến và cửa hàng)",
-      "Brick-and-mortar (Kinh doanh truyền thống thuần túy)",
-      "C2C (Mô hình người tiêu dùng bán cho người tiêu dùng)",
-      "Pure-play (Doanh nghiệp chỉ bán hàng trên mạng)"
+      "Click-and-mortar (Trực tuyến và vật lý)",
+      "Brick-and-mortar (Truyền thống hoàn toàn)",
+      "C2C (Người tiêu dùng với người tiêu dùng)",
+      "Pure-play (Doanh nghiệp ảo hoàn toàn)"
     ],
     "correct": [
       0
@@ -1012,10 +1018,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm040",
     "question": "Khi phân tích tính năng của một sàn TMĐT mới, khách hàng có thể chat trực tiếp với người bán, xem livestream thử đồ và nhận gợi ý sản phẩm dựa trên lịch sử tìm kiếm. Các tính năng này minh họa trực tiếp cho hai đặc trưng công nghệ nào của TMĐT?",
     "options": [
-      "Mạng nội bộ (Intranet) và Tường lửa lọc gói (Firewall)",
+      "Mạng nội bộ Intranet và Bảo mật tường lửa",
       "Chuẩn chung toàn cầu (Universal Standards) và Giảm trung gian",
-      "Thương mại bán buôn (B2B) và Đấu giá ngược (Reverse Auction)",
-      "Tính tương tác (Interactivity) và Cá nhân hóa (Personalization)"
+      "Bán buôn B2B và Đấu giá ngược C2B",
+      "Tương tác hai chiều (Interactivity) và Cá nhân hóa"
     ],
     "correct": [
       3
@@ -1034,10 +1040,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm041",
     "question": "Theo Luật Giao dịch điện tử và bài giảng TIKT1129, Hợp đồng điện tử được định nghĩa là:",
     "options": [
-      "Hợp đồng được thiết lập dưới dạng thông điệp dữ liệu theo pháp luật về giao dịch điện tử",
-      "Mọi cuộc gọi điện thoại thỏa thuận miệng trực tiếp giữa bên mua và bên bán hàng hóa",
-      "Hợp đồng bản giấy được soạn thảo, in ra từ máy tính rồi hai bên ký tên đóng dấu trực tiếp",
-      "Hợp đồng thương mại chỉ áp dụng riêng cho việc mua bán thiết bị điện tử và phần mềm máy tính"
+      "Hợp đồng thiết lập dưới dạng thông điệp dữ liệu theo quy định pháp luật",
+      "Mọi cuộc gọi điện thoại thỏa thuận miệng giữa người mua và người bán",
+      "Hợp đồng bản giấy được in ra từ máy tính rồi ký tay trực tiếp giữa hai bên",
+      "Hợp đồng chỉ áp dụng cho việc mua bán thiết bị điện tử và phần mềm máy tính"
     ],
     "correct": [
       0
@@ -1056,10 +1062,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm042",
     "question": "Thuật ngữ EDI (Electronic Data Interchange) là gì?",
     "options": [
-      "Trao đổi dữ liệu kinh doanh giữa máy tính theo định dạng chuẩn, ít cần can thiệp thủ công",
-      "Giao thức mã hóa bảo mật đường truyền dữ liệu giữa trình duyệt khách hàng và máy chủ web",
-      "Hệ thống thanh toán trực tuyến bằng thẻ tín dụng quốc tế dành riêng cho người tiêu dùng B2C",
-      "Phần mềm thiết kế giao diện website bán lẻ mã nguồn mở hỗ trợ quản trị giỏ hàng trực tuyến"
+      "Trao đổi dữ liệu tự động giữa các máy tính theo định dạng chuẩn hóa",
+      "Giao thức mã hóa đường truyền giữa trình duyệt web và máy chủ web",
+      "Hệ thống thanh toán trực tuyến bằng thẻ tín dụng dành cho khách hàng cá nhân B2C",
+      "Phần mềm thiết kế giao diện website bán hàng mã nguồn mở"
     ],
     "correct": [
       0
@@ -1144,10 +1150,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm046",
     "question": "Loại thẻ thanh toán nào cho phép chủ thẻ chi tiêu trước, trả tiền sau nhưng BẮT BUỘC phải thanh toán toàn bộ 100% dư nợ vào cuối mỗi kỳ sao kê (không cho phép trả góp nợ quay vòng)?",
     "options": [
-      "Thẻ tín dụng quay vòng (Credit Card)",
-      "Thẻ ghi nợ tài khoản (Debit Card)",
-      "Thẻ thanh toán trả trước (Prepaid Card)",
-      "Thẻ tính phí cuối kỳ (Charge Card)"
+      "Thẻ tín dụng (Credit Card)",
+      "Thẻ ghi nợ (Debit Card)",
+      "Thẻ trả trước (Prepaid Card)",
+      "Thẻ tính phí (Charge Card)"
     ],
     "correct": [
       3
@@ -1188,10 +1194,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm048",
     "question": "Thẻ thông minh (Smart Card) khác biệt về mặt vật lý so với thẻ từ truyền thống ở điểm nào?",
     "options": [
-      "Chỉ dùng để rút tiền tại cây ATM, không thể thực hiện giao dịch thanh toán trên Internet",
-      "Được phát hành tự do mà không cần sự quản lý của bất kỳ ngân hàng hay tổ chức tài chính nào",
-      "Được gắn chip vi xử lý có khả năng lưu trữ dữ liệu lớn và hỗ trợ xử lý mã hóa bảo mật cao",
-      "Được sản xuất hoàn toàn bằng chất liệu giấy đặc biệt để tránh hiện tượng mất dữ liệu từ tính"
+      "Chỉ sử dụng được tại máy ATM, không thể thanh toán trực tuyến",
+      "Không cần bất kỳ ngân hàng hay tổ chức tài chính nào phát hành",
+      "Gắn chip vi xử lý lưu trữ dữ liệu lớn và hỗ trợ mã hóa bảo mật",
+      "Được làm hoàn toàn bằng giấy để tránh bị từ hóa"
     ],
     "correct": [
       2
@@ -1233,10 +1239,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm050",
     "question": "Trong hệ thống chuyển tiền điện tử (EFT), mạng lưới nào chuyên xử lý thanh toán bù trừ tự động theo lô cho các giao dịch GIÁ TRỊ NHỎ, định kỳ (như trả lương, thanh toán hóa đơn, séc điện tử)?",
     "options": [
-      "ACH (Hệ thống thanh toán bù trừ tự động)",
-      "CHIPS (Hệ thống thanh toán liên ngân hàng)",
-      "SWIFT (Mạng viễn thông tài chính toàn cầu)",
-      "FEDWIRE (Hệ thống chuyển tiền Cục Dự trữ Mỹ)"
+      "ACH",
+      "CHIPS",
+      "SWIFT",
+      "FEDWIRE"
     ],
     "correct": [
       0
@@ -1298,10 +1304,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm053",
     "question": "Tại sao trong quy trình tạo Chữ ký số, người ta lại băm (Hash) thông điệp gốc thành Bản tóm tắt H(M) rồi mới mã hóa bằng Khóa bí mật thay vì mã hóa trực tiếp toàn bộ thông điệp gốc?",
     "options": [
-      "Vì hàm băm cho phép giải mã ngược thành văn bản gốc nhanh hơn nhiều so với thuật toán đối xứng AES",
-      "Vì mã hóa bất đối xứng chạy chậm nên băm thành chuỗi ngắn giúp ký nhanh mà vẫn phát hiện mọi sửa đổi",
-      "Vì Luật Giao dịch điện tử nghiêm cấm mã hóa trực tiếp các tệp văn bản có dung lượng dưới 1 MB",
-      "Vì các thuật toán mã hóa khóa công khai chỉ hỗ trợ ký tự ASCII, không mã hóa được tiếng Việt"
+      "Vì hàm băm cho phép giải mã ngược lại thành văn bản gốc nhanh hơn AES",
+      "Vì mã hóa bất đối xứng chậm nên băm ngắn giúp ký nhanh và đảm bảo tính toàn vẹn",
+      "Vì Luật Giao dịch điện tử cấm mã hóa trực tiếp tệp đính kèm có dung lượng dưới 1 MB",
+      "Vì thuật toán mã hóa khóa công khai không thể mã hóa được văn bản tiếng Việt"
     ],
     "correct": [
       1
@@ -1320,10 +1326,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm054",
     "question": "Vì sao Internet-EDI / Web-EDI (sử dụng chuẩn XML) ngày càng thay thế EDI truyền thống chạy qua mạng giá trị gia tăng (VAN)?",
     "options": [
-      "Internet công cộng tự thân an toàn tuyệt đối hơn mạng riêng VAN mà không cần thêm cơ chế mã hóa",
-      "Web-EDI không đòi hỏi doanh nghiệp hai bên phải thống nhất bất kỳ chuẩn định dạng dữ liệu nào",
-      "Chi phí triển khai và vận hành rẻ hơn nhờ chuẩn mở Internet, giúp doanh nghiệp SME dễ tham gia",
-      "Mạng giá trị gia tăng VAN đã bị các tổ chức thương mại quốc tế cấm sử dụng kể từ sau năm 2000"
+      "Internet công cộng tự thân an toàn tuyệt đối hơn mạng riêng VAN mà không cần mã hóa",
+      "Web-EDI không cần sử dụng bất kỳ tiêu chuẩn định dạng dữ liệu nào",
+      "Chi phí triển khai rẻ, dùng chuẩn mở Internet giúp cả doanh nghiệp SME tham gia",
+      "Mạng VAN bị cấm sử dụng trong thương mại quốc tế từ năm 2000"
     ],
     "correct": [
       2
@@ -1342,10 +1348,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm055",
     "question": "Ưu điểm nổi bật của Séc điện tử (E-Check) so với Thẻ tín dụng khi áp dụng trong thanh toán B2B là gì?",
     "options": [
-      "Chi phí giao dịch thấp hơn nhiều, phù hợp đơn hàng giá trị lớn và khớp quy trình kế toán doanh nghiệp",
-      "Tiền thanh toán có thể rút ngay lập tức dưới dạng tiền mặt tại máy tính của doanh nghiệp bán hàng",
-      "Cho phép hai doanh nghiệp giao dịch hoàn toàn ẩn danh mà không cần mở tài khoản tại ngân hàng",
-      "Bỏ qua hoàn toàn chữ ký số cũng như mọi quy trình đối chiếu, xác thực của hệ thống ngân hàng"
+      "Phí giao dịch thấp, hợp đơn hàng giá trị lớn và quy trình kế toán",
+      "Tiền được rút ra dưới dạng tiền mặt ngay tại máy tính của người bán",
+      "Cho phép giao dịch hoàn toàn ẩn danh mà không cần tài khoản ngân hàng",
+      "Không cần chữ ký số hay bất kỳ bước xác thực ngân hàng nào"
     ],
     "correct": [
       0
@@ -1364,10 +1370,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm056",
     "question": "Đặc tính nổi bật nhất khiến Tiền mặt điện tử (E-Cash / Digital Cash) phù hợp cho các giao dịch 'Vi thanh toán' (Micropayments — giá trị rất nhỏ như đọc 1 bài báo, tải 1 bài hát) là gì?",
     "options": [
-      "Mọi khoản thanh toán đều phải qua bước kiểm duyệt thủ công của các ngân hàng trung gian",
-      "Chi phí giao dịch cực thấp và hỗ trợ tính ẩn danh tương tự như tiền mặt truyền thống",
-      "Chỉ được phép sử dụng cho các giao dịch thương mại B2B có giá trị từ 100 triệu trở lên",
-      "Cho phép người mua trả góp các khoản tiền rất nhỏ trong thời hạn tối đa đến 12 tháng"
+      "Bắt buộc phải qua kiểm duyệt thủ công của 3 ngân hàng trung gian",
+      "Chi phí giao dịch cực thấp và hỗ trợ tính ẩn danh như tiền mặt truyền thống",
+      "Chỉ sử dụng được cho các giao dịch B2B có giá trị từ 100 triệu đồng trở lên",
+      "Cho phép người mua trả góp khoản tiền nhỏ trong vòng 12 tháng"
     ],
     "correct": [
       1
@@ -1386,10 +1392,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm057",
     "question": "Trong quy trình thanh toán thẻ trực tuyến, vai trò của 'Trung tâm thanh toán / Cổng thanh toán' (Clearinghouse / Payment Gateway) là gì?",
     "options": [
-      "Trực tiếp sản xuất, đóng gói và vận chuyển hàng hóa vật lý từ kho bán lẻ đến tận nhà khách hàng",
-      "Tiếp nhận dữ liệu thanh toán mã hóa từ website bán, chuyển ngân hàng xác thực và hỗ trợ bù trừ tiền",
-      "Trực tiếp phát hành thẻ tín dụng quốc tế và cấp hạn mức vay tiêu dùng định kỳ cho từng cá nhân",
-      "Thiết kế giao diện trang chủ website và vận hành các chiến dịch quảng cáo Google Ads cho shop"
+      "Trực tiếp sản xuất và giao hàng hóa vật lý từ kho tới nhà khách hàng",
+      "Cầu nối chuyển dữ liệu thanh toán mã hóa từ web tới ngân hàng xác thực",
+      "Phát hành thẻ tín dụng và cấp hạn mức vay tiêu dùng cho từng cá nhân",
+      "Thiết kế giao diện trang chủ và chạy quảng cáo Google Ads cho người bán"
     ],
     "correct": [
       1
@@ -1408,10 +1414,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm058",
     "question": "Phân biệt Ngân hàng phát hành (Issuing Bank) và Ngân hàng thanh toán (Acquiring Bank) trong một giao dịch thẻ trực tuyến:",
     "options": [
-      "Ngân hàng phát hành chỉ xử lý thẻ ghi nợ nội địa; Ngân hàng thanh toán chỉ thu hộ tiền mặt COD",
-      "Ngân hàng phát hành cấp thẻ cho bên mua; Ngân hàng thanh toán mở tài khoản thu thẻ cho bên bán",
-      "Ngân hàng phát hành thuộc về phía doanh nghiệp bán; Ngân hàng thanh toán thuộc về phía khách mua",
-      "Hai ngân hàng này theo quy định bắt buộc luôn phải là cùng một tổ chức tài chính duy nhất"
+      "Ngân hàng phát hành chỉ xử lý thẻ nội địa; Ngân hàng thanh toán chỉ xử lý tiền mặt",
+      "NH phát hành cấp thẻ cho người mua; NH thanh toán nhận quyết toán cho người bán",
+      "Ngân hàng phát hành thuộc về người bán; Ngân hàng thanh toán thuộc về người mua",
+      "Hai ngân hàng này bắt buộc luôn phải là cùng một ngân hàng duy nhất"
     ],
     "correct": [
       1
@@ -1429,10 +1435,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm059",
     "question": "Trong hợp đồng điện tử, vai trò của 'Bên thứ ba' (nhà cung cấp dịch vụ mạng, tổ chức chứng thực CA) có đặc điểm pháp lý gì?",
     "options": [
-      "Có thẩm quyền tự ý điều chỉnh giá bán và số lượng hàng trong hợp đồng mà không cần hỏi hai bên",
-      "Chỉ được pháp luật yêu cầu tham gia khi tổng giá trị của hợp đồng điện tử vượt quá 1 tỷ đồng",
-      "Là chủ thể trực tiếp chịu trách nhiệm giao hàng và bảo hành nếu doanh nghiệp bán bị phá sản",
-      "Không tham gia đàm phán mua bán, nhưng làm trung gian truyền gửi, lưu trữ và chứng thực hợp đồng"
+      "Có quyền tự ý sửa đổi giá bán trong hợp đồng mà không cần hỏi hai bên",
+      "Chỉ xuất hiện khi giá trị hợp đồng vượt quá 1 tỷ đồng",
+      "Là bên chịu trách nhiệm trực tiếp giao hàng nếu người bán phá sản",
+      "Không tham gia mua bán, chỉ hỗ trợ truyền gửi, lưu trữ và chứng thực"
     ],
     "correct": [
       3
@@ -1451,10 +1457,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm060",
     "question": "Vì sao hình thức 'Thu tiền mặt khi giao hàng' (COD — Cash on Delivery) vẫn rất phổ biến trong TMĐT B2C tại Việt Nam dù không phải thanh toán điện tử thuần túy?",
     "options": [
-      "Giúp chuyển tiền ngay lập tức vào tài khoản người bán ngay cả trước khi đóng gói và gửi hàng",
-      "Giảm lo ngại lừa đảo, hàng kém chất lượng hoặc lộ số thẻ khi khách chưa tin tưởng người bán",
-      "Vì pháp luật Việt Nam hiện hành cấm thanh toán trực tuyến bằng thẻ ngân hàng trên các sàn TMĐT",
-      "Giúp người bán triệt tiêu 100% chi phí hoàn hàng và không bao giờ gặp tình trạng từ chối nhận"
+      "Vì COD giúp chuyển tiền ngay lập tức vào tài khoản người bán trước khi đóng gói hàng",
+      "Giảm lo ngại lừa đảo, hàng kém chất lượng và lộ thông tin thẻ khi chưa tin người bán",
+      "Vì pháp luật Việt Nam cấm thanh toán trực tuyến bằng thẻ ngân hàng trên sàn TMĐT",
+      "Giúp người bán giảm 100% chi phí hoàn hàng và không bao giờ bị khách từ chối nhận hàng"
     ],
     "correct": [
       1
@@ -1473,10 +1479,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm061",
     "question": "Trong quy trình 9 bước ký số và phong bì số, bước cuối cùng để người nhận khẳng định thông điệp KHÔNG bị sửa đổi trên đường truyền là gì?",
     "options": [
-      "Tự băm thông điệp nhận được (H2) và đối chiếu với bản tóm tắt giải mã từ chữ ký số (H1)",
-      "Dùng Khóa công khai của chính người nhận để giải mã lớp vỏ bảo vệ của phong bì số gửi tới",
-      "Kiểm tra kích thước tệp tin đính kèm xem có vượt ngưỡng an toàn tối thiểu 100 KB hay không",
-      "Gọi điện thoại trực tiếp đọc lại toàn bộ nội dung hợp đồng điện tử cho phía người gửi nghe"
+      "Tự băm thông điệp nhận được (H2) và đối chiếu H1 giải mã từ chữ ký",
+      "Giải mã phong bì số bằng Khóa công khai của chính người nhận",
+      "Kiểm tra xem dung lượng file có lớn hơn 100 KB hay không",
+      "Gọi điện thoại đọc lại toàn bộ nội dung văn bản cho người gửi nghe"
     ],
     "correct": [
       0
@@ -1494,10 +1500,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm062",
     "question": "Ví điện tử (E-Wallet như PayPal, MoMo, Apple Pay) giải quyết nhược điểm nào của việc thanh toán trực tiếp bằng thẻ tín dụng trên nhiều website khác nhau?",
     "options": [
-      "Tránh phải nhập lại số thẻ trên nhiều website và giảm nguy cơ lộ thông tin thẻ cho bên bán lẻ",
-      "Thay thế trực tiếp vai trò của Ngân hàng Nhà nước trong việc in ấn và phát hành tiền pháp định",
-      "Cho phép thực hiện giao dịch thanh toán tức thì ngay cả khi không có Internet hay điện thoại",
-      "Tự động miễn toàn bộ thuế giá trị gia tăng và phí vận chuyển cho mọi đơn hàng mua sắm online"
+      "Không phải nhập lại số thẻ nhiều lần và hạn chế lộ thông tin thẻ cho web bán",
+      "Thay thế hoàn toàn chức năng của Ngân hàng Nhà nước trong việc phát hành tiền",
+      "Cho phép thanh toán ngay cả khi không có kết nối Internet hay điện thoại",
+      "Tự động miễn mọi loại thuế giá trị gia tăng cho mọi đơn hàng mua sắm"
     ],
     "correct": [
       0
@@ -1516,10 +1522,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm063",
     "question": "Phân biệt 'Chữ ký điện tử' (Electronic Signature) và 'Chữ ký số' (Digital Signature):",
     "options": [
-      "Chữ ký điện tử luôn bắt buộc tạo lập từ cặp khóa RSA do tổ chức chứng thực CA cấp phát",
-      "Chữ ký số là một dạng của chữ ký điện tử, tạo lập dựa trên công nghệ mã hóa bất đối xứng",
-      "Chữ ký số và chữ ký điện tử là hai khái niệm hoàn toàn tách biệt, không có quan hệ bao hàm",
-      "Chữ ký điện tử chỉ là ảnh chữ ký tay scan vào Word nhưng lại có độ an toàn cao hơn chữ ký số"
+      "Chữ ký điện tử luôn bắt buộc phải dùng cặp khóa RSA do CA cấp",
+      "Chữ ký số là một dạng của chữ ký điện tử, dùng công nghệ mã hóa bất đối xứng (PKI)",
+      "Chữ ký số và chữ ký điện tử là hai khái niệm hoàn toàn tách biệt, không liên quan nhau",
+      "Chữ ký điện tử chỉ là hình ảnh chữ ký tay scan lên Word và có độ bảo mật cao hơn chữ ký số"
     ],
     "correct": [
       1
@@ -1538,10 +1544,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm064",
     "question": "Tại sao phương thức thanh toán 'Chuyển khoản ngân hàng trả trước' thường gây bất lợi hơn cho người mua so với thanh toán qua Ví trung gian có cơ chế giữ tiền (Escrow)?",
     "options": [
-      "Cơ chế giữ tiền trung gian (Escrow) luôn khóa vĩnh viễn và không giải ngân tiền cho bên bán",
-      "Tiền sang tài khoản bên bán ngay nên bên mua chịu rủi ro cao nếu không nhận hàng hoặc hàng giả",
-      "Chuyển khoản ngân hàng truyền thống không áp dụng được với các đơn hàng dưới 5 triệu đồng",
-      "Chuyển khoản ngân hàng trả trước đòi hỏi người mua phải sở hữu thẻ tính phí American Express"
+      "Cơ chế giữ tiền trung gian (Escrow) không bao giờ giải ngân tiền cho người bán",
+      "Tiền sang tài khoản người bán ngay nên người mua chịu rủi ro nếu không nhận hàng",
+      "Chuyển khoản ngân hàng không thể thực hiện được với các đơn hàng dưới 5 triệu đồng",
+      "Chuyển khoản ngân hàng yêu cầu người mua phải có thẻ American Express"
     ],
     "correct": [
       1
@@ -1559,10 +1565,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm065",
     "question": "Hợp đồng điện tử hình thành qua giao dịch tự động trên website bán lẻ (chọn sản phẩm → giỏ hàng → điền thông tin → bấm 'Đặt hàng') có điểm thuận lợi nào nhất cho doanh nghiệp?",
     "options": [
-      "Tự động hóa hàng loạt giao dịch chuẩn hóa 24/7 cho lượng khách lớn mà không cần đàm phán từng đơn",
-      "Loại bỏ hoàn toàn nghĩa vụ quản lý tồn kho vật lý và trách nhiệm xuất hóa đơn bán hàng cho khách",
-      "Không chịu sự điều chỉnh pháp lý của Luật Giao dịch điện tử và Luật Bảo vệ quyền lợi người tiêu dùng",
-      "Cho phép từng khách hàng lẻ tự do chỉnh sửa lại toàn bộ điều khoản giao dịch chuẩn của doanh nghiệp"
+      "Tự động hóa giao dịch chuẩn hóa quy mô lớn 24/7 không cần đàm phán thủ công",
+      "Loại bỏ hoàn toàn nhu cầu quản lý tồn kho và xuất hóa đơn",
+      "Không chịu sự điều chỉnh của Luật Giao dịch điện tử và Luật Bảo vệ người tiêu dùng",
+      "Cho phép từng khách hàng lẻ tự do sửa đổi toàn bộ điều khoản pháp lý của công ty"
     ],
     "correct": [
       0
@@ -1580,10 +1586,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm066",
     "question": "Rủi ro lớn nhất đối với NGƯỜI BÁN khi chấp nhận thanh toán bằng thẻ tín dụng trực tuyến (Card-Not-Present) là gì?",
     "options": [
-      "Người bán bắt buộc phải thu thập và lưu giữ bản photocopy căn cước giấy của tất cả khách mua online",
-      "Rủi ro bị hoàn tiền (Chargeback) khi kẻ gian dùng thẻ đánh cắp mua hàng và chủ thẻ thật gửi khiếu nại",
-      "Ngân hàng phát hành không cho phép doanh nghiệp bán lẻ rút doanh thu thẻ về tài khoản thanh toán",
-      "Hệ thống thẻ tín dụng chỉ chấp nhận thanh toán vào khung giờ hành chính từ thứ Hai đến thứ Sáu"
+      "Người bán bắt buộc phải lưu giữ bản photocopy chứng minh thư giấy của mọi khách hàng",
+      "Rủi ro hoàn tiền (Chargeback) khi thẻ bị đánh cắp và chủ thẻ đòi lại sau giao hàng",
+      "Ngân hàng phát hành không bao giờ cho phép người bán rút tiền về tài khoản công ty",
+      "Thẻ tín dụng chỉ thanh toán được vào giờ hành chính từ thứ Hai đến thứ Sáu"
     ],
     "correct": [
       1
@@ -1602,10 +1608,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm067",
     "question": "Công ty A muốn gửi một bản hợp đồng điện tử M sang cho Công ty B sao cho: (1) Đảm bảo đúng Công ty A ký gửi không thể chối cãi, và (2) Không ai đọc trộm được trên đường truyền. Thứ tự sử dụng khóa chuẩn xác của Công ty A là gì?",
     "options": [
-      "Dùng Khóa công khai của A mã hóa bản băm H(M); sau đó dùng Khóa bí mật của B mã hóa toàn bộ gói tin",
-      "Dùng Khóa công khai của B mã hóa bản băm H(M); sau đó dùng Khóa bí mật của A mã hóa toàn bộ gói tin",
-      "Dùng Khóa bí mật của A mã hóa H(M) tạo chữ ký số; rồi dùng Khóa công khai của B mã hóa gói dữ liệu",
-      "Chỉ dùng Khóa bí mật của A mã hóa trực tiếp văn bản M rồi gửi công khai mà không cần dùng hàm băm"
+      "Dùng Khóa công khai của A mã hóa H(M); sau đó dùng Khóa bí mật của B mã hóa toàn bộ",
+      "Dùng Khóa công khai của B mã hóa H(M); sau đó dùng Khóa bí mật của A mã hóa toàn bộ",
+      "Dùng Khóa bí mật của A mã hóa H(M); sau đó dùng Khóa công khai của B mã hóa toàn bộ",
+      "Chỉ dùng Khóa bí mật của A mã hóa M rồi gửi công khai không cần hàm băm"
     ],
     "correct": [
       2
@@ -1624,10 +1630,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm068",
     "question": "Khi Công ty B nhận được phong bì số từ Công ty A, bước giải mã đúng trình tự mà Công ty B phải thực hiện là gì?",
     "options": [
-      "Dùng Khóa công khai của B mở phong bì số, sau đó dùng Khóa bí mật của A để giải mã chữ ký số kèm theo",
-      "Dùng Khóa công khai của A mở phong bì số trước, sau đó dùng Khóa bí mật của B để xác minh chữ ký số",
-      "Tự băm lớp ngoài phong bì số trước khi giải mã rồi đối chiếu với Khóa công khai của tổ chức CA",
-      "Dùng Khóa bí mật của B mở phong bì số, sau đó dùng Khóa công khai của A giải mã chữ ký và so sánh H(M)"
+      "Dùng Khóa công khai của B mở phong bì số, rồi dùng Khóa bí mật của A để giải mã chữ ký",
+      "Dùng Khóa công khai của A mở phong bì số trước, rồi dùng Khóa bí mật của B kiểm tra chữ ký",
+      "Tự băm phong bì số trước khi mở rồi so sánh với Khóa công khai của CA",
+      "Dùng Khóa bí mật của B mở phong bì số, rồi dùng Khóa công khai của A kiểm tra chữ ký số"
     ],
     "correct": [
       3
@@ -1646,10 +1652,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm069",
     "question": "Trên đường truyền, một tin tặc chặn được hợp đồng điện tử đã ký số của A gửi cho B và lén sửa giá trị đơn hàng từ 100 triệu thành 900 triệu rồi chuyển tiếp cho B. Điều gì sẽ xảy ra khi B kiểm tra chữ ký số?",
     "options": [
-      "Hợp đồng điện tử bị sửa đổi sẽ tự động biến mất khỏi máy tính của B ngay trước khi kịp mở tệp",
-      "B vẫn thu được giá trị băm H1 trùng khớp H2 vì tin tặc chỉ thay đổi duy nhất một chữ số nhỏ",
-      "Chữ ký số đi kèm tự động tính lại theo con số 900 triệu nên hệ thống của B không phát hiện ra",
-      "Bản băm H2 do B tự tính sẽ khác với H1 giải mã từ chữ ký số, giúp B phát hiện ngay việc sửa đổi"
+      "Hợp đồng tự động biến mất khỏi máy tính của B trước khi mở",
+      "B vẫn thấy H1 bằng H2 vì tin tặc chỉ sửa đúng 1 chữ số",
+      "Chữ ký số tự động cập nhật theo con số 900 triệu nên B không thể phát hiện ra",
+      "Bản băm H2 từ hợp đồng bị sửa sẽ khác H1 giải mã từ chữ ký nên B phát hiện ra"
     ],
     "correct": [
       3
@@ -1668,10 +1674,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm070",
     "question": "Một tờ báo điện tử muốn thu phí cực nhỏ (2.000 VNĐ/bài viết) đối với độc giả vãng lai đọc bài chuyên sâu mà không muốn phí giao dịch ăn hết doanh thu. Công cụ thanh toán phù hợp nhất về mặt lý thuyết TMĐT là:",
     "options": [
-      "Hệ thống chuyển tiền liên ngân hàng SWIFT",
-      "Tiền mặt điện tử vi thanh toán (E-Cash)",
-      "Thẻ tính phí quốc tế cuối kỳ (Charge Card)",
-      "Séc điện tử doanh nghiệp B2B (E-Check)"
+      "Chuyển tiền liên ngân hàng SWIFT",
+      "Tiền mặt điện tử (E-Cash)",
+      "Thẻ tính phí quốc tế Charge Card",
+      "Séc điện tử B2B (E-Check)"
     ],
     "correct": [
       1
@@ -1690,10 +1696,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm071",
     "question": "Một doanh nghiệp sản xuất lớn hàng tháng cần thanh toán định kỳ hàng trăm hóa đơn nguyên vật liệu cho các nhà cung cấp trong nước với chi phí giao dịch thấp và hạch toán tự động. Hệ thống nào phù hợp nhất?",
     "options": [
-      "Thẻ thanh toán trả trước mua game (Prepaid Card)",
-      "Thu tiền mặt trực tiếp khi giao hàng (COD)",
-      "Séc điện tử (E-Check) qua mạng bù trừ ACH",
-      "Thanh toán qua tin nhắn SMS đầu số di động"
+      "Thẻ trả trước mua game (Prepaid Card)",
+      "Tiền mặt khi giao hàng (COD)",
+      "Séc điện tử (E-Check) qua mạng ACH",
+      "Thanh toán qua tin nhắn SMS đầu số"
     ],
     "correct": [
       2
@@ -1712,10 +1718,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm072",
     "question": "Công ty xuất nhập khẩu Việt Nam cần chuyển khoản thanh toán lô hàng trị giá 500.000 USD sang tài khoản đối tác tại Đức ngay trong ngày. Hệ thống chuyển tiền điện tử (EFT) nào được các ngân hàng sử dụng?",
     "options": [
-      "Ví điện tử nội địa không có kết nối quốc tế",
-      "Mạng viễn thông tài chính liên ngân hàng SWIFT (EFT)",
-      "Hệ thống thanh toán bù trừ lô nhỏ nội địa ACH",
-      "Tiền mặt điện tử dùng cho vi thanh toán E-Cash"
+      "Ví điện tử nội địa không liên kết quốc tế",
+      "Mạng chuyển tiền quốc tế SWIFT",
+      "ACH (Automated Clearing House)",
+      "Tiền mặt điện tử E-Cash"
     ],
     "correct": [
       1
@@ -1734,10 +1740,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm073",
     "question": "Ông Nam sở hữu thẻ American Express (dạng Charge Card) chi tiêu 40 triệu đồng trong tháng 5. Đến ngày sao kê cuối tháng, ông Nam muốn chỉ trả trước 10 triệu và trả góp 30 triệu còn lại sang các tháng sau. Điều gì xảy ra?",
     "options": [
-      "Khoản dư nợ còn lại tự động được miễn trừ nếu chủ thẻ mua sắm trên các sàn TMĐT liên kết",
-      "Ngân hàng phát hành tự động chuyển sang chế độ khấu trừ dần vào tài khoản của doanh nghiệp bán",
-      "Được phép trả tối thiểu 5% dư nợ tương tự như cơ chế quay vòng của thẻ tín dụng Visa/MasterCard",
-      "Không được trả góp nợ quay vòng; chủ thẻ Charge Card bắt buộc thanh toán đủ 100% dư nợ khi đến hạn"
+      "Khoản nợ tự động được xóa bỏ nếu chủ thẻ mua hàng trên website TMĐT",
+      "Ngân hàng tự động chuyển sang chế độ trừ dần vào thẻ ghi nợ của người bán",
+      "Được tự do trả tối thiểu 5% (2 triệu) giống thẻ tín dụng Visa/MasterCard",
+      "Không được trả góp; chủ thẻ Charge Card bắt buộc thanh toán đủ 40 triệu"
     ],
     "correct": [
       3
@@ -1756,10 +1762,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm074",
     "question": "Trong phiên thanh toán mua laptop trực tuyến, khách hàng nhập đúng số thẻ Visa nhưng bị website báo 'Giao dịch bị từ chối' ngay sau vài giây do vượt hạn mức tín dụng còn lại. Sự cố này xảy ra ở pha nào của quy trình thanh toán thẻ?",
     "options": [
-      "Pha Xác thực (Authorization) kiểm tra hiệu lực và hạn mức thẻ",
-      "Pha Quyết toán và bù trừ liên ngân hàng cuối ngày (Settlement)",
-      "Pha Đóng gói và giao nhận hàng hóa của đơn vị chuyển phát nhanh",
-      "Pha Tổng hợp và gửi bảng sao kê thanh toán cuối tháng cho chủ thẻ"
+      "Pha Xác thực giao dịch (Authorization)",
+      "Pha Quyết toán / Bù trừ cuối ngày (Settlement)",
+      "Pha Giao hàng của đơn vị vận chuyển",
+      "Pha Gửi sao kê cuối tháng cho chủ thẻ"
     ],
     "correct": [
       0
@@ -1800,10 +1806,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm076",
     "question": "Khi thiết kế trang thanh toán cho website bán vé máy bay trực tuyến, để hợp đồng mua vé có giá trị pháp lý vững chắc nhất khi xảy ra tranh chấp về điều kiện hoàn/hủy vé, doanh nghiệp nên dùng cơ chế nào?",
     "options": [
-      "Không công bố điều khoản trên web mà chỉ gửi bản in bưu điện sau khi khách đã bay xong",
-      "Click-wrap: yêu cầu khách tích ô đồng ý với điều khoản vận chuyển trước khi kích hoạt thanh toán",
-      "Yêu cầu hành khách phải in và gửi bản fax giấy có chữ ký tay trước mỗi lần đặt mua vé online",
-      "Browse-wrap: chỉ đặt một dòng chữ nhỏ dẫn link điều khoản ở góc chân trang mà không xác nhận"
+      "Không hiển thị điều khoản trên web mà chỉ gửi qua bưu điện sau khi khách đã bay xong",
+      "Cơ chế Click-wrap: bắt buộc tích chọn đồng ý điều khoản trước khi thanh toán",
+      "Yêu cầu khách gửi bản fax giấy trước mỗi lần mua vé online",
+      "Cơ chế Browse-wrap: chỉ đặt một dòng chữ nhỏ dẫn link điều khoản ở góc cuối trang chủ"
     ],
     "correct": [
       1
@@ -1822,10 +1828,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm077",
     "question": "Một khách hàng dùng tài khoản ngân hàng còn số dư 3 triệu đồng nhưng thử đặt mua chiếc điện thoại giá 8 triệu đồng bằng thẻ ghi nợ (Debit Card). Kết quả giao dịch sẽ như thế nào?",
     "options": [
-      "Giao dịch vẫn thành công và khách hàng thanh toán đủ 8 triệu vào cuối tháng như Charge Card",
-      "Giao dịch được duyệt ngay và ngân hàng tự động cho vay thấu chi không lãi suất 5 triệu đồng",
-      "Hệ thống website tự động áp mã giảm giá sản phẩm xuống đúng bằng số dư 3 triệu đồng hiện có",
-      "Giao dịch bị từ chối ở bước xác thực vì thẻ ghi nợ chỉ chi tiêu trong phạm vi số dư tài khoản"
+      "Giao dịch thành công và khách hàng trả đủ 8 triệu vào cuối tháng như Charge Card",
+      "Giao dịch vẫn thành công và ngân hàng tự động cho vay thấu chi không lãi suất 5 triệu",
+      "Website tự động giảm giá sản phẩm xuống còn 3 triệu đồng",
+      "Giao dịch bị từ chối vì thẻ ghi nợ chỉ chi tiêu trong phạm vi số dư tài khoản"
     ],
     "correct": [
       3
@@ -1844,10 +1850,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm078",
     "question": "Một công ty thương mại ký hợp đồng điện tử bán lô hàng qua email nhưng đối tác sau đó chối bỏ rằng 'email đó là do người khác giả mạo gửi chứ không phải công ty tôi'. Công cụ kỹ thuật nào giúp công ty chứng minh chắc chắn nguồn gốc và chống phủ định trước tòa?",
     "options": [
-      "Ảnh chụp chữ ký tay của giám đốc dán ở cuối tệp hợp đồng Word",
-      "Nén tệp hợp đồng thành định dạng ZIP có đặt mật khẩu đơn giản",
-      "Chữ ký số gắn với Chứng thư số hợp lệ do tổ chức CA cấp phát",
-      "Định dạng phông chữ tiêu đề email sang màu đỏ đậm và in nghiêng"
+      "Ảnh chụp màn hình chữ ký tay dán vào cuối file Word",
+      "Sử dụng giao thức nén file ZIP có đặt mật khẩu đơn giản",
+      "Chữ ký số gắn Chứng thư số hợp lệ do tổ chức CA cấp",
+      "Đổi phông chữ tiêu đề email sang màu đỏ đậm"
     ],
     "correct": [
       2
@@ -1866,10 +1872,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm079",
     "question": "Một sàn TMĐT muốn bảo vệ đồng thời cả người mua (sợ chuyển tiền xong không nhận được hàng) lẫn người bán (sợ giao hàng xong bị bom hàng COD). Cơ chế thanh toán nào giải quyết tốt nhất bài toán này?",
     "options": [
-      "Bắt buộc toàn bộ khách mua chuyển khoản thẳng vào tài khoản cá nhân của người bán trước 100%",
-      "Chỉ áp dụng phương thức thu tiền mặt COD và miễn hoàn toàn phí vận chuyển cho mọi đơn hàng",
-      "Tắt toàn bộ cổng thanh toán tích hợp trên sàn để hai bên tự hẹn gặp mặt thanh toán trực tiếp",
-      "Thanh toán qua tài khoản trung gian giữ tiền (Escrow), chỉ giải ngân khi giao hàng thành công"
+      "Bắt buộc toàn bộ khách hàng chuyển khoản thẳng vào tài khoản cá nhân của người bán trước 100%",
+      "Chỉ cho phép thanh toán tiền mặt COD không thu phí vận chuyển",
+      "Tắt hoàn toàn tính năng thanh toán trên sàn và để hai bên tự gặp nhau trả tiền",
+      "Thanh toán qua cơ chế giữ tiền trung gian (Escrow), giải ngân sau khi giao hàng thành công"
     ],
     "correct": [
       3
@@ -1932,10 +1938,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm082",
     "question": "Trong sự dịch chuyển Marketing Mix từ 4P sang 4C trong thời đại Marketing điện tử, 4 chữ C bao gồm:",
     "options": [
-      "Content (Nội dung số) – Click (Lượt nhấp chuột) – Cookie (Tệp theo dõi) – Conversion (Chuyển đổi)",
-      "Company (Doanh nghiệp) – Cash (Tiền mặt) – Channel (Kênh phân phối) – Control (Kiểm soát bán)",
-      "Commerce (Thương mại) – Credit (Tín dụng thẻ) – Cloud (Đám mây số) – Cyber (Không gian mạng)",
-      "Customer Value (Giá trị) – Cost (Chi phí) – Convenience (Tiện lợi) – Communication (Giao tiếp)"
+      "Content (Nội dung) – Click (Lượt nhấp) – Cookie – Conversion (Chuyển đổi)",
+      "Company (Công ty) – Cash (Tiền mặt) – Channel (Kênh) – Control (Kiểm soát)",
+      "Commerce (Thương mại) – Credit (Tín dụng) – Cloud (Đám mây) – Cyber (Không gian mạng)",
+      "Customer Value (Giá trị) – Cost (Chi phí) – Convenience (Tiện lợi) – Communication"
     ],
     "correct": [
       3
@@ -1998,9 +2004,9 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm085",
     "question": "Trong Email Marketing, hình thức 'Opt-in' được hiểu là gì?",
     "options": [
-      "Khách hàng chủ động đăng ký hoặc đồng ý trước khi doanh nghiệp gửi email tiếp thị",
-      "Gửi email ẩn danh không hiển thị địa chỉ người gửi để vượt qua bộ lọc thư rác tự động",
-      "Chỉ gửi email chăm sóc cho nhóm khách hàng cũ từng gửi phản hồi khiếu nại về sản phẩm",
+      "Khách hàng chủ động đăng ký hoặc đồng ý trước khi doanh nghiệp gửi email tiếp thị tới họ",
+      "Gửi email ẩn danh không ghi rõ địa chỉ người gửi để tránh bị lọc thư rác",
+      "Chỉ gửi email cho khách hàng cũ đã từng khiếu nại sản phẩm",
       "Doanh nghiệp tự ý gửi email quảng cáo hàng loạt trước, nếu khách không thích thì tự bấm hủy"
     ],
     "correct": [
@@ -2021,9 +2027,9 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "question": "Trong quá trình giao dịch điện tử, website bán hàng sử dụng thông tin về các sản phẩm, dịch vụ CÓ LIÊN QUAN (như mua điện thoại gợi ý thêm ốp lưng, dán màn hình) để chào bán cho khách hàng gọi là:",
     "options": [
       "Bán gia tăng lên phiên bản cao cấp hơn (Up-selling)",
-      "Bán chéo các sản phẩm, dịch vụ liên quan (Cross-selling)",
-      "Tiếp thị lan truyền qua cộng đồng (Viral Marketing)",
-      "Nghiên cứu thị trường bằng dữ liệu thứ cấp trực tuyến"
+      "Bán chéo sản phẩm/dịch vụ liên quan (Cross-selling)",
+      "Tiếp thị lan truyền (Viral Marketing)",
+      "Nghiên cứu thị trường thứ cấp"
     ],
     "correct": [
       1
@@ -2042,10 +2048,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm087",
     "question": "SEO (Search Engine Optimization) là viết tắt của hoạt động nào trong Marketing điện tử?",
     "options": [
-      "Mua vị trí quảng cáo tìm kiếm trả phí theo từng lượt nhấp chuột (PPC) trên Google Ads",
-      "Tối ưu hóa tốc độ giao hàng và lộ trình vận chuyển của các đối tác logistics chặng cuối",
-      "Gửi hàng loạt tin nhắn SMS quảng cáo tự động đến danh sách số điện thoại của khách hàng",
-      "Tối ưu hóa website nhằm nâng cao thứ hạng hiển thị tự nhiên trên công cụ tìm kiếm"
+      "Mua vị trí quảng cáo trả tiền theo từng lượt nhấp chuột (PPC) trên Google Ads",
+      "Tối ưu hóa tốc độ giao hàng của đối tác logistics chặng cuối",
+      "Gửi hàng loạt tin nhắn SMS quảng cáo tự động tới số điện thoại khách hàng",
+      "Tối ưu hóa website để nâng thứ hạng hiển thị tự nhiên trên công cụ tìm kiếm"
     ],
     "correct": [
       3
@@ -2064,10 +2070,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm088",
     "question": "5 mục tiêu cốt lõi của Marketing điện tử theo mô hình 5S (Dave Chaffey) bao gồm:",
     "options": [
-      "Strategy (Chiến lược) – Structure (Cấu trúc) – System (Hệ thống) – Staff (Nhân sự) – Style (Phong cách)",
-      "Search (Tìm kiếm) – Share (Chia sẻ) – Security (An ninh) – Speed (Tốc độ) – Scale (Mở rộng quy mô)",
-      "Site (Trang web) – Server (Máy chủ) – Software (Phần mềm) – Support (Hỗ trợ) – Sales (Doanh số bán)",
-      "Sell (Bán hàng) – Serve (Phục vụ) – Speak (Tương tác) – Save (Tiết kiệm) – Sizzle (Làm nổi bật thương hiệu)"
+      "Strategy – Structure – System – Staff – Style",
+      "Search (Tìm kiếm) – Share (Chia sẻ) – Security (An ninh) – Speed (Tốc độ) – Scale (Quy mô)",
+      "Site – Server – Software – Support – Sales",
+      "Sell (Bán) – Serve (Phục vụ) – Speak (Giao tiếp) – Save (Tiết kiệm) – Sizzle (Thương hiệu)"
     ],
     "correct": [
       3
@@ -2107,10 +2113,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm090",
     "question": "Hình thức tiếp thị trong đó doanh nghiệp tạo ra thông điệp hấp dẫn để chính khách hàng tự nguyện lan truyền tới bạn bè, người thân trên mạng xã hội hoặc email được gọi là:",
     "options": [
-      "Marketing lan truyền (Viral Marketing)",
-      "Quảng cáo tìm kiếm trả phí (PPC)",
-      "Nghiên cứu dữ liệu thị trường thứ cấp",
-      "Quảng cáo cửa sổ bật lên (Pop-up Ads)"
+      "Tiếp thị lan truyền (Viral)",
+      "Tiếp thị tìm kiếm trả phí (PPC)",
+      "Nghiên cứu dữ liệu thứ cấp",
+      "Quảng cáo Pop-up bắt buộc"
     ],
     "correct": [
       0
@@ -2129,10 +2135,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm091",
     "question": "Phân biệt chính xác giữa SEM (Search Engine Marketing) và SEO (Search Engine Optimization):",
     "options": [
-      "SEO có phạm vi rộng hơn, bao gồm cả SEM và các hình thức quảng cáo truyền hình truyền thống",
-      "SEM rộng hơn SEO, bao gồm cả tối ưu hóa tìm kiếm tự nhiên (SEO) và quảng cáo trả phí (PPC)",
-      "SEO mang lại lưu lượng truy cập tức thì ngay trong vài phút đầu, còn SEM phải mất 6–12 tháng",
-      "SEM chỉ triển khai trên mạng xã hội Facebook, còn SEO chỉ áp dụng riêng trên công cụ Google"
+      "SEO bao gồm cả SEM và quảng cáo truyền hình truyền thống",
+      "SEM rộng hơn SEO, bao gồm cả tìm kiếm tự nhiên (SEO) và quảng cáo trả phí (PPC)",
+      "SEO mang lại lưu lượng truy cập tức thì ngay trong 5 phút đầu tiên, còn SEM mất 6–12 tháng",
+      "SEM chỉ áp dụng cho mạng xã hội Facebook, còn SEO chỉ áp dụng cho Google"
     ],
     "correct": [
       1
@@ -2151,10 +2157,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm092",
     "question": "Tại sao mô hình định giá quảng cáo CPA (Cost Per Action / Acquisition) được coi là ÍT RỦI RO NHẤT cho nhà quảng cáo so với CPM và CPC?",
     "options": [
-      "Mô hình CPA không cần thiết lập mã theo dõi chuyển đổi hay đo lường hành vi trên website",
-      "Mô hình CPA luôn ấn định mức đơn giá cho mỗi hành động thấp hơn 100 đồng trên mọi nền tảng",
-      "Mô hình CPA buộc các công cụ tìm kiếm phải ưu tiên hiển thị quảng cáo miễn phí trọn đời",
-      "Nhà quảng cáo chỉ trả tiền khi người dùng hoàn thành hành động mục tiêu cụ thể như mua hàng"
+      "CPA không cần đo lường hay gắn mã theo dõi chuyển đổi trên website",
+      "CPA có đơn giá trên mỗi hành động luôn thấp hơn 100 đồng",
+      "CPA bắt buộc công cụ tìm kiếm phải hiển thị quảng cáo miễn phí trọn đời",
+      "Chỉ trả tiền khi người dùng hoàn thành hành động mục tiêu cụ thể"
     ],
     "correct": [
       3
@@ -2173,10 +2179,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm093",
     "question": "Hiện tượng 'Mù banner' (Banner Blindness) trong quảng cáo trực tuyến đề cập đến vấn đề gì?",
     "options": [
-      "Chi phí đặt banner hiển thị trên báo điện tử rẻ hơn nhiều so với chi phí gửi email tiếp thị",
-      "Người dùng Internet có xu hướng vô thức bỏ qua hoặc chặn các khung quảng cáo banner quen thuộc",
-      "Website gặp lỗi phông chữ và đường truyền khiến các hình ảnh banner quảng cáo không thể tải lên",
-      "Người truy cập web chỉ bấm xem các banner quảng cáo mà không đọc nội dung chính của bài viết"
+      "Chi phí mua banner trên báo điện tử rẻ hơn chi phí gửi email",
+      "Người dùng có xu hướng vô thức bỏ qua các khung quảng cáo banner",
+      "Website bị lỗi phông chữ khiến hình ảnh banner không thể tải được",
+      "Khách hàng chỉ bấm vào banner mà không bao giờ đọc nội dung bài viết"
     ],
     "correct": [
       1
@@ -2195,10 +2201,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm094",
     "question": "Ưu điểm nổi bật của Nghiên cứu thị trường trực tuyến so với phương pháp phỏng vấn giấy truyền thống là gì?",
     "options": [
-      "Tiết kiệm chi phí, thời gian, phủ rộng địa lý, tổng hợp dữ liệu tự động và theo dõi clickstream",
-      "Đảm bảo 100% người tham gia trả lời bảng hỏi khảo sát trực tuyến đều cung cấp thông tin trung thực",
-      "Loại bỏ hoàn toàn sai lệch chọn mẫu vì mọi nhóm đối tượng dân cư đều dùng Internet giống hệt nhau",
-      "Giúp doanh nghiệp không cần thiết kế bảng câu hỏi khảo sát hay xác định mục tiêu nghiên cứu ban đầu"
+      "Giảm chi phí, thời gian, tiếp cận rộng và tự động ghi nhận dữ liệu thực tế",
+      "Đảm bảo 100% người trả lời khảo sát trực tuyến đều trung thực tuyệt đối",
+      "Loại bỏ hoàn toàn sai lệch chọn mẫu (vì ai cũng sử dụng Internet giống nhau)",
+      "Không cần thiết kế bảng câu hỏi hay xác định mục tiêu nghiên cứu"
     ],
     "correct": [
       0
@@ -2217,10 +2223,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm095",
     "question": "Sự khác biệt giữa 'Bán chéo' (Cross-selling) và 'Bán gia tăng / Bán nâng cấp' (Up-selling) trên website TMĐT là gì?",
     "options": [
-      "Cross-selling chào bán sản phẩm bổ sung liên quan; Up-selling gợi ý phiên bản cao cấp đắt hơn",
-      "Hai kỹ thuật này hoàn toàn đồng nhất về bản chất và đều thuộc nhóm quảng cáo hiển thị Pop-up",
-      "Cross-selling chỉ áp dụng cho khách hàng mua lẻ mới; Up-selling chỉ áp dụng cho đối tác B2B",
-      "Up-selling là giảm giá sâu 50% hàng tồn kho; Cross-selling là tặng kèm sản phẩm mẫu miễn phí"
+      "Cross-selling bán sản phẩm kèm theo; Up-selling gợi ý phiên bản cao cấp hơn",
+      "Hai khái niệm này hoàn toàn giống nhau và đều thuộc quảng cáo Pop-up",
+      "Cross-selling chỉ dành cho khách hàng mới; Up-selling chỉ dành cho doanh nghiệp B2B",
+      "Up-selling là giảm giá 50% sản phẩm tồn kho; Cross-selling là tặng hàng miễn phí"
     ],
     "correct": [
       0
@@ -2239,10 +2245,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm096",
     "question": "Vì sao trong mô hình Marketing Mix mở rộng cho dịch vụ trực tuyến (7P), bên cạnh 4P truyền thống lại phải bổ sung thêm 3P mới là People, Process và Physical Evidence?",
     "options": [
-      "Vì thuật toán xếp hạng của công cụ tìm kiếm Google yêu cầu website bán hàng phải có đủ 7 trang con",
-      "Vì 3 chữ P bổ sung chỉ phục vụ việc quyết toán thuế thu nhập doanh nghiệp TMĐT vào cuối năm tài chính",
-      "Vì mô hình 4P truyền thống trước đây chưa bao gồm hai yếu tố cốt lõi là Giá cả (Price) và Sản phẩm",
-      "Vì mua online thiếu tiếp xúc vật lý nên nhân sự hỗ trợ, quy trình mượt mà và giao diện tạo niềm tin"
+      "Vì công cụ tìm kiếm Google bắt buộc website phải có đủ 7 trang con",
+      "Vì 3P mới chỉ dùng để tính thuế thu nhập doanh nghiệp cuối năm",
+      "Vì 4P truyền thống không có yếu tố Giá cả (Price) và Sản phẩm (Product)",
+      "Vì mua online không tiếp xúc trực tiếp nên 3P mới quyết định niềm tin"
     ],
     "correct": [
       3
@@ -2260,10 +2266,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm097",
     "question": "Vì sao việc sử dụng Email Marketing theo kiểu 'Opt-out' (mua danh sách email rồi gửi hàng loạt không xin phép trước) thường phản tác dụng đối với thương hiệu?",
     "options": [
-      "Vì hệ thống gửi thư Opt-out bị giới hạn kỹ thuật chỉ gửi được tối đa 5 địa chỉ email mỗi ngày",
-      "Vì phương thức gửi thư Opt-out tốn chi phí phát hành trên mỗi bức thư cao gấp 100 lần Opt-in",
-      "Dễ bị báo thư rác (Spam), xấu uy tín thương hiệu, bị chặn tên miền và nguy cơ vi phạm luật",
-      "Vì các trình duyệt web và ứng dụng hộp thư không hỗ trợ hiển thị hình ảnh trong email Opt-out"
+      "Vì Opt-out chỉ gửi được cho tối đa 5 địa chỉ email mỗi ngày",
+      "Vì hình thức Opt-out có chi phí gửi mỗi bức thư cao gấp 100 lần Opt-in",
+      "Dễ bị đánh dấu Spam, giảm uy tín, bị chặn tên miền và vi phạm luật",
+      "Vì trình duyệt web không cho phép hiển thị hình ảnh trong email Opt-out"
     ],
     "correct": [
       2
@@ -2282,10 +2288,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm098",
     "question": "Phân biệt dữ liệu Sơ cấp (Primary Data) và dữ liệu Thứ cấp (Secondary Data) trong nghiên cứu thị trường trực tuyến:",
     "options": [
-      "Dữ liệu sơ cấp luôn được cung cấp miễn phí trên mạng, còn dữ liệu thứ cấp phải tự khảo sát mới có",
-      "Dữ liệu sơ cấp do doanh nghiệp tự thu thập mới; dữ liệu thứ cấp là số liệu sẵn có đã công bố",
-      "Dữ liệu thứ cấp chỉ được lưu hành trên báo cáo giấy truyền thống, không tồn tại trên môi trường mạng",
-      "Dữ liệu sơ cấp luôn có độ chính xác thấp hơn nên cần loại bỏ khi lập kế hoạch marketing trực tuyến"
+      "Dữ liệu sơ cấp luôn miễn phí, còn dữ liệu thứ cấp luôn phải tự đi phỏng vấn mới có",
+      "Dữ liệu sơ cấp tự thu thập mới; dữ liệu thứ cấp là nguồn có sẵn từ bên khác",
+      "Dữ liệu thứ cấp chỉ tồn tại trên giấy, không bao giờ có trên Internet",
+      "Dữ liệu sơ cấp chính xác kém hơn nên luôn phải bỏ qua khi lập kế hoạch marketing"
     ],
     "correct": [
       1
@@ -2303,10 +2309,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm099",
     "question": "Trong E-Marketing, 'Tiếp thị lại' (Remarketing / Retargeting) hoạt động dựa trên cơ chế kỹ thuật chính nào?",
     "options": [
-      "Tự động xóa toàn bộ lịch sử duyệt web của khách hàng nhằm khiến họ quên website đối thủ cạnh tranh",
-      "Thiết lập tổng đài tự động gọi điện thoại tiếp thị liên tục tới mọi thuê bao di động trên toàn quốc",
-      "Tự động trích nợ tiền từ thẻ tín dụng của khách ngay khi họ bấm xem chi tiết hình ảnh sản phẩm",
-      "Gắn Cookie/Pixel khi khách xem hàng chưa mua, rồi hiển thị lại quảng cáo đó trên các trang web khác"
+      "Xóa toàn bộ lịch sử duyệt web của khách hàng để họ quên đối thủ cạnh tranh",
+      "Gọi điện thoại tự động liên tục tới tất cả thuê bao di động trên toàn quốc",
+      "Tự động trừ tiền trong thẻ tín dụng của khách ngay khi họ bấm xem hình ảnh sản phẩm",
+      "Dùng Cookie/Pixel bám đuổi hiển thị lại quảng cáo sản phẩm khách đã xem trên web"
     ],
     "correct": [
       3
@@ -2325,10 +2331,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm100",
     "question": "Yếu tố 'Price' (Giá) trong 4P chuyển dịch sang 'Cost' (Chi phí của khách hàng) trong 4C nhấn mạnh điều gì trong TMĐT?",
     "options": [
-      "Các doanh nghiệp bán lẻ TMĐT bắt buộc phải niêm yết mọi sản phẩm số hóa ở mức giá bằng 0 đồng",
-      "Khách tính tổng chi phí sở hữu gồm giá bán, phí vận chuyển, thời gian chờ và rủi ro đổi trả",
-      "Tổng chi phí sản xuất nội bộ của doanh nghiệp là biến số duy nhất quyết định hành vi mua hàng",
-      "Người tiêu dùng trực tuyến chỉ quan tâm giá niêm yết và bỏ qua phí vận chuyển khi thanh toán"
+      "Doanh nghiệp TMĐT bắt buộc phải bán mọi sản phẩm với giá bằng 0 đồng",
+      "Khách tính tổng chi phí gồm giá bán, phí vận chuyển, thời gian và rủi ro",
+      "Chi phí sản xuất của doanh nghiệp là yếu tố duy nhất quyết định hành vi mua",
+      "Khách hàng không bao giờ quan tâm đến phí giao hàng khi mua sắm online"
     ],
     "correct": [
       1
@@ -2346,10 +2352,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm101",
     "question": "Tại sao doanh nghiệp TMĐT thường cần kết hợp CẢ SEO và Quảng cáo trả phí (PPC) thay vì chỉ chọn một trong hai?",
     "options": [
-      "PPC tạo truy cập tức thì cho chiến dịch ngắn hạn, còn SEO xây dựng lưu lượng tự nhiên bền vững",
-      "Vì chính sách của Google cấm website tối ưu SEO tự nhiên nếu doanh nghiệp không mua thêm gói PPC",
-      "Vì chạy đồng thời cả hai kênh giúp tự động tăng gấp đôi giá thầu tối đa cho mỗi lượt nhấp chuột",
-      "Vì kết quả SEO chỉ hiển thị trên thiết bị di động, còn quảng cáo PPC chỉ hiển thị trên máy tính bàn"
+      "PPC kéo truy cập ngay cho ngắn hạn, còn SEO xây nguồn tự nhiên bền vững",
+      "Vì Google cấm các website làm SEO nếu không mua quảng cáo PPC",
+      "Vì kết hợp cả hai sẽ làm tăng gấp đôi giá thầu mỗi lượt nhấp chuột",
+      "Vì SEO chỉ hoạt động trên điện thoại, còn PPC chỉ hiển thị trên máy tính để bàn"
     ],
     "correct": [
       0
@@ -2368,10 +2374,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm102",
     "question": "Trong mô hình hành vi AISAS, vì sao bước cuối cùng 'Share' (Chia sẻ) lại có sức mạnh tạo vòng lặp tăng trưởng cho doanh nghiệp TMĐT?",
     "options": [
-      "Vì bước Share thay thế hoàn toàn nghĩa vụ đóng gói và giao hàng đúng hẹn của doanh nghiệp bán",
-      "Vì tất cả bình luận và đánh giá chia sẻ của người mua trên mạng xã hội luôn mang tính tích cực",
-      "Đánh giá và hình ảnh thực tế của người mua trước thành nguồn tin cậy cho bước Search của khách mới",
-      "Vì bước Share yêu cầu người mua cũ chia sẻ thông tin thẻ thanh toán cho bạn bè để nhận ưu đãi"
+      "Vì bước Share thay thế hoàn toàn nhu cầu giao hàng đúng hẹn của doanh nghiệp",
+      "Vì mọi bình luận chia sẻ của khách hàng trên mạng xã hội luôn tích cực 100%",
+      "Đánh giá của người mua trước là nguồn tin cậy cho bước Search của khách mới",
+      "Vì bước Share buộc khách hàng phải chia sẻ mật khẩu ngân hàng cho bạn bè"
     ],
     "correct": [
       2
@@ -2477,10 +2483,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm107",
     "question": "Một sinh viên khởi nghiệp bán phụ kiện công nghệ có ngân sách quảng cáo rất hạn hẹp, chỉ muốn trả hoa hồng cho các KOC/TikToker khi link giới thiệu thực sự phát sinh đơn hàng giao thành công. Hình thức và mô hình định giá phù hợp nhất là:",
     "options": [
-      "Mua banner trang chủ báo điện tử tính phí hiển thị theo CPM",
-      "Tiếp thị liên kết (Affiliate Marketing) theo mô hình CPA/CPS",
-      "Thuê hệ thống biển quảng cáo tấm lớn ngoài trời truyền thống",
-      "Mua danh sách 50.000 email cá nhân gửi quảng cáo kiểu Opt-out"
+      "Mua banner trang chủ báo lớn tính phí theo CPM",
+      "Tiếp thị liên kết (Affiliate Marketing) theo mô hình CPA / CPS",
+      "Thuê biển quảng cáo ngoài trời truyền thống",
+      "Mua danh sách 50.000 email cá nhân để gửi quảng cáo Opt-out"
     ],
     "correct": [
       1
@@ -2499,10 +2505,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm108",
     "question": "Khi khách hàng bấm xem chiếc laptop bản RAM 8GB giá 16 triệu, hệ thống website hiển thị khung so sánh nổi bật gợi ý nâng cấp lên bản RAM 16GB SSD 1TB giá 18,5 triệu với hiệu năng mượt hơn gấp đôi. Kỹ thuật bán hàng này là:",
     "options": [
-      "Bán chéo phụ kiện đi kèm (Cross-selling)",
-      "Đấu giá ngược trực tuyến (Reverse Auction)",
-      "Quảng cáo hiển thị tính theo lượt xem (CPM)",
-      "Bán gia tăng / Bán nâng cấp (Up-selling)"
+      "Bán chéo (Cross-selling)",
+      "Đấu giá ngược (Reverse Auction)",
+      "Quảng cáo hiển thị CPM",
+      "Bán nâng cấp (Up-selling)"
     ],
     "correct": [
       3
@@ -2521,10 +2527,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm109",
     "question": "Hãng phần mềm Dropbox triển khai chương trình: 'Mời 1 người bạn đăng ký tài khoản mới -> cả bạn và người được mời đều được tặng thêm 500 MB dung lượng lưu trữ miễn phí', giúp lượng người dùng tăng bùng nổ theo cấp số nhân. Đây là ví dụ kinh điển của:",
     "options": [
-      "Phân tích môi trường vĩ mô theo mô hình PEST",
-      "Nghiên cứu thị trường bằng dữ liệu thứ cấp",
-      "Quảng cáo tìm kiếm trả phí theo nhấp (PPC)",
-      "Marketing lan truyền (Viral / Referral)"
+      "Phân tích đối thủ theo mô hình PEST",
+      "Nghiên cứu thị trường thứ cấp",
+      "Quảng cáo tìm kiếm trả phí (PPC)",
+      "Marketing lan truyền (Viral)"
     ],
     "correct": [
       3
@@ -2543,10 +2549,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm110",
     "question": "Chị Lan xem một mẫu váy trên website thời trang lúc buổi sáng nhưng chưa mua vì đang bận họp. Đến buổi tối khi chị lướt Facebook và đọc báo điện tử, mẫu váy đó lại xuất hiện kèm mã giảm giá 10%. Doanh nghiệp đã ứng dụng kỹ thuật nào?",
     "options": [
-      "Tấn công chặn bắt và nghe lén gói tin mạng (Sniffing)",
-      "Tối ưu hóa nội dung tìm kiếm tự nhiên (SEO On-page)",
-      "Gửi thư điện tử quảng cáo Opt-out hàng loạt tự động",
-      "Tiếp thị lại (Remarketing / Retargeting) dựa trên Cookie"
+      "Tấn công nghe lén mạng (Sniffing)",
+      "Tối ưu hóa tìm kiếm tự nhiên (SEO On-page)",
+      "Gửi thư rác Opt-out hàng loạt",
+      "Tiếp thị lại (Remarketing / Retargeting)"
     ],
     "correct": [
       3
@@ -2565,10 +2571,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm111",
     "question": "Bạn Minh nhìn thấy video giới thiệu một mẫu tai nghe mới trên TikTok (Attention → Interest). Trước khi quyết định mua, Minh lên YouTube xem đánh giá chi tiết và lên Shopee so sánh giá 3 shop khác nhau rồi mới đặt hàng và viết review 5 sao kèm ảnh. Hành động 'lên YouTube xem đánh giá và so sánh giá' thuộc bước nào trong mô hình AISAS?",
     "options": [
-      "Bước Search (Tìm kiếm và đối chiếu thông tin)",
-      "Bước Desire (Khơi gợi khao khát sở hữu hàng)",
-      "Bước Attention (Thu hút sự chú ý ban đầu)",
-      "Bước Share (Chia sẻ trải nghiệm sau khi mua)"
+      "Bước Search (Tìm thông tin)",
+      "Bước Desire (Khao khát)",
+      "Bước Attention (Thu hút chú ý)",
+      "Bước Share (Chia sẻ sau mua)"
     ],
     "correct": [
       0
@@ -2587,10 +2593,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm112",
     "question": "Một công ty bán khóa học trực tuyến có tỷ lệ CTR quảng cáo rất cao (5,5%) nhưng tỷ lệ chuyển đổi mua hàng (CR) trên trang đích lại cực thấp (0,2%). Nguyên nhân khả dĩ nhất và hướng khắc phục ưu tiên là gì?",
     "options": [
-      "Công ty đang đặt mức phí CPM quá thấp nên cần tăng gấp đôi ngân sách giá thầu quảng cáo ngay",
-      "Quảng cáo hấp dẫn nhưng trang đích tải chậm, lệch nội dung hoặc thanh toán rườm rà cần tối ưu",
-      "Thị trường trực tuyến đã bão hòa nên cần chuyển toàn bộ chiến dịch sang gửi thư giấy qua bưu điện",
-      "Mẫu quảng cáo hiển thị quá nhàm chán không ai bấm vào nên cần ưu tiên thiết kế lại ảnh banner mới"
+      "Công ty đang trả phí theo CPM quá rẻ nên cần tăng gấp đôi giá thầu",
+      "Quảng cáo hấp dẫn nhưng trang đích kém hiệu quả -> cần tối ưu trang đích",
+      "Cần chuyển toàn bộ sang gửi thư giấy qua bưu điện",
+      "Mẫu quảng cáo quá nhàm chán không ai thèm bấm vào -> cần đổi ảnh banner mới"
     ],
     "correct": [
       1
@@ -2609,10 +2615,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm113",
     "question": "Một cửa hàng mỹ phẩm trực tuyến thu thập dữ liệu bằng cách đặt biểu mẫu tặng mã giảm giá 15% cho khách hàng tự nguyện nhập email và tích chọn đồng ý nhận bản tin ưu đãi hàng tuần. Cách làm này tuân thủ nguyên tắc nào?",
     "options": [
-      "Kỹ thuật giả mạo lừa đảo thông tin (Phishing)",
-      "Email Marketing dạng Opt-in (được cho phép)",
-      "Email Marketing dạng Opt-out (gửi hàng loạt)",
-      "Phân tích dữ liệu thị trường thứ cấp có sẵn"
+      "Kỹ thuật tấn công lừa đảo Phishing",
+      "Email Marketing dạng Opt-in",
+      "Email Marketing dạng Opt-out",
+      "Phân tích dữ liệu thứ cấp"
     ],
     "correct": [
       1
@@ -2631,10 +2637,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm114",
     "question": "Một nhà bán lẻ trực tuyến muốn cải thiện yếu tố 'Convenience' (Tiện lợi — tương ứng Place trong 4P) để giảm tỷ lệ khách bỏ giỏ hàng. Giải pháp nào sau đây đánh trúng trọng tâm nhất?",
     "options": [
-      "Rút gọn thanh toán một trang, hỗ trợ nhiều cách trả tiền, tối ưu di động và chọn giờ giao hàng",
-      "Ẩn hoàn toàn phí vận chuyển trên trang thanh toán cho đến tận lúc nhân viên giao hàng gọi điện",
-      "Giới hạn chỉ cho phép khách hàng đặt đơn trên máy tính bàn trong khung giờ hành chính 8h đến 17h",
-      "Bổ sung thêm 5 bước xác minh mật khẩu và bảng khảo sát dài 20 câu trước khi cho phép bấm đặt hàng"
+      "Rút gọn thanh toán, đa dạng hình thức trả tiền và tối ưu giao diện di động",
+      "Ẩn phí vận chuyển cho đến tận lúc shipper gọi điện giao hàng",
+      "Chỉ cho phép khách hàng đặt mua trên máy tính để bàn từ 8h đến 17h hàng ngày",
+      "Tăng thêm 5 bước nhập lại mật khẩu và khảo sát dài 20 câu trước khi bấm đặt hàng"
     ],
     "correct": [
       0
@@ -2676,10 +2682,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm116",
     "question": "Khả năng đảm bảo rằng các bên tham gia giao dịch TMĐT (người gửi hoặc người nhận) KHÔNG THỂ chối bỏ hành động gửi hoặc nhận thông điệp mà mình đã thực hiện là khía cạnh an ninh nào?",
     "options": [
-      "Tính chống phủ định (Non-repudiation)",
-      "Tính sẵn sàng hệ thống (Availability)",
-      "Tính bí mật dữ liệu (Confidentiality)",
-      "Tính toàn vẹn thông tin (Integrity)"
+      "Chống phủ định (Non-repudiation)",
+      "Tính sẵn sàng (Availability)",
+      "Tính bí mật (Confidentiality)",
+      "Tính toàn vẹn (Integrity)"
     ],
     "correct": [
       0
@@ -2809,10 +2815,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm122",
     "question": "Hệ thống mã hóa trong đó cả người gửi và người nhận sử dụng CHUNG MỘT KHÓA BÍ MẬT duy nhất để mã hóa và giải mã dữ liệu (như DES, 3DES, AES) gọi là:",
     "options": [
-      "Mã hóa bất đối xứng (Asymmetric Encryption)",
+      "Mã hóa bất đối xứng (Asymmetric Encryption / PKI)",
       "Mã hóa đối xứng (Symmetric Encryption)",
-      "Chứng thư số xác thực (Digital Certificate)",
-      "Hàm băm một chiều (One-way Hash Function)"
+      "Chứng thư số (Digital Certificate)",
+      "Hàm băm một chiều (Hash Function)"
     ],
     "correct": [
       1
@@ -2831,10 +2837,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm123",
     "question": "Thuật toán RSA nổi tiếng là đại diện tiêu biểu cho phương pháp mã hóa nào trong Thương mại điện tử?",
     "options": [
-      "Giao thức phân giải tên miền Internet (DNS)",
+      "Giao thức phân giải tên miền DNS",
       "Mã hóa đối xứng khóa bí mật (Symmetric Key)",
-      "Mã hóa bất đối xứng khóa công khai (PKI)",
-      "Thuật toán nén dữ liệu không mất mát (ZIP)"
+      "Mã hóa bất đối xứng (Public Key)",
+      "Hàm nén dữ liệu không mất mát"
     ],
     "correct": [
       2
@@ -2853,10 +2859,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm124",
     "question": "Hình thức tấn công trong đó kẻ gian gửi hàng loạt yêu cầu giả mạo làm quá tải băng thông hoặc tài nguyên máy chủ, khiến người dùng hợp lệ không thể truy cập website TMĐT gọi là:",
     "options": [
-      "Tấn công từ chối dịch vụ (DoS / DDoS)",
+      "Tấn công từ chối dịch vụ (DoS/DDoS)",
       "Lừa đảo đánh cắp danh tính (Phishing)",
       "Tấn công chèn mã SQL (SQL Injection)",
-      "Tấn công nghe lén gói tin (Sniffing)"
+      "Tấn công nghe lén (Sniffing)"
     ],
     "correct": [
       0
@@ -2919,10 +2925,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm127",
     "question": "Sự khác biệt CƠ BẢN NHẤT giữa Virus máy tính và Sâu máy tính (Worm) là gì?",
     "options": [
-      "Sâu máy tính không gây hại cho hệ thống mạng, còn Virus máy tính mới có khả năng phá hoại dữ liệu",
-      "Virus chỉ lây lan qua kết nối mạng Wi-Fi công cộng, còn Sâu chỉ lây truyền qua ổ đĩa CD ngoại tuyến",
-      "Virus chỉ tấn công các máy chủ thanh toán ngân hàng, còn Sâu chỉ tấn công thiết bị di động cá nhân",
-      "Virus cần bám vào tệp tin vật chủ mới phát tán được; còn Sâu là chương trình độc lập tự nhân bản qua mạng"
+      "Sâu máy tính không thể gây hại hệ thống, còn Virus mới gây hại",
+      "Virus chỉ lây qua mạng Wi-Fi, còn Sâu chỉ lây qua đĩa CD ngoại tuyến",
+      "Virus chỉ tấn công máy chủ ngân hàng, còn Sâu chỉ tấn công điện thoại di động",
+      "Virus cần tệp vật chủ để lây nhiễm; Sâu máy tính tự nhân bản, lan qua mạng"
     ],
     "correct": [
       3
@@ -2942,10 +2948,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm128",
     "question": "Điểm khác biệt bảo mật LỚN NHẤT giữa giao thức SET và giao thức SSL/TLS khi khách hàng thanh toán bằng thẻ tín dụng trên website TMĐT là gì?",
     "options": [
-      "SSL có độ bảo mật cao hơn SET nhưng đòi hỏi chi phí triển khai rất lớn nên ít doanh nghiệp áp dụng",
-      "Trong giao thức SSL, đường truyền không được mã hóa dữ liệu nên tin tặc dễ dàng đọc trộm số thẻ",
-      "Trong SET, người bán không thấy số thẻ và các bên đều có chứng thư số; còn trong SSL người bán nhận số thẻ",
-      "Trong giao thức SET, cả người mua lẫn người bán đều không cần cài đặt chứng thư số hay ví điện tử"
+      "SSL an toàn hơn SET nhưng tốn kém chi phí triển khai hơn nhiều nên ít được dùng",
+      "Trong SSL, đường truyền không hề được mã hóa nên ai cũng đọc trộm được số thẻ",
+      "SET ẩn số thẻ khỏi người bán và xác thực cả 3 bên; SSL để người bán thấy số thẻ",
+      "Trong SET, khách hàng không cần sử dụng bất kỳ chứng thư số hay phần mềm ví nào"
     ],
     "correct": [
       2
@@ -2964,10 +2970,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm129",
     "question": "Dù giao thức SET có mức độ bảo mật cao hơn SSL/TLS, tại sao trên thực tế SSL/TLS vẫn chiếm ưu thế áp đảo trong TMĐT toàn cầu?",
     "options": [
-      "Vì các trình duyệt web phổ biến hiện nay đã chặn hoàn toàn cơ chế mã hóa khóa công khai bất đối xứng",
-      "Vì tiêu chuẩn kỹ thuật của giao thức SET không tương thích với mạng lưới thẻ quốc tế Visa, MasterCard",
-      "Vì bản thân giao thức SSL/TLS tự động ngăn chặn tuyệt đối 100% rủi ro gian lận từ phía doanh nghiệp bán",
-      "SSL/TLS tích hợp sẵn, triển khai gọn rẻ; còn SET phức tạp, buộc khách cài ví và chứng thư số riêng"
+      "Vì các trình duyệt web hiện đại cấm sử dụng mã hóa bất đối xứng",
+      "Vì SET không hỗ trợ thẻ Visa và MasterCard",
+      "Vì SSL/TLS tự động ngăn chặn 100% gian lận từ phía người bán",
+      "SSL/TLS có sẵn trên trình duyệt, dễ dùng; SET phức tạp, tốn kém"
     ],
     "correct": [
       3
@@ -2986,10 +2992,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm130",
     "question": "Trong thực tiễn TMĐT (như SSL/TLS hoặc Phong bì số), tại sao người ta thường KẾT HỢP cả mã hóa đối xứng và mã hóa bất đối xứng thay vì chỉ dùng duy nhất mã hóa bất đối xứng?",
     "options": [
-      "Vì thuật toán mã hóa đối xứng có thể tự tạo ra Chữ ký số xác thực mà không cần dùng cặp khóa công khai",
-      "Vì Luật Giao dịch điện tử bắt buộc mọi gói tin thương mại đều phải qua tối thiểu bốn lớp mã hóa khác nhau",
-      "Dùng mã hóa bất đối xứng trao đổi khóa phiên an toàn, rồi dùng mã hóa đối xứng mã hóa dữ liệu nhanh",
-      "Vì các thuật toán mã hóa bất đối xứng chỉ xử lý được văn bản thường, không mã hóa được số thẻ tín dụng"
+      "Vì mã hóa đối xứng có thể tự tạo ra Chữ ký số không cần cặp khóa",
+      "Vì Luật Giao dịch điện tử yêu cầu mỗi gói tin phải mã hóa ít nhất 4 lần",
+      "Dùng bất đối xứng để trao đổi khóa và đối xứng để mã hóa dữ liệu nhanh",
+      "Vì mã hóa bất đối xứng không thể mã hóa được số thẻ tín dụng"
     ],
     "correct": [
       2
@@ -3008,10 +3014,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm131",
     "question": "Nhận định nào sau đây nêu ĐÚNG giới hạn của Tường lửa (Firewall) trong hệ thống bảo mật TMĐT?",
     "options": [
-      "Tường lửa có thể thay thế hoàn toàn chức năng xác thực của tổ chức chứng thực CA và chữ ký số",
-      "Tường lửa chỉ phát huy tác dụng bảo vệ khi doanh nghiệp ngắt hoàn toàn kết nối Internet ra ngoài",
-      "Tường lửa không ngăn được đe dọa từ nội bộ và mã độc ẩn trong luồng lưu lượng được phép đi qua",
-      "Tường lửa đảm bảo tuyệt đối 100% máy chủ web không bao giờ bị virus hay tin tặc tấn công xâm nhập"
+      "Tường lửa thay thế hoàn toàn chức năng của chứng thư số CA và chữ ký số",
+      "Tường lửa chỉ hoạt động khi ngắt hoàn toàn kết nối Internet của công ty",
+      "Tường lửa không chặn được đe dọa nội bộ và mã độc ẩn trong lưu lượng cho phép",
+      "Tường lửa đảm bảo 100% máy chủ web không bao giờ bị virus hay hacker xâm nhập"
     ],
     "correct": [
       2
@@ -3030,10 +3036,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm132",
     "question": "Sự khác biệt giữa 'Tính bí mật' (Confidentiality) và 'Quyền riêng tư' (Privacy) trong TMĐT là gì?",
     "options": [
-      "Tính bí mật chỉ áp dụng cho dữ liệu khách hàng cá nhân, còn Quyền riêng tư chỉ áp dụng cho máy chủ",
-      "Hai khái niệm này hoàn toàn tương đương nhau về cả phạm vi điều chỉnh pháp lý lẫn biện pháp kỹ thuật",
-      "Tính bí mật ngăn người lạ đọc trộm dữ liệu; Quyền riêng tư là quyền kiểm soát việc thu thập, dùng dữ liệu",
-      "Mọi vấn đề về Quyền riêng tư khách hàng đều được giải quyết triệt để chỉ bằng việc cài chứng chỉ SSL"
+      "Tính bí mật chỉ áp dụng cho khách hàng cá nhân, còn Quyền riêng tư chỉ áp dụng cho máy chủ",
+      "Hai khái niệm này hoàn toàn giống nhau về mặt pháp lý và kỹ thuật",
+      "Bí mật chống đọc trộm dữ liệu; Quyền riêng tư là quyền kiểm soát dữ liệu cá nhân của khách",
+      "Quyền riêng tư được giải quyết 100% chỉ bằng việc cài đặt chứng chỉ SSL"
     ],
     "correct": [
       2
@@ -3052,10 +3058,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm133",
     "question": "Mâu thuẫn (căng thẳng) kinh điển giữa 'An ninh hệ thống' và 'Sự thuận tiện khi sử dụng' (Ease of Use) trong TMĐT thể hiện ở điểm nào?",
     "options": [
-      "Thiết lập mật khẩu chỉ gồm một ký tự duy nhất giúp hệ thống vừa an toàn tuyệt đối vừa thuận tiện nhất",
-      "Yêu cầu kỹ thuật về bảo mật hệ thống không hề có mối liên hệ hay ảnh hưởng nào tới trải nghiệm mua hàng",
-      "Càng thêm nhiều lớp xác thực và mật khẩu phức tạp thì càng an toàn nhưng mua hàng rườm rà, dễ bỏ giỏ",
-      "Website thiết lập càng nhiều rào cản bảo mật thì tốc độ tải trang và tỷ lệ chốt đơn càng tăng đột biến"
+      "Đặt mật khẩu 1 ký tự duy nhất giúp vừa an toàn tuyệt đối vừa thuận tiện nhất",
+      "Không có bất kỳ mối liên hệ nào giữa yêu cầu bảo mật và trải nghiệm người dùng",
+      "Tăng lớp bảo mật giúp hệ thống an toàn hơn nhưng làm thao tác rườm rà, khách dễ bỏ mua",
+      "Website càng an toàn thì tốc độ tải trang và số lượng khách bấm mua càng tự động tăng vọt"
     ],
     "correct": [
       2
@@ -3074,10 +3080,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm134",
     "question": "Phân biệt giữa tấn công 'Nghe lén' (Sniffing) và tấn công 'Giả mạo lừa đảo' (Phishing):",
     "options": [
-      "Sniffing làm tê liệt băng thông máy chủ web bán hàng; còn Phishing là thiết bị tường lửa lọc gói tin",
-      "Sniffing chặn bắt đọc trộm gói tin trên mạng; Phishing giả danh đơn vị uy tín để lừa lấy mật khẩu/OTP",
-      "Cả hai kỹ thuật tấn công này đều chỉ nhằm mục đích duy nhất là phá hủy Tính sẵn sàng của máy chủ web",
-      "Phishing chỉ phát sinh khi thiết bị mất kết nối Wi-Fi; còn Sniffing là hành vi gửi email quảng cáo Opt-in"
+      "Sniffing làm tê liệt máy chủ web; Phishing là một loại tường lửa phần cứng",
+      "Sniffing chặn đọc trộm gói tin mạng; Phishing giả danh lừa người dùng lộ thông tin",
+      "Cả hai hình thức này đều chỉ đánh vào Tính sẵn sàng của máy chủ",
+      "Phishing chỉ xảy ra khi mạng Wi-Fi bị hỏng, còn Sniffing là gửi thư quảng cáo Opt-in"
     ],
     "correct": [
       1
@@ -3096,10 +3102,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm135",
     "question": "Mạng riêng ảo VPN (Virtual Private Network) mang lại lợi ích cốt lõi nào cho doanh nghiệp triển khai TMĐT và làm việc từ xa?",
     "options": [
-      "Thay thế trực tiếp toàn bộ vai trò lưu trữ và truy vấn của hệ quản trị cơ sở dữ liệu quan hệ MySQL",
-      "Tạo đường hầm mã hóa an toàn qua Internet công cộng với chi phí thấp hơn thuê kênh truyền riêng",
-      "Tự động nhân gấp mười lần dung lượng băng thông vật lý tối đa của đường truyền cáp quang doanh nghiệp",
-      "Cung cấp miễn phí vĩnh viễn toàn bộ tên miền quốc tế cùng chi phí thuê máy chủ lưu trữ Web Hosting"
+      "Thay thế hoàn toàn chức năng của hệ quản trị cơ sở dữ liệu MySQL",
+      "Tạo đường hầm mã hóa trên Internet công cộng với chi phí thấp",
+      "Tự động tăng gấp 10 lần băng thông vật lý của đường truyền cáp quang",
+      "Miễn phí toàn bộ tên miền quốc tế và chi phí thuê Web Hosting"
     ],
     "correct": [
       1
@@ -3117,10 +3123,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm136",
     "question": "Mục đích chính của vùng mạng trung lập DMZ (Demilitarized Zone) trong kiến trúc bảo mật hệ thống TMĐT doanh nghiệp là gì?",
     "options": [
-      "Dùng làm kho lưu trữ bản sao dự phòng dữ liệu đơn hàng bằng văn bản giấy đặt ở ngoài trụ sở công ty",
-      "Đặt máy chủ công khai vào vùng đệm tách biệt khỏi mạng lõi để hạn chế hacker xâm nhập trực tiếp vào CSDL",
-      "Vô hiệu hóa hoàn toàn tường lửa công ty để mọi người dùng Internet truy cập thẳng vào máy chủ dữ liệu",
-      "Tạo phân vùng máy chủ riêng biệt chỉ dùng để khởi chạy các chiến dịch quảng cáo tìm kiếm Google Ads"
+      "Lưu trữ bản sao dự phòng bằng đĩa giấy ngoài văn phòng",
+      "Đặt máy chủ công khai ở vùng đệm tách biệt để ngăn tin tặc xâm nhập thẳng vào mạng lõi nội bộ",
+      "Tắt tường lửa hoàn toàn để tất cả mọi người trên Internet truy cập thẳng vào máy chủ cơ sở dữ liệu",
+      "Dùng để chạy riêng chiến dịch quảng cáo Google Ads"
     ],
     "correct": [
       1
@@ -3139,10 +3145,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm137",
     "question": "Tại sao 'Chứng thư số' (Digital Certificate) do cơ quan CA cấp lại là mảnh ghép bắt buộc giúp hệ thống mã hóa khóa công khai (PKI) chống lại tấn công giả mạo khóa (Man-in-the-Middle)?",
     "options": [
-      "Chứng thư số giúp tăng tốc độ xử lý của thuật toán khóa công khai RSA lên nhanh hơn nhiều so với AES",
-      "CA xác minh danh tính và ký gắn Khóa công khai với đúng chủ sở hữu, ngăn kẻ gian mạo danh gửi khóa giả",
-      "Chứng thư số lưu trữ công khai luôn cả Khóa bí mật của người dùng để hỗ trợ khôi phục khi quên mật khẩu",
-      "Chứng thư số tự động chặn đứng toàn bộ các đợt tấn công từ chối dịch vụ phân tán DDoS vào máy chủ web"
+      "Chứng thư số làm tăng tốc độ chạy thuật toán RSA lên nhanh hơn AES",
+      "CA xác thực và gắn khóa công khai với đúng chủ sở hữu, chống giả mạo",
+      "Chứng thư số chứa luôn Khóa bí mật của tất cả mọi người để dễ khôi phục",
+      "Chứng thư số tự động chặn mọi cuộc tấn công DDoS vào máy chủ"
     ],
     "correct": [
       1
@@ -3160,10 +3166,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm138",
     "question": "Tấn công 'Người đứng giữa' (Man-in-the-Middle — MITM) đặc biệt nguy hiểm vì nó có thể đồng thời xâm phạm hai yêu cầu an ninh nào?",
     "options": [
-      "Chỉ tác động đến giao diện đồ họa, màu sắc và bố cục hiển thị trên trang chủ của website",
-      "Chỉ xâm phạm Tính sẵn sàng bằng cách làm đầy dung lượng ổ cứng lưu trữ của máy chủ bán hàng",
-      "Không xâm phạm bất kỳ yêu cầu an ninh nào vì các gói tin giao dịch vẫn đi tới được máy đích",
-      "Tính bí mật (nghe lén dữ liệu) và Tính toàn vẹn (chặn sửa đổi nội dung trên đường truyền)"
+      "Chỉ ảnh hưởng đến giao diện màu sắc của trang chủ website",
+      "Chỉ xâm phạm Tính sẵn sàng bằng cách làm đầy ổ cứng máy chủ",
+      "Không xâm phạm yêu cầu an ninh nào vì gói tin vẫn đến được máy đích",
+      "Tính bí mật (nghe lén) và Tính toàn vẹn (sửa đổi dữ liệu truyền)"
     ],
     "correct": [
       3
@@ -3182,10 +3188,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm139",
     "question": "Tấn công SQL Injection (Chèn mã SQL) xảy ra chủ yếu do lỗ hổng ở khâu nào của website TMĐT?",
     "options": [
-      "Khách hàng mua sắm trực tuyến quên bấm nút đăng xuất tài khoản sau khi hoàn tất phiên giao dịch",
-      "Website không lọc dữ liệu nhập vào biểu mẫu hoặc URL trước khi ghép thẳng vào câu truy vấn CSDL",
-      "Doanh nghiệp vận hành website bán hàng nhưng chưa đăng ký sử dụng tên miền cấp quốc gia đuôi .vn",
-      "Đường truyền cáp quang biển quốc tế gặp sự cố đứt gãy làm tăng độ trễ khi tải trang sản phẩm"
+      "Khách hàng quên bấm nút đăng xuất sau khi mua sắm xong",
+      "Không lọc dữ liệu nhập vào trước khi ghép vào câu lệnh SQL",
+      "Doanh nghiệp chưa đăng ký tên miền quốc gia .vn",
+      "Đường truyền cáp quang biển bị đứt làm tăng độ trễ truy cập"
     ],
     "correct": [
       1
@@ -3203,10 +3209,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm140",
     "question": "Giám đốc Marketing thúc ép đội ngũ kỹ thuật: 'Tôi không cần biết các anh đã kịp kiểm thử bảo mật xong chưa, website bắt buộc phải mở bán trước mùa Giáng sinh để không mất doanh thu!'. Tình huống này phản ánh trực tiếp vấn đề nào trong quản trị an ninh TMĐT?",
     "options": [
-      "Sự xung đột kỹ thuật giữa tính sẵn sàng của máy chủ và tốc độ đường truyền mạng Wi-Fi khách hàng",
-      "Ưu điểm vượt trội về tốc độ triển khai của phương pháp tự xây dựng hệ thống website (Insourcing)",
-      "Áp lực thị trường và mục tiêu kinh doanh ngắn hạn lấn át an toàn bảo mật, gây ra lỗ hổng hệ thống",
-      "Sự cố hỏng hóc phần cứng máy chủ vật lý phát sinh đột ngột tại trung tâm dữ liệu của doanh nghiệp"
+      "Sự xung đột giữa tính sẵn sàng và tốc độ mạng Wi-Fi của khách hàng",
+      "Ưu điểm vượt trội của phương pháp tự xây dựng website (Insourcing)",
+      "Mục tiêu kinh doanh và tiến độ lấn át yêu cầu an toàn bảo mật",
+      "Lỗi phần cứng máy chủ vật lý tại trung tâm dữ liệu"
     ],
     "correct": [
       2
@@ -3226,10 +3232,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm141",
     "question": "Đúng 0h00 ngày siêu khuyến mại 11/11, hàng chục nghìn máy tính bị nhiễm mã độc trên khắp thế giới đồng loạt gửi yêu cầu truy cập liên tục vào website của một sàn TMĐT làm trang web sập hoàn toàn suốt 3 giờ. Đây là loại tấn công nào và xâm phạm yêu cầu an ninh nào?",
     "options": [
-      "Tấn công nghe lén gói tin (Sniffing) — xâm phạm trực tiếp Tính bí mật dữ liệu",
-      "Tấn công lừa đảo giả mạo (Phishing) — xâm phạm trực tiếp Tính chống phủ định",
-      "Tấn công từ chối dịch vụ phân tán (DDoS) — xâm phạm trực tiếp Tính sẵn sàng",
-      "Tấn công chèn mã truy vấn (SQL Injection) — xâm phạm trực tiếp Tính xác thực"
+      "Tấn công nghe lén Sniffing — xâm phạm trực tiếp Tính bí mật",
+      "Tấn công Phishing — xâm phạm trực tiếp Tính chống phủ định",
+      "Tấn công phân tán DDoS — xâm phạm trực tiếp Tính sẵn sàng",
+      "Tấn công SQL Injection — xâm phạm trực tiếp Tính xác thực"
     ],
     "correct": [
       2
@@ -3270,10 +3276,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm143",
     "question": "Một cửa hàng trực tuyến chỉ sử dụng kết nối SSL/TLS (https://) khi thanh toán và lưu lại thông tin thẻ tín dụng của khách trong cơ sở dữ liệu web để tiện mua lại. Sau đó tin tặc tấn công được vào CSDL cửa hàng và đánh cắp 10.000 số thẻ. Vì sao SSL không ngăn được vụ rò rỉ này?",
     "options": [
-      "Vì tiêu chuẩn SSL chỉ hỗ trợ bảo vệ thẻ ghi nợ nội địa, không mã hóa giao dịch thẻ tín dụng quốc tế",
-      "Vì giao thức SSL chỉ xác thực tên miền website chứ không thực hiện mã hóa số thẻ trên đường truyền",
-      "Vì các trình duyệt web mặc định tự động đồng bộ và công khai số thẻ tín dụng lên mạng xã hội liên kết",
-      "Vì SSL chỉ mã hóa trên đường truyền; khi vào máy chủ, dữ liệu thẻ được giải mã và lưu kém bảo mật"
+      "Vì SSL chỉ hoạt động với thẻ ghi nợ nội địa, không hoạt động với thẻ quốc tế",
+      "Vì SSL không mã hóa được dữ liệu số thẻ tín dụng trên đường truyền",
+      "Vì trình duyệt web tự động công khai số thẻ lên mạng xã hội",
+      "Vì SSL chỉ mã hóa trên đường truyền, không bảo vệ dữ liệu lưu ở máy chủ bán"
     ],
     "correct": [
       3
@@ -3292,10 +3298,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm144",
     "question": "Một khách hàng truy cập vào quán cà phê dùng Wi-Fi công cộng không mật khẩu để đăng nhập vào website bán hàng chỉ dùng giao thức http:// (không có chữ 's'). Nguy cơ bảo mật cao nhất khách hàng này đối mặt là gì?",
     "options": [
-      "Bị tấn công từ chối dịch vụ DDoS làm hư hỏng trực tiếp linh kiện phần cứng màn hình điện thoại",
-      "Bị kẻ gian cùng mạng Wi-Fi nghe lén gói tin (Sniffing), đọc trực tiếp mật khẩu và dữ liệu bản rõ",
-      "Trình duyệt web trên điện thoại tự động chuyển đổi sang kích hoạt giao thức thanh toán SET của Visa",
-      "Tên miền của website bán hàng tự động bị đổi hướng vĩnh viễn sang một địa chỉ IP quốc tế khác"
+      "Bị tấn công DDoS làm hỏng phần cứng màn hình điện thoại",
+      "Bị nghe lén gói tin (Sniffing) đọc trộm mật khẩu ở dạng rõ",
+      "Trình duyệt tự động kích hoạt giao thức SET của Visa",
+      "Tên miền của website tự động chuyển đổi sang địa chỉ IP khác"
     ],
     "correct": [
       1
@@ -3317,7 +3323,7 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
       "Tấn công từ chối dịch vụ (DoS)",
       "Lỗi xung đột địa chỉ DNS",
       "Nhiễm sâu máy tính (Worm)",
-      "Lỗ hổng chèn mã SQL (SQL Injection)"
+      "Lỗ hổng chèn mã SQL Injection"
     ],
     "correct": [
       3
@@ -3336,10 +3342,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm146",
     "question": "Một nhân viên văn phòng tải phần mềm 'bẻ khóa' miễn phí từ trang web không rõ nguồn gốc về cài lên máy tính công ty. Phần mềm vẫn mở ra giao diện bình thường nhưng âm thầm ghi lại toàn bộ phím gõ (Keylogger) và gửi mật khẩu ngân hàng công ty về cho hacker. Loại mã độc này là:",
     "options": [
-      "Hàm băm mật mã một chiều (SHA-256 / MD5)",
-      "Ngựa thành Troy (Trojan) kèm Keylogger",
+      "Hàm băm mật mã một chiều (SHA-256)",
+      "Ngựa thành Troy (Trojan Horse) và Spyware",
       "Tấn công từ chối dịch vụ phân tán (DDoS)",
-      "Tường lửa lọc gói tin mạng (Firewall)"
+      "Tường lửa lọc gói tin (Packet-filtering Firewall)"
     ],
     "correct": [
       1
@@ -3402,10 +3408,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm149",
     "question": "Khi thiết kế trang thanh toán, đội IT yêu cầu khách hàng mỗi lần mua một món đồ 50.000 VNĐ đều phải nhập mật khẩu 16 ký tự, giải 2 lần mã xác nhận, nhập OTP email và trả lời 3 câu hỏi bảo mật; kết quả là 70% khách hàng bỏ giữa chừng. Đây là bài học thực tế về:",
     "options": [
-      "Lỗ hổng bảo mật chèn mã truy vấn cơ sở dữ liệu (SQL Injection)",
-      "Thiếu cơ chế mã hóa khóa công khai RSA trên đường truyền mạng",
-      "Mất cân bằng giữa An ninh và Sự thuận tiện sử dụng (Ease of Use)",
-      "Vi phạm nguyên tắc không phân biệt đối xử trong Luật GDDT 51/2005"
+      "Lỗ hổng bảo mật SQL Injection",
+      "Thiếu mã hóa bất đối xứng RSA trên đường truyền",
+      "Mất cân bằng giữa An ninh và Sự thuận tiện khi sử dụng",
+      "Vi phạm nguyên tắc không phân biệt đối xử của Luật GDDT"
     ],
     "correct": [
       2
@@ -3424,10 +3430,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm150",
     "question": "Một tập đoàn thương mại thiết kế hạ tầng máy chủ TMĐT theo mô hình phòng thủ nhiều lớp. Máy chủ Web (tiếp nhận truy cập của khách hàng Internet) và Máy chủ Cơ sở dữ liệu (lưu thông tin mật khẩu, đơn hàng) nên được bố trí như thế nào là chuẩn nhất?",
     "options": [
-      "Đặt Máy chủ CSDL trực tiếp trên máy tính văn phòng cá nhân của từng nhân viên bộ phận bán hàng",
-      "Đặt Máy chủ CSDL ở vùng công khai ngoài tường lửa còn Máy chủ Web tách biệt không cho ai truy cập",
-      "Đặt cả Máy chủ Web và Máy chủ CSDL chung một máy tính nối thẳng ra Internet mà không cần tường lửa",
-      "Đặt Máy chủ Web trong vùng đệm DMZ sau tường lửa ngoài và Máy chủ CSDL sâu trong mạng nội bộ"
+      "Đặt Máy chủ CSDL trên máy tính cá nhân của nhân viên bán hàng",
+      "Đặt Máy chủ CSDL ở vùng công khai ngoài tường lửa còn Máy chủ Web giấu kín không ai truy cập được",
+      "Đặt cả Máy chủ Web và Máy chủ CSDL chung một máy tính nối thẳng ra Internet không tường lửa",
+      "Đặt Máy chủ Web trong vùng đệm DMZ và đặt Máy chủ CSDL sâu trong mạng nội bộ sau tường lửa trong"
     ],
     "correct": [
       3
@@ -3468,10 +3474,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm152",
     "question": "Để đảm bảo website bán hàng vừa chống được nghe lén trên đường truyền (Bí mật), vừa chứng minh với trình duyệt khách hàng rằng website đúng là chính chủ (Xác thực máy chủ), doanh nghiệp tối thiểu phải triển khai giải pháp nào?",
     "options": [
-      "Thiết kế logo hình ổ khóa bảo mật bằng phần mềm đồ họa rồi gắn ở góc chân trang website",
-      "Đăng ký Chứng thư số SSL/TLS do cơ quan CA uy tín cấp và bật HTTPS cho toàn bộ website",
-      "Tắt hoàn toàn tính năng giỏ hàng trực tuyến và chuyển sang chỉ nhận đặt đơn qua điện thoại",
-      "Chuyển đổi toàn bộ website bán hàng sang tệp HTML tĩnh rồi phân phát cho khách qua ổ USB"
+      "Chỉ gắn logo hình ổ khóa tự vẽ bằng Photoshop ở góc dưới trang web",
+      "Cài Chứng thư số SSL/TLS do CA cấp và bật kết nối HTTPS cho website",
+      "Tắt tính năng giỏ hàng trực tuyến và chỉ nhận đơn qua điện thoại bàn",
+      "Chuyển toàn bộ website từ web động sang file HTML tĩnh gửi qua USB"
     ],
     "correct": [
       1
@@ -3513,10 +3519,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm154",
     "question": "Gói phần mềm tích hợp sẵn cửa hàng trực tuyến, giỏ mua hàng, mẫu đặt hàng và cơ sở dữ liệu mô tả sản phẩm, giá cả và đơn hàng được gọi là gì?",
     "options": [
-      "Hệ quản trị mạng cục bộ nội bộ doanh nghiệp (LAN)",
-      "Trọn gói phần mềm về TMĐT (E-Commerce Software Suite)",
-      "Phần mềm tường lửa lọc gói tin mạng (Firewall)",
-      "Một danh mục sản phẩm điện tử tĩnh (E-Catalog)"
+      "Hệ quản trị mạng nội bộ LAN",
+      "Phần mềm TMĐT trọn gói (Suite)",
+      "Phần mềm tường lửa lọc gói tin",
+      "Một catalog điện tử đơn thuần"
     ],
     "correct": [
       1
@@ -3601,10 +3607,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm158",
     "question": "Một module trên website cho phép người xem tự do đăng nhập, đặt câu hỏi, bình luận và trao đổi ý kiến công khai theo chủ đề gọi là gì?",
     "options": [
-      "Diễn đàn thảo luận điện tử (Discussion Forum)",
-      "Hệ thống trao đổi dữ liệu điện tử chuẩn (EDI)",
-      "Cổng thanh toán trung gian trực tuyến (Gateway)",
-      "Danh sách gửi thư quảng cáo tự động (Opt-out)"
+      "Diễn đàn thảo luận điện tử",
+      "Hệ thống trao đổi dữ liệu EDI",
+      "Cổng thanh toán trung gian",
+      "Danh sách gửi thư tự động Opt-out"
     ],
     "correct": [
       0
@@ -3646,10 +3652,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm160",
     "question": "Bước ĐẦU TIÊN khi xây dựng một đơn vị/dự án kinh doanh Thương mại điện tử mới là gì?",
     "options": [
-      "Vay nguồn vốn ngân hàng quy mô lớn nhất có thể trước khi nghĩ sản phẩm kinh doanh",
-      "Tuyển lập trình viên thiết kế giao diện đồ họa trang chủ website bán hàng ngay lập tức",
-      "Đăng ký mua sẵn hàng trăm tên miền đẹp khác nhau trước khi tiến hành khảo sát thị trường",
-      "Xác định những nhu cầu hiện tại chưa được đáp ứng của người tiêu dùng hoặc doanh nghiệp"
+      "Vay vốn ngân hàng càng nhiều càng tốt rồi mới nghĩ xem sẽ bán sản phẩm gì",
+      "Thuê lập trình viên viết giao diện trang chủ ngay lập tức",
+      "Đăng ký ngay 100 tên miền khác nhau trước khi khảo sát thị trường",
+      "Xác định nhu cầu chưa được đáp ứng của khách hàng hoặc doanh nghiệp"
     ],
     "correct": [
       3
@@ -3668,10 +3674,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm161",
     "question": "Trong phân tích chiến lược ứng dụng TMĐT của doanh nghiệp, công cụ PEST phân tích 4 yếu tố nào của môi trường vĩ mô?",
     "options": [
-      "Chính trị/Pháp lý (Political) – Kinh tế (Economic) – Xã hội (Social) – Công nghệ (Technological)",
-      "Lập kế hoạch (Planning) – Thiết kế (Design) – Kiểm thử (Testing) – Bảo trì hệ thống (Maintenance)",
-      "Sản phẩm (Product) – Giá cả (Price) – Kênh phân phối (Place) – Hoạt động xúc tiến (Promotion)",
-      "Điểm mạnh (Strengths) – Điểm yếu (Weaknesses) – Cơ hội (Opportunities) – Thách thức (Threats)"
+      "Chính trị/Pháp luật – Kinh tế – Văn hóa/Xã hội – Công nghệ",
+      "Lập kế hoạch – Thiết kế – Kiểm thử – Bảo trì",
+      "Sản phẩm (Product) – Giá (Price) – Phân phối (Place) – Xúc tiến (Promotion)",
+      "Điểm mạnh – Điểm yếu – Cơ hội – Thách thức"
     ],
     "correct": [
       0
@@ -3754,10 +3760,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm165",
     "question": "Trong quy trình kiểm thử dự án TMĐT, việc xác định xem website hoàn thiện có đáp ứng đúng các MỤC TIÊU KINH DOANH và tầm nhìn ban đầu của doanh nghiệp hay không được gọi là:",
     "options": [
-      "Kiểm thử khả năng sử dụng giao diện (Usability Testing)",
-      "Kiểm thử tích hợp giữa các phân hệ (Integration Testing)",
-      "Kiểm thử hiệu năng chịu tải hệ thống (Performance Testing)",
-      "Kiểm thử chấp nhận mục tiêu kết quả (Acceptance Testing)"
+      "Kiểm thử khả năng sử dụng (Usability Testing)",
+      "Kiểm thử tích hợp (Integration Testing)",
+      "Kiểm thử hiệu năng / chịu tải (Performance Testing)",
+      "Kiểm thử chấp nhận (Acceptance Testing)"
     ],
     "correct": [
       3
@@ -3779,7 +3785,7 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
       "Kiểm thử chấp nhận (Acceptance Testing)",
       "Kiểm thử tích hợp (Integration Testing)",
       "Kiểm thử hiệu năng (Performance Testing)",
-      "Kiểm thử khả năng sử dụng (Usability Testing)"
+      "Kiểm thử khả dụng (Usability Testing)"
     ],
     "correct": [
       3
@@ -3799,8 +3805,8 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "question": "Việc chạy thử để đảm bảo các phân hệ/module khác nhau (như giỏ hàng, quản lý kho, cổng thanh toán, vận chuyển) trong dự án TMĐT phối hợp ăn khớp với nhau gọi là:",
     "options": [
       "Kiểm thử khả năng sử dụng (Usability Testing)",
-      "Kiểm thử đơn vị độc lập nhỏ lẻ (Unit Testing)",
-      "Kiểm thử thẩm mỹ màu sắc và bố cục giao diện",
+      "Kiểm thử đơn vị độc lập (Unit Testing)",
+      "Kiểm thử thiết kế màu sắc",
       "Kiểm thử tích hợp (Integration Testing)"
     ],
     "correct": [
@@ -3820,10 +3826,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm168",
     "question": "Yêu cầu về 'Tính nhất quán' (Consistency) trong thiết kế giao diện website TMĐT nhằm đạt mục tiêu cốt lõi nào?",
     "options": [
-      "Đảm bảo toàn bộ website chỉ gồm một trang HTML duy nhất không chứa bất kỳ siêu liên kết nào",
-      "Đảm bảo các trang con có bố cục, màu sắc, phông chữ và điều hướng đồng nhất tránh gây rối",
-      "Đảm bảo tất cả các sản phẩm bày bán trên gian hàng trực tuyến đều có mức giá niêm yết bằng nhau",
-      "Đảm bảo mọi khách hàng ở các quốc gia khác nhau đều phải đặt mua cùng một số lượng sản phẩm"
+      "Đảm bảo website chỉ có duy nhất một trang HTML không có liên kết",
+      "Đảm bảo bố cục, màu sắc, phông chữ và điều hướng đồng nhất mọi trang",
+      "Đảm bảo giá của mọi sản phẩm trên website đều bằng nhau",
+      "Đảm bảo mọi khách hàng trên thế giới đều phải mua cùng một số lượng hàng"
     ],
     "correct": [
       1
@@ -3842,10 +3848,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm169",
     "question": "Theo mô hình 5 lực lượng cạnh tranh của Michael Porter, sự phổ biến của Internet và TMĐT thường tác động như thế nào đến QUYỀN LỰC KHÁCH HÀNG và RÀO CẢN GIA NHẬP NGÀNH?",
     "options": [
-      "Làm tăng quyền lực thương lượng của khách hàng và làm giảm rào cản gia nhập ngành của đối thủ mới",
-      "Không tạo ra bất kỳ sự biến đổi nào đối với cấu trúc cạnh tranh truyền thống trong mọi ngành hàng",
-      "Triệt tiêu hoàn toàn áp lực cạnh tranh giữa các doanh nghiệp hiện hữu đang hoạt động cùng ngành",
-      "Làm giảm mạnh quyền lực khách hàng và đẩy rào cản gia nhập ngành tăng cao gấp nhiều lần trước đây"
+      "Làm TĂNG quyền lực thương lượng của khách hàng và GIẢM rào cản gia nhập ngành",
+      "Không gây ra bất kỳ thay đổi nào tới cấu trúc cạnh tranh của thị trường",
+      "Loại bỏ hoàn toàn sự cạnh tranh giữa các doanh nghiệp hiện tại trong ngành",
+      "Làm GIẢM quyền lực khách hàng và làm TĂNG rào cản gia nhập ngành lên gấp 10 lần"
     ],
     "correct": [
       0
@@ -3863,10 +3869,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm170",
     "question": "Trong kiến trúc Web 3 tầng (3-Tier Architecture) của một hệ thống TMĐT động (như WordPress + WooCommerce), vai trò của ba tầng lần lượt là gì?",
     "options": [
-      "Tầng truyền dẫn vật lý ↔ Tầng liên kết khung dữ liệu ↔ Tầng định tuyến mạng viễn thông",
-      "Tầng trình bày (Trình duyệt) ↔ Tầng xử lý ứng dụng (Web Server) ↔ Tầng dữ liệu (CSDL)",
-      "Tầng ban giám đốc điều hành ↔ Tầng phòng kế toán tài chính ↔ Tầng nhân viên kho vận",
-      "Tầng cổng thanh toán thẻ ↔ Tầng hãng vận chuyển chặng cuối ↔ Tầng quảng cáo mạng xã hội"
+      "Tầng vật lý ↔ Tầng liên kết dữ liệu ↔ Tầng mạng",
+      "Tầng trình bày ↔ Tầng xử lý ứng dụng ↔ Tầng dữ liệu",
+      "Tầng giám đốc ↔ Tầng kế toán ↔ Tầng bảo vệ",
+      "Tầng thanh toán ↔ Tầng vận chuyển ↔ Tầng quảng cáo Facebook"
     ],
     "correct": [
       1
@@ -3906,10 +3912,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm172",
     "question": "Trong quá trình chuyển đổi từng bước từ thương mại truyền thống sang TMĐT, nhận định nào sau đây phản ánh ĐÚNG thực tế thường xảy ra ở nhiều doanh nghiệp?",
     "options": [
-      "Bắt buộc phải đóng cửa ngay lập tức 100% cửa hàng vật lý và hủy bỏ toàn bộ quy trình cũ ngay ngày đầu",
-      "Chỉ có duy nhất bộ phận hành chính bảo vệ chịu tác động khi doanh nghiệp triển khai website bán hàng",
-      "Chỉ cần thay đổi bộ nhận diện logo bên ngoài mà không bao giờ cần điều chỉnh quy trình vận hành nào",
-      "Ban đầu sự thay đổi có thể chỉ tác động tới một số phòng ban chức năng rồi mở rộng dần toàn doanh nghiệp"
+      "Bắt buộc phải xóa bỏ ngay lập tức 100% cửa hàng truyền thống và toàn bộ quy trình cũ trong ngày đầu tiên",
+      "Chỉ có bộ phận bảo vệ là chịu ảnh hưởng khi triển khai website TMĐT",
+      "Chỉ cần thay đổi màu logo bên ngoài mà không bao giờ cần thay đổi bất kỳ quy trình nào",
+      "Ban đầu sự thay đổi chỉ ảnh hưởng đến một số phòng ban chức năng trước khi mở rộng toàn doanh nghiệp"
     ],
     "correct": [
       3
@@ -3928,10 +3934,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm173",
     "question": "Sự khác biệt cơ bản giữa Website TĨNH (Static Web) và Website ĐỘNG (Dynamic Web) khi xây dựng hệ thống TMĐT là gì?",
     "options": [
-      "Website động nối CSDL tạo nội dung linh hoạt theo tương tác; website tĩnh chỉ hiển thị HTML cố định",
-      "Website động vận hành độc lập không cần đăng ký tên miền và không hiển thị được trên trình duyệt web",
-      "Website tĩnh luôn yêu cầu cài đặt hệ quản trị cơ sở dữ liệu MySQL kết hợp ngôn ngữ lập trình PHP",
-      "Website tĩnh có khả năng tự động xử lý giỏ hàng và đồng bộ hàng nghìn đơn hàng tốt hơn website động"
+      "Website động nối CSDL tạo nội dung theo tương tác; web tĩnh hiển thị HTML cố định",
+      "Website động không cần sử dụng tên miền và không chạy được trên trình duyệt Chrome",
+      "Website tĩnh luôn sử dụng hệ quản trị cơ sở dữ liệu MySQL và ngôn ngữ PHP",
+      "Website tĩnh có thể xử lý hàng nghìn đơn hàng tự động tốt hơn website động"
     ],
     "correct": [
       0
@@ -3949,10 +3955,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm174",
     "question": "Một công ty chuyên cung cấp dịch vụ lưu trữ website với đa dạng gói tài nguyên (Shared Hosting, VPS, Dedicated Server) cho nhiều loại hình doanh nghiệp khác nhau được gọi là:",
     "options": [
-      "Sàn giao dịch đấu giá ngược doanh nghiệp B2B",
-      "Hệ thống tự lưu trữ máy chủ nội bộ (Self-hosting)",
-      "Tổ chức quốc tế quản lý tên miền và số IP (ICANN)",
-      "Dịch vụ lưu trữ web thuần túy (Pure Web Hosting)"
+      "Sàn đấu giá ngược B2B",
+      "Tự lưu trữ nội bộ (Self-hosting)",
+      "Cơ quan quản lý tên miền ICANN",
+      "Dịch vụ lưu trữ web thuần túy"
     ],
     "correct": [
       3
@@ -3971,10 +3977,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm175",
     "question": "Trình tự 5 bước CHUẨN XÁC để cài đặt website WordPress trên máy chủ cục bộ (Localhost dùng XAMPP) là:",
     "options": [
-      "1. Tạo CSDL UTF8 trên Google Drive → 2. Cài Apache → 3. Mua tên miền .com → 4. Copy mã nguồn vào htdocs → 5. Tắt dịch vụ MySQL",
-      "1. Cài Apache & MySQL → 2. Copy WordPress vào htdocs → 3. Tạo CSDL UTF8 → 4. Chạy cài đặt trên trình duyệt → 5. Mở web & wp-admin",
-      "1. Chạy trình duyệt nhập đường dẫn cài đặt → 2. Cài đặt gói XAMPP → 3. Copy WordPress vào htdocs → 4. Tạo CSDL → 5. Đóng trình duyệt",
-      "1. Mở trang quản trị wp-admin → 2. Copy mã nguồn WordPress vào Desktop → 3. Cài đặt Apache → 4. Xóa bỏ MySQL → 5. Chạy trình duyệt"
+      "1. Tạo CSDL UTF8 trên Google Drive → 2. Cài Apache → 3. Mua tên miền .com → 4. Copy vào htdocs → 5. Tắt MySQL",
+      "1. Cài Apache & MySQL → 2. Copy WordPress vào htdocs → 3. Tạo CSDL UTF8 → 4. Chạy cài đặt trên trình duyệt → 5. Mở 2 trang",
+      "1. Chạy trình duyệt nhập địa chỉ cài đặt → 2. Cài đặt XAMPP → 3. Copy WordPress vào htdocs → 4. Tạo CSDL → 5. Đóng trình duyệt",
+      "1. Mở trang quản trị wp-admin → 2. Copy WordPress vào Desktop → 3. Cài Apache → 4. Xóa MySQL → 5. Chạy trình duyệt"
     ],
     "correct": [
       1
@@ -4082,10 +4088,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm180",
     "question": "Một cửa hàng đặc sản gia đình có quy mô nhỏ, không có nhân viên IT và chỉ có ngân sách 3 triệu đồng nhưng muốn mở ngay website có giỏ hàng và thanh toán QR trong vòng 3 ngày. Giải pháp triển khai hợp lý nhất là:",
     "options": [
-      "Thuê nền tảng bán hàng trọn gói dạng SaaS (như Haravan, Sapo, Shopify)",
-      "Tuyển đội ngũ 5 kỹ sư phần mềm xây dựng hệ thống mới từ đầu (Insourcing)",
-      "Mua máy chủ vật lý riêng lắp đặt và tự vận hành tại nhà (Self-hosting)",
-      "Triển khai hệ thống hoạch định nguồn lực ERP dành cho quy mô tập đoàn"
+      "Thuê nền tảng bán hàng trọn gói có sẵn (Leasing / SaaS)",
+      "Tuyển 5 kỹ sư phần mềm xây dựng hệ thống mới hoàn toàn (Insourcing)",
+      "Mua máy chủ vật lý riêng lắp đặt tại nhà (Self-hosting)",
+      "Triển khai hệ thống ERP doanh nghiệp quy mô tập đoàn"
     ],
     "correct": [
       0
@@ -4104,10 +4110,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm181",
     "question": "Trước đợt sale lớn Black Friday dự kiến có 50.000 người truy cập đồng thời vào lúc 0h00, đội kỹ thuật sử dụng công cụ giả lập hàng chục nghìn lượt truy cập cùng lúc để kiểm tra tốc độ phản hồi và ngưỡng chịu tải của máy chủ. Đây là loại kiểm thử nào?",
     "options": [
-      "Kiểm thử lỗi chính tả và biên tập nội dung trang bài viết",
-      "Kiểm thử khả năng sử dụng giao diện web (Usability Testing)",
+      "Kiểm thử chính tả nội dung bài viết",
+      "Kiểm thử khả năng sử dụng (Usability Testing)",
       "Kiểm thử chấp nhận mục tiêu kinh doanh (Acceptance Testing)",
-      "Kiểm thử hiệu năng và chịu tải (Performance / Load Testing)"
+      "Kiểm thử hiệu năng / chịu tải (Performance / Load Testing)"
     ],
     "correct": [
       3
@@ -4126,10 +4132,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm182",
     "question": "Một sinh viên đã cài xong WordPress trên máy tính cá nhân bằng XAMPP. Để biến trang web tin tức WordPress này thành một cửa hàng TMĐT đầy đủ (có danh mục sản phẩm, giá, giỏ hàng, thanh toán, quản lý đơn hàng), bước mở rộng chuẩn nhất là:",
     "options": [
-      "Chuyển toàn bộ các trang nội dung web sang định dạng tệp ảnh tĩnh JPG",
-      "Vào trang quản trị wp-admin, cài đặt và kích hoạt plugin WooCommerce",
-      "Xóa bỏ hoàn toàn hệ quản trị cơ sở dữ liệu MySQL đang chạy trong XAMPP",
-      "Gỡ bỏ dịch vụ máy chủ web Apache khỏi bảng điều khiển phần mềm XAMPP"
+      "Chuyển toàn bộ các trang web sang định dạng ảnh tĩnh JPG",
+      "Cài đặt và kích hoạt plugin WooCommerce trong wp-admin",
+      "Xóa toàn bộ hệ quản trị cơ sở dữ liệu MySQL",
+      "Gỡ bỏ máy chủ web Apache khỏi XAMPP"
     ],
     "correct": [
       1
@@ -4148,10 +4154,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm183",
     "question": "Một nhóm sinh viên tạo CSDL trong phpMyAdmin khi cài đặt WordPress nhưng quên chọn bảng mã UTF-8 (utf8mb4) mà để bảng mã Latin1 cũ. Lỗi thực tế nào dễ xảy ra nhất khi đăng sản phẩm tiếng Việt?",
     "options": [
-      "Tên sản phẩm và mô tả tiếng Việt có dấu bị lỗi hiển thị thành ký tự lạ hoặc dấu hỏi chấm",
-      "Địa chỉ máy chủ cục bộ localhost tự động bị chuyển đổi thành địa chỉ IP công cộng quốc tế",
-      "Trang quản trị WordPress không thể tích hợp kết nối tới cổng thanh toán thẻ quốc tế Visa",
-      "Dịch vụ máy chủ web Apache trong bộ XAMPP tự động ngắt kết nối và tắt nguồn sau 5 phút"
+      "Nội dung tiếng Việt có dấu bị lỗi font, hiện ký tự lạ",
+      "Tên miền localhost tự động đổi thành địa chỉ IP quốc tế",
+      "Website không thể kết nối tới cổng thanh toán quốc tế Visa",
+      "Máy chủ Apache tự động tắt nguồn sau 5 phút"
     ],
     "correct": [
       0
@@ -4170,10 +4176,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm184",
     "question": "Khi kiểm tra trải nghiệm website bán giày của công ty, khách hàng phản ánh họ phải bấm qua 7 danh mục con phức tạp mới tìm thấy bảng chọn size và nút 'Thêm vào giỏ hàng'. Website này đang vi phạm nguyên tắc thiết kế nào?",
     "options": [
-      "Nguyên tắc bảo mật trao đổi khóa bằng thuật toán mã hóa bất đối xứng RSA",
-      "Nguyên tắc phân tách máy chủ web và máy chủ dữ liệu qua vùng mạng đệm DMZ",
-      "Quy tắc 'Không quá 3 cú nhấp chuột' (3-click rule) về điều hướng web",
-      "Quy định thủ tục thông báo website thương mại điện tử với Bộ Công Thương"
+      "Nguyên tắc bảo mật mật mã bất đối xứng RSA",
+      "Nguyên tắc phân tách vùng mạng DMZ",
+      "Quy tắc không quá 3 cú nhấp chuột (3-click)",
+      "Quy định thông báo website với Bộ Công Thương"
     ],
     "correct": [
       2
@@ -4192,10 +4198,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm185",
     "question": "Một doanh nghiệp đã mua xong tên miền `gomsucaocap.vn` và viết xong bộ mã nguồn website WordPress, nhưng khi gõ tên miền trên Internet vẫn không ai truy cập được. Bước quyết định tiếp theo liên quan đến 'xác định nơi đặt website' mà doanh nghiệp cần làm là gì?",
     "options": [
-      "Thực hiện thủ tục chuyển đổi đuôi tên miền quốc gia từ dạng .vn sang tên miền giáo dục .edu",
-      "In toàn bộ tệp mã nguồn WordPress ra giấy và gửi chuyển phát nhanh quốc tế cho tổ chức ICANN",
-      "Thuê dịch vụ Web Hosting, tải mã nguồn và CSDL lên máy chủ rồi trỏ DNS tên miền về địa chỉ IP đó",
-      "Lưu giữ thư mục mã nguồn website trong ổ đĩa C của máy tính cá nhân văn phòng rồi tắt máy tính"
+      "Đổi đuôi tên miền từ .vn sang .edu",
+      "Gửi bản in mã nguồn qua đường bưu điện cho tổ chức ICANN",
+      "Thuê Web Hosting, tải mã nguồn và CSDL lên rồi trỏ DNS về IP máy chủ",
+      "Chỉ cần lưu thư mục mã nguồn vào ổ đĩa C của máy tính cá nhân rồi tắt máy"
     ],
     "correct": [
       2
@@ -4236,10 +4242,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm187",
     "question": "Khi phân tích SWOT cho một cửa hàng sách truyền thống lâu năm chuẩn bị lên sàn TMĐT, yếu tố 'Kho sách phong phú và thương hiệu uy tín 20 năm tại địa phương' và yếu tố 'Đối thủ TMĐT lớn đang đốt tiền trợ giá miễn phí vận chuyển' lần lượt thuộc nhóm nào?",
     "options": [
-      "Cả hai yếu tố đều thuộc nhóm Điểm mạnh (Strength) bên trong nội bộ",
-      "Điểm mạnh (Strength — nội bộ) và Thách thức (Threat — bên ngoài)",
-      "Cơ hội (Opportunity — bên ngoài) và Điểm yếu (Weakness — nội bộ)",
-      "Điểm yếu (Weakness — nội bộ) và Cơ hội (Opportunity — bên ngoài)"
+      "Cả hai đều là yếu tố Điểm mạnh nội bộ",
+      "Điểm mạnh (Strength) và Thách thức (Threat)",
+      "Cơ hội (Opportunity) và Điểm yếu (Weakness)",
+      "Điểm yếu (Weakness) và Cơ hội (Opportunity)"
     ],
     "correct": [
       1
@@ -4258,10 +4264,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm188",
     "question": "Một doanh nghiệp thương mại muốn xây dựng website B2C thiết kế riêng mang đậm dấu ấn thương hiệu nhưng công ty KHÔNG có phòng IT chuyên sâu. Giải pháp nào cân bằng tốt nhất giữa tính tùy biến riêng và hạn chế nhân sự nội bộ?",
     "options": [
-      "Thuê ngoài phát triển website (Outsourcing) cho đơn vị chuyên nghiệp kèm hợp đồng bảo trì",
-      "Tự mua sắm máy chủ vật lý riêng về lắp đặt và tự vận hành tại phòng kế toán (Self-hosting)",
-      "Tạm dừng toàn bộ kế hoạch mở rộng kênh bán hàng trực tuyến để chỉ duy trì cửa hàng vật lý",
-      "Tổ chức cho nhân sự bán hàng tự học lập trình từ đầu trong 2 năm rồi tự viết (Insourcing)"
+      "Thuê ngoài đơn vị chuyên nghiệp phát triển website (Outsourcing)",
+      "Tự mua máy chủ vật lý về lắp đặt tại phòng kế toán (Self-hosting)",
+      "Ngừng kế hoạch kinh doanh trực tuyến hoàn toàn",
+      "Tự học lập trình từ đầu trong 2 năm rồi mới triển khai (Insourcing)"
     ],
     "correct": [
       0
@@ -4280,10 +4286,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm189",
     "question": "Tổ chức quốc tế nào của Liên Hợp Quốc đã ban hành 'Luật mẫu về Thương mại điện tử' (năm 1996) và 'Luật mẫu về Chữ ký điện tử' (năm 2001) làm cơ sở tham chiếu cho pháp luật TMĐT nhiều quốc gia (trong đó có Việt Nam)?",
     "options": [
-      "WHO (Tổ chức Y tế Thế giới thuộc hệ thống Liên Hợp Quốc)",
-      "UNCITRAL (Ủy ban Liên Hợp Quốc về Luật Thương mại Quốc tế)",
-      "ICANN (Tổ chức Quốc tế Quản lý Tên miền và Địa chỉ IP)",
-      "WIPO (Tổ chức Sở hữu Trí tuệ Thế giới có trụ sở tại Geneva)"
+      "WHO (Tổ chức Y tế Thế giới)",
+      "UNCITRAL (Ủy ban LHQ về Luật Thương mại QT)",
+      "ICANN (Tổ chức Quản lý Tên miền và Địa chỉ IP)",
+      "WIPO (Tổ chức Sở hữu Trí tuệ Thế giới)"
     ],
     "correct": [
       1
@@ -4347,10 +4353,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm192",
     "question": "Tổ chức quốc tế chuyên phụ trách bảo vệ quyền sở hữu trí tuệ (bản quyền tác giả số, nhãn hiệu) và vận hành cơ chế giải quyết tranh chấp tên miền thống nhất (UDRP) là:",
     "options": [
-      "SWIFT (Hiệp hội Viễn thông Tài chính Toàn cầu)",
-      "OECD (Tổ chức Hợp tác và Phát triển Kinh tế)",
-      "ICANN (Tổ chức Quản lý Tên miền và Địa chỉ IP)",
-      "WIPO (Tổ chức Sở hữu Trí tuệ Thế giới)"
+      "SWIFT",
+      "OECD",
+      "ICANN",
+      "WIPO"
     ],
     "correct": [
       3
@@ -4391,10 +4397,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm194",
     "question": "Văn bản pháp quy quan trọng của Chính phủ Việt Nam quy định trực tiếp về quản lý hoạt động Thương mại điện tử (như thông báo website bán hàng, đăng ký sàn giao dịch TMĐT) là:",
     "options": [
-      "Thông tư của Ngân hàng Nhà nước về quản lý hoạt động in ấn và phát hành tiền giấy",
-      "Nghị định số 43/2011/NĐ-CP về cung cấp thông tin và dịch vụ công trực tuyến nhà nước",
-      "Nghị định số 130/2018/NĐ-CP hướng dẫn thi hành Luật GDDT về chữ ký số và chứng thực",
-      "Nghị định số 52/2013/NĐ-CP về Thương mại điện tử và Nghị định 85/2021/NĐ-CP sửa đổi"
+      "Thông tư về quản lý phát hành tiền giấy",
+      "Nghị định số 43/2011/NĐ-CP về Cổng thông tin điện tử cơ quan nhà nước",
+      "Nghị định số 130/2018/NĐ-CP về Chữ ký số",
+      "Nghị định 52/2013/NĐ-CP (sửa đổi bởi NĐ 85/2021/NĐ-CP) về TMĐT"
     ],
     "correct": [
       3
@@ -4434,10 +4440,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm196",
     "question": "Theo Điều 1 Luật Giao dịch điện tử 51/2005/QH11, nhóm giao dịch nào sau đây KHÔNG thuộc phạm vi áp dụng của Luật này?",
     "options": [
-      "Cấp giấy chứng nhận quyền sử dụng đất, bất động sản, thừa kế, hôn nhân, khai sinh, khai tử, hối phiếu",
-      "Cung cấp các thủ tục dịch vụ công trực tuyến mức độ 3 và mức độ 4 của các cơ quan quản lý nhà nước",
-      "Hoạt động lập tờ khai điện tử, nộp thuế doanh nghiệp và xuất hóa đơn điện tử qua cổng thuế nhà nước",
-      "Hoạt động đàm phán và giao kết hợp đồng mua bán hàng hóa thương mại B2B, B2C trên mạng Internet"
+      "Cấp giấy CNQSDĐ/nhà ở, thừa kế, hộ tịch, hối phiếu và giấy tờ có giá",
+      "Cung cấp dịch vụ công trực tuyến mức độ 3 và 4 của cơ quan nhà nước",
+      "Hoạt động kê khai và nộp thuế doanh nghiệp qua mạng",
+      "Giao kết hợp đồng mua bán hàng hóa thương mại B2B và B2C trên Internet"
     ],
     "correct": [
       0
@@ -4478,10 +4484,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm198",
     "question": "Theo Nghị định 52/2013/NĐ-CP, tổ chức thiết lập 'Website cung cấp dịch vụ TMĐT' (Sàn giao dịch TMĐT, website đấu giá trực tuyến, website khuyến mại trực tuyến) phải thực hiện thủ tục gì với Bộ Công Thương?",
     "options": [
-      "Chỉ cần gửi thông báo hoạt động cho UBND cấp phường nơi đặt trụ sở",
-      "Chỉ cần cài đặt chứng chỉ SSL/HTTPS, không cần liên hệ Bộ Công Thương",
-      "Chỉ cần gửi tin nhắn SMS xác nhận tên miền tới đầu số của nhà mạng",
-      "Thực hiện thủ tục ĐĂNG KÝ website dịch vụ TMĐT với Bộ Công Thương"
+      "Chỉ cần thông báo cho UBND phường nơi đặt trụ sở",
+      "Chỉ cần gắn chứng chỉ SSL là đủ, không cần liên hệ Bộ Công Thương",
+      "Chỉ cần gửi thông báo qua tin nhắn SMS",
+      "Đăng ký với Bộ Công Thương"
     ],
     "correct": [
       3
@@ -4500,10 +4506,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm199",
     "question": "Hành vi cố tình đăng ký trước tên miền trùng hoặc gần giống với nhãn hiệu nổi tiếng của doanh nghiệp khác nhằm mục đích bán lại kiếm lời bất chính hoặc gây nhầm lẫn gọi là gì?",
     "options": [
-      "Đầu cơ, chiếm dụng tên miền (Cybersquatting)",
-      "Tiếp thị liên kết hoa hồng (Affiliate Marketing)",
-      "Thuê dịch vụ lưu trữ chia sẻ (Shared Hosting)",
-      "Tối ưu hóa thứ hạng tìm kiếm tự nhiên (SEO)"
+      "Chiếm dụng tên miền (Cybersquatting)",
+      "Tiếp thị liên kết (Affiliate Marketing)",
+      "Thuê lưu trữ chia sẻ (Shared Hosting)",
+      "Tối ưu hóa tìm kiếm tự nhiên (SEO)"
     ],
     "correct": [
       0
@@ -4522,10 +4528,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm200",
     "question": "Nguyên tắc 'Không phân biệt đối xử' đối với thông điệp dữ liệu tại Điều 11 Luật Giao dịch điện tử 51/2005/QH11 (và Luật mẫu UNCITRAL) có ý nghĩa gì?",
     "options": [
-      "Mọi cá nhân bắt buộc phải ký kết toàn bộ hợp đồng qua email và không được dùng bản giấy",
-      "Mọi website thương mại điện tử phải áp dụng cùng một mức giá niêm yết cho mọi khách hàng",
-      "Thông tin trong thông điệp dữ liệu không bị phủ nhận giá trị pháp lý chỉ vì ở dạng điện tử",
-      "Thông điệp dữ liệu mặc nhiên luôn có hiệu lực pháp lý cao hơn mọi văn bản giấy có công chứng"
+      "Mọi cá nhân bắt buộc phải ký kết tất cả hợp đồng bằng email, cấm dùng hợp đồng giấy",
+      "Tất cả website TMĐT phải bán cùng một mức giá cho mọi khách hàng",
+      "Không bị phủ nhận giá trị pháp lý chỉ vì thể hiện dưới dạng thông điệp dữ liệu",
+      "Thông điệp dữ liệu luôn có giá trị pháp lý cao hơn mọi văn bản giấy có công chứng"
     ],
     "correct": [
       2
@@ -4544,10 +4550,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm201",
     "question": "Theo Điều 13 Luật Giao dịch điện tử 51/2005/QH11, một thông điệp dữ liệu có giá trị pháp lý như BẢN GỐC khi đáp ứng đủ hai điều kiện nào?",
     "options": [
-      "Thông điệp dữ liệu chỉ được lưu giữ duy nhất trên một chiếc ổ USB ngoại tuyến không nối mạng",
-      "Thông điệp dữ liệu phải được in toàn văn ra giấy khổ A4 và có đóng dấu mực đỏ của cơ quan",
-      "Thông điệp dữ liệu phải có dung lượng tối thiểu 10 MB và bắt buộc truyền gửi qua mạng riêng VAN",
-      "Nội dung được bảo đảm toàn vẹn từ khi khởi tạo lần đầu và có thể truy cập, sử dụng khi cần thiết"
+      "Thông điệp đó chỉ được lưu duy nhất trên một chiếc USB ngoại tuyến",
+      "Thông điệp đó phải được in ra giấy khổ A4 và đóng dấu mực đỏ",
+      "Thông điệp đó phải có dung lượng tối thiểu 10 MB và gửi qua mạng VAN",
+      "Nội dung toàn vẹn từ lúc khởi tạo và truy cập, sử dụng hoàn chỉnh"
     ],
     "correct": [
       3
@@ -4566,10 +4572,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm202",
     "question": "Theo Điều 12 Luật Giao dịch điện tử 51/2005/QH11, trường hợp pháp luật yêu cầu thông tin phải được thể hiện bằng VĂN BẢN thì thông điệp dữ liệu được xem là đáp ứng yêu cầu đó nếu:",
     "options": [
-      "Thông điệp dữ liệu đó được định dạng thống nhất bằng phông chữ Times New Roman cỡ chữ 14",
-      "Thông tin chứa trong thông điệp dữ liệu có thể truy cập và sử dụng được để tham chiếu khi cần",
-      "Thông điệp dữ liệu đó bắt buộc phải được chuyển đổi định dạng sang tệp ghi âm chuẩn MP3",
-      "Thông điệp dữ liệu đó phải được gửi bản sao đồng thời tới cơ quan công an địa phương quản lý"
+      "Thông điệp đó được soạn thảo bằng phông chữ Times New Roman cỡ 14",
+      "Thông tin trong đó truy cập và sử dụng được để tham chiếu khi cần",
+      "Thông điệp đó bắt buộc phải được chuyển đổi sang tệp âm thanh MP3",
+      "Thông điệp đó phải được gửi đồng thời tới cơ quan công an địa phương"
     ],
     "correct": [
       1
@@ -4587,10 +4593,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm203",
     "question": "Theo Điều 17 Luật Giao dịch điện tử 51/2005/QH11 (nếu các bên không có thỏa thuận khác), THỜI ĐIỂM GỬI một thông điệp dữ liệu được xác định là lúc nào?",
     "options": [
-      "Thời điểm bên nhận mở hộp thư điện tử ra và đọc xong toàn bộ nội dung văn bản gửi tới",
-      "Thời điểm sau tròn 24 giờ hành chính kể từ lúc người khởi tạo bấm nút gửi thông điệp",
-      "Thời điểm thông điệp dữ liệu nhập vào hệ thống ngoài sự kiểm soát của người khởi tạo",
-      "Thời điểm người khởi tạo bắt đầu gõ những ký tự đầu tiên trong cửa sổ soạn bản nháp"
+      "Thời điểm người nhận mở email ra đọc xong toàn bộ nội dung",
+      "Thời điểm tròn 24 giờ sau khi người khởi tạo bấm nút Gửi",
+      "Thời điểm thông điệp nhập vào hệ thống ngoài kiểm soát của người gửi",
+      "Thời điểm người khởi tạo bắt đầu gõ những chữ đầu tiên trong bản nháp"
     ],
     "correct": [
       2
@@ -4609,10 +4615,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm204",
     "question": "Theo Điều 19 Luật Giao dịch điện tử 51/2005/QH11 (khi người nhận đã chỉ định một hệ thống thông tin để nhận), THỜI ĐIỂM NHẬN một thông điệp dữ liệu là lúc nào?",
     "options": [
-      "Thời điểm người khởi tạo bắt đầu soạn thảo nội dung văn bản trên máy tính cá nhân của mình",
-      "Thời điểm người nhận thực hiện lệnh in toàn bộ thông điệp dữ liệu đó ra máy in văn phòng",
-      "Thời điểm thông điệp nhập vào hệ thống được chỉ định, không phụ thuộc người nhận đã đọc chưa",
-      "Chỉ tính từ thời điểm người nhận bấm mở đọc tệp đính kèm và gửi email phản hồi xác nhận đã xem"
+      "Thời điểm người khởi tạo bắt đầu soạn thảo văn bản trên máy tính của mình",
+      "Thời điểm người nhận in thông điệp đó ra máy in văn phòng",
+      "Thời điểm thông điệp nhập vào hệ thống đã chỉ định, không cần mở đọc",
+      "Chỉ tính từ thời điểm người nhận bấm mở đọc và gửi email trả lời 'Đã xem'"
     ],
     "correct": [
       2
@@ -4631,10 +4637,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm205",
     "question": "Theo Luật Giao dịch điện tử 51/2005/QH11, ĐỊA ĐIỂM GỬI và ĐỊA ĐIỂM NHẬN thông điệp dữ liệu (nếu các bên không có thỏa thuận khác) được xác định theo nguyên tắc nào?",
     "options": [
-      "Luôn được mặc định là thủ đô của quốc gia nơi đặt trụ sở chính của tổ chức tên miền ICANN",
-      "Là địa chỉ quán cà phê, sân bay hoặc khách sạn nơi người gửi thực tế đang kết nối Wi-Fi",
-      "Là trụ sở của cơ quan, tổ chức hoặc nơi cư trú của cá nhân, không phụ thuộc vị trí máy chủ",
-      "Là quốc gia nơi đặt trung tâm máy chủ (Server) của nhà cung cấp dịch vụ email như Google"
+      "Luôn mặc định là thủ đô của quốc gia nơi có trụ sở tổ chức ICANN",
+      "Là địa chỉ quán cà phê hoặc khách sạn nơi người gửi kết nối Wi-Fi",
+      "Là trụ sở (tổ chức) hoặc nơi cư trú (cá nhân) của các bên, không phụ thuộc vị trí máy chủ",
+      "Là quốc gia nơi đặt máy chủ (Server) của nhà cung cấp dịch vụ email như Google hay Microsoft"
     ],
     "correct": [
       2
@@ -4653,10 +4659,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm206",
     "question": "Theo Luật Giao dịch điện tử 51/2005/QH11, giá trị làm CHỨNG CỨ của một thông điệp dữ liệu trước Tòa án được xác định căn cứ vào yếu tố nào?",
     "options": [
-      "Tổng độ dài số trang và định dạng phông chữ của thông điệp dữ liệu sau khi được in ra giấy",
-      "Giá trị bằng tiền và cấu hình phần cứng của máy tính được dùng để soạn thảo thông điệp đó",
-      "Độ tin cậy của cách khởi tạo, lưu trữ, truyền gửi, duy trì toàn vẹn và xác định người gửi",
-      "Thông điệp dữ liệu hoàn toàn không được phép công nhận làm chứng cứ pháp lý trước Tòa án"
+      "Độ dài số trang của thông điệp dữ liệu khi in ra giấy",
+      "Giá trị bằng tiền của thiết bị máy tính dùng để soạn thảo thông điệp",
+      "Độ tin cậy khởi tạo, lưu trữ, truyền gửi, duy trì toàn vẹn và định danh người gửi",
+      "Thông điệp dữ liệu hoàn toàn không bao giờ được công nhận làm chứng cứ tại Tòa án"
     ],
     "correct": [
       2
@@ -4674,10 +4680,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm207",
     "question": "Nguyên tắc 'Trung lập về thuế' (Tax Neutrality) do OECD đề xuất đối với Thương mại điện tử có ý nghĩa cốt lõi gì?",
     "options": [
-      "TMĐT và thương mại truyền thống tương đương chịu thuế công bằng, không đặt thuế phân biệt mới",
-      "Áp dụng mức thuế suất cao gấp đôi với hàng hóa bán trên sàn TMĐT nhằm bảo hộ chợ truyền thống",
-      "Thực hiện chính sách miễn 100% mọi loại thuế vĩnh viễn cho các hoạt động kinh doanh trực tuyến",
-      "Chỉ áp dụng nghĩa vụ nộp thuế với doanh nghiệp nước ngoài, miễn thuế cho doanh nghiệp nội địa"
+      "Đối xử thuế bình đẳng giữa TMĐT và thương mại truyền thống, không tạo thuế phân biệt",
+      "Đánh thuế suất gấp đôi đối với hàng hóa bán trên sàn TMĐT để bảo vệ chợ truyền thống",
+      "Miễn thuế 100% vĩnh viễn cho mọi hoạt động kinh doanh bán hàng trực tuyến",
+      "Chỉ đánh thuế đối với doanh nghiệp nước ngoài, không đánh thuế doanh nghiệp trong nước"
     ],
     "correct": [
       0
@@ -4695,10 +4701,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm208",
     "question": "Cam kết quan trọng trong khuôn khổ WTO (Tuyên bố Bộ trưởng về TMĐT) về thuế quan đối với 'truyền dẫn điện tử' (Electronic Transmissions) có nội dung gì?",
     "options": [
-      "Xóa bỏ hoàn toàn sắc thuế giá trị gia tăng (VAT) nội địa tại tất cả các quốc gia thành viên",
-      "Cấm tuyệt đối hoạt động bán hàng hóa xuyên biên giới giữa các quốc gia thành viên tổ chức WTO",
-      "Áp đặt mức thuế nhập khẩu đồng loạt 50% đối với mọi thư điện tử thương mại gửi ra nước ngoài",
-      "Tạm hoãn không áp thuế hải quan đối với bản thân các truyền dẫn điện tử xuyên biên giới"
+      "Xóa bỏ toàn bộ thuế giá trị gia tăng (VAT) nội địa của các quốc gia",
+      "Cấm hoàn toàn việc bán hàng xuyên biên giới giữa các nước thành viên WTO",
+      "Áp mức thuế nhập khẩu 50% cho mọi bức email gửi ra nước ngoài",
+      "Tạm hoãn áp đặt thuế hải quan đối với truyền dẫn điện tử xuyên biên giới"
     ],
     "correct": [
       3
@@ -4716,10 +4722,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm209",
     "question": "Theo Nghị định 52/2013/NĐ-CP, vì sao các thương nhân sở hữu website TMĐT bán hàng bắt buộc phải công khai rõ Chính sách bảo vệ thông tin cá nhân của người tiêu dùng ngay trên website?",
     "options": [
-      "Nhằm tối ưu hóa và cắt giảm dung lượng lưu trữ cơ sở dữ liệu đơn hàng trên máy chủ web",
-      "Nhằm giúp website được miễn trừ bước yêu cầu khách hàng xác nhận đặt hàng trước khi mua",
-      "Để khách biết mục đích, phạm vi, thời gian lưu trữ và quyền chỉnh sửa, hủy dữ liệu cá nhân",
-      "Để các công ty quảng cáo bên thứ ba thuận tiện sao chép danh sách số điện thoại người mua"
+      "Để giảm dung lượng lưu trữ cơ sở dữ liệu của máy chủ web",
+      "Để website có thể bỏ qua bước xin xác nhận đặt hàng của khách",
+      "Để người mua biết mục đích, phạm vi dùng, lưu trữ và quyền chỉnh sửa dữ liệu cá nhân",
+      "Để các công ty quảng cáo bên ngoài dễ dàng sao chép danh sách số điện thoại khách hàng"
     ],
     "correct": [
       2
@@ -4737,10 +4743,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm210",
     "question": "Theo quy định về giao kết hợp đồng điện tử (Luật GDDT & NĐ 52/2013), một thông báo 'Thu hồi đề nghị giao kết hợp đồng điện tử' chỉ có hiệu lực pháp lý khi nào?",
     "options": [
-      "Vào bất kỳ thời điểm nào tùy ý, kể cả sau khi hai bên đã hoàn tất giao hàng và thanh toán",
-      "Trong thời hạn tối đa 30 ngày kể từ sau khi bên được đề nghị đã bấm nút chấp nhận hợp đồng",
-      "Khi bên được đề nghị nhận thông báo thu hồi trước hoặc cùng lúc nhận đề nghị giao kết đó",
-      "Chỉ cần người gửi tự xóa bức thư chào hàng trong thư mục 'Đã gửi' trên máy tính cá nhân"
+      "Tại bất kỳ thời điểm nào, kể cả sau khi hai bên đã giao hàng và thanh toán xong",
+      "Trong vòng 30 ngày sau khi bên kia đã bấm chấp nhận hợp đồng",
+      "Khi bên được đề nghị nhận thông báo thu hồi trước hoặc cùng lúc với đề nghị",
+      "Chỉ cần người gửi tự xóa email trong thư mục 'Đã gửi' trên máy tính của mình"
     ],
     "correct": [
       2
@@ -4758,10 +4764,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm211",
     "question": "Theo Nghị định 52/2013/NĐ-CP, quy trình đặt hàng trực tuyến trên website TMĐT bán hàng bắt buộc phải cung cấp cơ chế gì cho khách hàng trước thời điểm bấm xác nhận gửi đề nghị giao kết hợp đồng cuối cùng?",
     "options": [
-      "Tự động chốt đơn và trừ tiền tài khoản ngay khi khách vừa di chuột lướt qua ảnh sản phẩm",
-      "Khóa cố định giỏ hàng và không cho phép khách hàng hủy bỏ hay chỉnh sửa lại số lượng mua",
-      "Cho phép khách rà soát, sửa đổi và xác nhận lại toàn bộ thông tin đơn hàng trước khi gửi",
-      "Ẩn toàn bộ chi phí vận chuyển và thuế giá trị gia tăng cho tới sau khi giao hàng thành công"
+      "Tự động chốt đơn và trừ tiền ngay khi khách vừa di chuột qua ảnh sản phẩm",
+      "Không cho phép khách hàng hủy hoặc sửa số lượng hàng trong giỏ",
+      "Cho phép khách hàng rà soát, sửa đổi và xác nhận nội dung trước khi gửi",
+      "Ẩn toàn bộ chi phí vận chuyển và thuế cho đến sau khi giao hàng"
     ],
     "correct": [
       2
@@ -4779,10 +4785,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm212",
     "question": "Trong pháp luật Việt Nam (Luật GDDT & NĐ 130/2018), chữ ký số được xem là 'bảo đảm an toàn' và có giá trị pháp lý tương đương chữ ký tay + con dấu khi nào?",
     "options": [
-      "Được tạo từ cặp khóa do chính bên mua tự sinh ngẫu nhiên trên máy tính mà không qua chứng thực CA",
-      "Chỉ cần gõ đầy đủ họ tên in hoa cùng chức vụ ở cuối thư điện tử gửi từ tài khoản Gmail miễn phí",
-      "Tạo khi chứng thư số CA còn hiệu lực, kiểm tra bằng khóa công khai và người ký giữ khóa bí mật",
-      "Chỉ cần quét (scan) hình ảnh chữ ký tay kèm con dấu mực đỏ của công ty rồi chèn vào tệp tin PDF"
+      "Phải được ký bằng cặp khóa do chính người mua tự sinh ngẫu nhiên không qua CA",
+      "Chỉ cần gõ họ tên in hoa ở cuối email gửi từ tài khoản Gmail miễn phí",
+      "Tạo khi chứng thư số CA còn hiệu lực và khóa bí mật do duy nhất người ký giữ",
+      "Chỉ cần quét (scan) hình ảnh chữ ký tay và con dấu đỏ rồi dán vào tệp PDF"
     ],
     "correct": [
       2
@@ -4800,10 +4806,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm213",
     "question": "Cơ chế giải quyết tranh chấp tên miền thống nhất UDRP (Uniform Domain-Name Dispute-Resolution Policy) của ICANN & WIPO bảo vệ quyền lợi chủ sở hữu nhãn hiệu khi chứng minh được điều kiện nào?",
     "options": [
-      "Tên miền đã được sử dụng liên tục hợp pháp suốt 20 năm nhưng đăng ký dưới đuôi quốc gia .vn",
-      "Người đăng ký tên miền cư trú tại châu Á trong khi doanh nghiệp chủ nhãn hiệu đóng tại châu Âu",
-      "Doanh nghiệp khiếu nại chứng minh được doanh thu hàng năm cao hơn bên đang sở hữu tên miền",
-      "Tên miền trùng/gây nhầm nhãn hiệu bảo hộ, bên giữ không có quyền hợp pháp và có dụng ý xấu"
+      "Tên miền đã được sử dụng hợp pháp suốt 20 năm nhưng có đuôi .vn",
+      "Người đăng ký tên miền cư trú ở châu Á còn công ty sở hữu nhãn hiệu ở châu Âu",
+      "Chỉ cần chứng minh doanh nghiệp khiếu nại có doanh thu cao hơn người giữ tên miền",
+      "Trùng/nhầm lẫn nhãn hiệu, không có quyền lợi hợp pháp và dùng với dụng ý xấu"
     ],
     "correct": [
       3
@@ -4843,10 +4849,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm215",
     "question": "Công ty A gửi email chấp nhận chào hàng tới địa chỉ email giao dịch chính thức mà Công ty B đã chỉ định; thông điệp vào hộp thư đến của Công ty B lúc 14h00 ngày 10/10, nhưng đến 09h00 sáng hôm sau (11/10) nhân viên Công ty B mới mở máy tính ra đọc. Theo Điều 19 Luật GDDT, THỜI ĐIỂM NHẬN là khi nào?",
     "options": [
-      "14h00 ngày 11/10 (tính tròn 24 giờ sau thời điểm Công ty A bấm nút gửi email)",
-      "14h00 ngày 10/10 (thời điểm thông điệp nhập vào hệ thống thông tin Công ty B chỉ định)",
-      "09h00 ngày 11/10 (thời điểm nhân viên Công ty B bật máy tính và mở email ra đọc)",
-      "Chưa được tính là đã nhận nếu Công ty B chưa gửi bản thư giấy xác nhận phản hồi"
+      "14h00 ngày 11/10 (sau tròn 24 giờ kể từ lúc gửi)",
+      "14h00 ngày 10/10 (lúc thông điệp vào hệ thống Công ty B chỉ định)",
+      "09h00 ngày 11/10 (thời điểm nhân viên Công ty B mở email ra đọc)",
+      "Không được coi là đã nhận nếu Công ty B chưa gửi thư giấy xác nhận"
     ],
     "correct": [
       1
@@ -4865,10 +4871,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm216",
     "question": "Ông Hùng và bà Lan tự thỏa thuận chuyển nhượng một mảnh đất thổ cư bằng cách trao đổi email có đính kèm chữ ký điện tử rồi yêu cầu cơ quan chức năng công nhận giao dịch theo Luật GDDT 51/2005/QH11. Kết luận pháp lý nào đúng?",
     "options": [
-      "Hợp đồng tự động có đầy đủ hiệu lực pháp lý để sang tên sổ đỏ ngay mà không cần công chứng",
-      "Hợp đồng được công nhận hiệu lực hoàn toàn nếu sử dụng máy chủ email đặt tại lãnh thổ Việt Nam",
-      "Hai bên chỉ cần gắn thêm biểu tượng xác nhận của Bộ Công Thương vào email là đủ sang tên sổ đỏ",
-      "Không áp dụng Luật GDDT 51/2005 vì cấp giấy chứng nhận quyền sử dụng đất, BĐS thuộc loại trừ"
+      "Hợp đồng tự động có hiệu lực sang tên sổ đỏ ngay lập tức không cần công chứng",
+      "Hợp đồng có hiệu lực nếu sử dụng máy chủ email đặt tại Việt Nam",
+      "Chỉ cần gắn thêm logo Bộ Công Thương vào email là đủ sang tên sổ đỏ",
+      "Không áp dụng Luật GDDT 51/2005 vì BĐS thuộc diện loại trừ tại Điều 1"
     ],
     "correct": [
       3
@@ -4887,10 +4893,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm217",
     "question": "Công ty thời trang X tự xây dựng website `thoitrangx.vn` chỉ để bán các sản phẩm quần áo do chính công ty sản xuất (không cho bên thứ ba mở gian hàng). Theo Nghị định 52/2013/NĐ-CP, công ty X phải làm thủ tục gì với Bộ Công Thương?",
     "options": [
-      "Không cần làm thủ tục thông báo vì công ty chỉ bán hàng tự sản xuất",
-      "Nộp hồ sơ xin cấp giấy phép trung gian thanh toán tại Ngân hàng Nhà nước",
-      "Làm thủ tục THÔNG BÁO website TMĐT bán hàng trên cổng Bộ Công Thương",
-      "Làm thủ tục ĐĂNG KÝ sàn giao dịch TMĐT cung cấp dịch vụ với Bộ Công Thương"
+      "Không cần thông báo vì công ty chỉ bán hàng của chính mình",
+      "Xin giấy phép trung gian thanh toán của Ngân hàng Nhà nước",
+      "Thủ tục thông báo website TMĐT bán hàng với Bộ Công Thương",
+      "Làm thủ tục ĐĂNG KÝ sàn giao dịch TMĐT với Bộ Công Thương"
     ],
     "correct": [
       2
@@ -4909,10 +4915,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm218",
     "question": "Một startup xây dựng website `chohangxanh.vn` cho phép hàng trăm hợp tác xã và nông dân tự mở gian hàng, đăng bán nông sản trực tiếp cho người mua và startup thu phí duy trì gian hàng. Theo Nghị định 52/2013/NĐ-CP, startup này phải làm thủ tục gì với Bộ Công Thương?",
     "options": [
-      "Làm thủ tục ĐĂNG KÝ website cung cấp dịch vụ TMĐT với Bộ Công Thương",
-      "Chỉ cần hoàn tất đăng ký tên miền quốc gia .vn với VNNIC là được chạy",
-      "Hoạt động nông sản không thuộc phạm vi điều chỉnh của NĐ 52/2013/NĐ-CP",
-      "Chỉ cần làm thủ tục Thông báo website TMĐT bán hàng thông thường là đủ"
+      "Làm thủ tục đăng ký website dịch vụ TMĐT với Bộ Công Thương",
+      "Chỉ cần đăng ký tên miền .vn với VNNIC là được phép hoạt động ngay",
+      "Không thuộc phạm vi điều chỉnh của Nghị định 52/2013/NĐ-CP",
+      "Chỉ cần làm thủ tục Thông báo website TMĐT bán hàng thông thường"
     ],
     "correct": [
       0
@@ -4931,10 +4937,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm219",
     "question": "Trong vụ tranh chấp hợp đồng mua bán hàng hóa B2B, Công ty B cho rằng hợp đồng ký kết qua hệ thống đặt hàng điện tử không có bản giấy đóng dấu đỏ nên 'vô hiệu, không có giá trị pháp lý'. Lập luận này của Công ty B đúng hay sai theo Luật GDDT?",
     "options": [
-      "SAI — theo Điều 11 và 34 Luật GDDT, hợp đồng không bị phủ nhận giá trị chỉ vì ở dạng dữ liệu",
-      "ĐÚNG — hợp đồng điện tử chỉ mang giá trị tham khảo nội bộ, không có hiệu lực ràng buộc nghĩa vụ",
-      "ĐÚNG — mọi hợp đồng thương mại B2B tại Việt Nam đều bắt buộc in bản giấy đóng dấu mới hiệu lực",
-      "SAI — nhưng hợp đồng điện tử chỉ được công nhận hiệu lực khi tổng giá trị dưới 1 triệu đồng"
+      "SAI — theo Điều 11 và 34 Luật GDDT, hợp đồng không vô hiệu chỉ vì ở dạng điện tử",
+      "ĐÚNG — hợp đồng điện tử chỉ có giá trị tham khảo, không có giá trị ràng buộc nghĩa vụ",
+      "ĐÚNG — mọi hợp đồng thương mại tại Việt Nam đều bắt buộc in ra giấy mới có hiệu lực",
+      "SAI — chỉ đúng khi giá trị hợp đồng nhỏ hơn 1 triệu đồng"
     ],
     "correct": [
       0
@@ -4953,10 +4959,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm220",
     "question": "Một cá nhân phát hiện một thương hiệu trà sữa nổi tiếng ở nước ngoài sắp mở chuỗi tại Việt Nam nên nhanh tay đăng ký sẵn tên miền trùng nhãn hiệu đó rồi chào bán lại cho hãng với giá 2 tỷ đồng (không hề kinh doanh liên quan). Hãng trà sữa có thể dựa vào cơ chế quốc tế nào để đòi lại tên miền?",
     "options": [
-      "Chấp nhận đàm phán trả 2 tỷ đồng vì pháp luật quốc tế chưa có cơ chế xử lý tranh chấp tên miền",
-      "Khởi kiện theo chính sách UDRP tại WIPO để chứng minh hành vi đầu cơ tên miền dụng ý xấu",
-      "Gửi đơn khiếu nại tranh chấp tên miền lên hệ thống thanh toán bù trừ điện tử tự động ACH",
-      "Gửi yêu cầu tới mạng viễn thông SWIFT để phong tỏa tên miền và tài khoản email người đăng ký"
+      "Chấp nhận trả 2 tỷ vì pháp luật quốc tế không điều chỉnh tranh chấp tên miền",
+      "Khởi kiện tranh chấp tên miền theo chính sách UDRP tại trọng tài WIPO",
+      "Khiếu nại lên hệ thống thanh toán bù trừ tự động ACH",
+      "Yêu cầu tổ chức SWIFT phong tỏa tài khoản email của người đăng ký"
     ],
     "correct": [
       1
@@ -4975,10 +4981,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm221",
     "question": "Một website bán mỹ phẩm thu thập số điện thoại, địa chỉ nhà và email của 20.000 khách hàng khi họ đặt mua hàng. Sau đó chủ website bán toàn bộ danh sách này cho một công ty bất động sản gọi điện chào bán đất mà không hề xin phép khách hàng. Hành vi này vi phạm quy định cốt lõi nào trong NĐ 52/2013/NĐ-CP?",
     "options": [
-      "Vi phạm nghĩa vụ bảo vệ thông tin cá nhân khi chia sẻ sai mục đích mà chưa được khách đồng ý",
-      "Không vi phạm quy định pháp luật nào vì khách hàng đã tự nguyện nhập thông tin lúc đặt hàng",
-      "Vi phạm quy chuẩn kỹ thuật về thiết lập bảng mã tiếng Việt UTF-8 trong cơ sở dữ liệu MySQL",
-      "Vi phạm quy định bắt buộc về tối ưu tốc độ tải trang chủ website thương mại điện tử dưới 3 giây"
+      "Vi phạm nghĩa vụ bảo vệ thông tin cá nhân khi tự ý chia sẻ trái phép",
+      "Không vi phạm pháp luật vì khách hàng đã tự gõ thông tin khi mua hàng",
+      "Vi phạm quy chuẩn bảng mã UTF-8 trong cơ sở dữ liệu MySQL",
+      "Vi phạm quy định về tốc độ tải trang web dưới 3 giây"
     ],
     "correct": [
       0
@@ -4997,10 +5003,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm222",
     "question": "Ông Tùng gửi email đề nghị bán lô hàng giá ưu đãi cho đối tác lúc 08h00 sáng; nhưng lúc 08h02 ông phát hiện gõ nhầm thiếu một số 0 (từ 500 triệu thành 50 triệu). Nếu hệ thống email công ty đối tác đang bảo trì nên email chào hàng chưa vào hộp thư đến cho tới 08h15, còn ông Tùng gọi điện trực tiếp báo hủy đề nghị cho giám đốc đối tác lúc 08h05, thì việc thu hồi đề nghị có hiệu lực không?",
     "options": [
-      "KHÔNG có hiệu lực — vì Luật GDDT nghiêm cấm dùng cuộc gọi điện thoại để báo thu hồi đề nghị",
-      "KHÔNG có hiệu lực — vì đã bấm gửi lúc 08h00 nên bên chào hàng không bao giờ được phép rút lại",
-      "CÓ hiệu lực — vì thông báo thu hồi (08h05) đến trước khi đối tác nhận email đề nghị (08h15)",
-      "CÓ hiệu lực thu hồi — nhưng ông Tùng vẫn bắt buộc phải giao bán toàn bộ lô hàng giá 50 triệu"
+      "KHÔNG có hiệu lực — vì Luật GDDT cấm sử dụng điện thoại để thông báo thu hồi",
+      "KHÔNG có hiệu lực — vì đã bấm nút gửi lúc 08h00 nên tuyệt đối không bao giờ được thu hồi",
+      "CÓ hiệu lực — vì thông báo thu hồi (08h05) đến trước khi đối tác nhận đề nghị (08h15)",
+      "CÓ hiệu lực nhưng ông Tùng vẫn phải bán lô hàng giá 50 triệu"
     ],
     "correct": [
       2
@@ -5019,10 +5025,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm223",
     "question": "Một doanh nghiệp lập website bán đồ gia dụng nhưng trên toàn bộ website KHÔNG công bố tên công ty, địa chỉ trụ sở, mã số thuế, số điện thoại liên hệ, giá bán niêm yết và chính sách đổi trả, đồng thời chưa thông báo với Bộ Công Thương. Rủi ro pháp lý trực tiếp là gì?",
     "options": [
-      "Không gặp rủi ro pháp lý nào miễn là website bán hàng đã được cài đặt chứng chỉ bảo mật HTTPS",
-      "Cơ quan quản lý nhà nước chỉ gửi văn bản nhắc nhở nếu phát sinh đơn hàng từ khách nước ngoài",
-      "Doanh nghiệp chỉ bị coi là vi phạm quy định thương mại điện tử nếu doanh thu vượt 100 tỷ đồng",
-      "Vi phạm nghĩa vụ lập website TMĐT bán hàng theo NĐ 52/2013/NĐ-CP và bị xử phạt hành chính"
+      "Không sao cả miễn là website có cài chứng chỉ HTTPS",
+      "Chỉ bị nhắc nhở nếu khách hàng đến từ nước ngoài",
+      "Chỉ vi phạm nếu doanh thu vượt quá 100 tỷ đồng/năm",
+      "Vi phạm Nghị định 52/2013 và bị xử phạt hành chính"
     ],
     "correct": [
       3
@@ -5041,10 +5047,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm224",
     "question": "Một cá nhân tự soạn thảo bản di chúc phân chia tài sản trên máy tính, ký bằng chữ ký số cá nhân rồi gửi email lưu trên hộp thư của con cái và yêu cầu công nhận di chúc có giá trị pháp lý theo Luật Giao dịch điện tử 51/2005/QH11. Phán quyết chuẩn là gì?",
     "options": [
-      "Di chúc điện tử này chỉ có giá trị pháp lý nếu được ký qua giao thức thanh toán SET",
-      "Không thuộc phạm vi Luật GDDT 51/2005 vì Điều 1 loại trừ rõ các văn bản về thừa kế",
-      "Di chúc chỉ có hiệu lực nếu được gửi qua sàn giao dịch TMĐT đã đăng ký Bộ Công Thương",
-      "Di chúc điện tử này có giá trị pháp lý tuyệt đối tương đương bản di chúc có công chứng"
+      "Chỉ có hiệu lực nếu sử dụng giao thức thanh toán SET",
+      "Không áp dụng Luật GDDT 51/2005 vì Điều 1 loại trừ văn bản thừa kế",
+      "Chỉ có hiệu lực nếu gửi qua sàn giao dịch TMĐT đã đăng ký Bộ Công Thương",
+      "Có giá trị pháp lý tuyệt đối như di chúc có công chứng"
     ],
     "correct": [
       1
@@ -5063,10 +5069,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm225",
     "question": "Một công ty phần mềm bán bản quyền sách điện tử (e-book) trực tuyến bị một website lậu sao chép toàn bộ nội dung PDF rồi đăng tải công khai cho người dùng tải miễn phí để thu tiền quảng cáo. Website lậu này đã xâm phạm trực tiếp quyền pháp lý nào trong TMĐT?",
     "options": [
-      "Vi phạm nguyên tắc trung lập về thuế TMĐT của tổ chức OECD",
-      "Vi phạm quy định về thời điểm gửi nhận thông điệp dữ liệu",
-      "Xâm phạm quyền sở hữu trí tuệ, cụ thể là quyền tác giả số",
-      "Vi phạm tiêu chuẩn bảo mật dữ liệu thẻ thanh toán PCI-DSS"
+      "Vi phạm nguyên tắc trung lập về thuế của OECD",
+      "Vi phạm quy định về thời điểm gửi thông điệp dữ liệu",
+      "Xâm phạm quyền tác giả (Copyright) tác phẩm số",
+      "Vi phạm chuẩn giao thức thẻ tín dụng PCI-DSS"
     ],
     "correct": [
       2
@@ -5085,10 +5091,10 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
     "id": "tm226",
     "question": "Trên một website bán lẻ tự động, khách hàng định đặt mua 1 chiếc máy lọc không khí nhưng gõ nhầm thành 100 chiếc; website KHÔNG hề có bước hiển thị tóm tắt cho khách rà soát, sửa lỗi mà tự động chốt đơn ngay lập tức. Theo pháp luật về giao kết HĐĐT, tình huống này nhấn mạnh nghĩa vụ nào của thương nhân?",
     "options": [
-      "Phải cung cấp cơ chế cho khách rà soát, sửa lỗi nhập liệu và xác nhận lại thông tin trước khi đặt hàng",
-      "Thương nhân có quyền tự động nhân đôi số lượng sản phẩm trong giỏ hàng nhằm tối ưu hóa doanh thu",
-      "Website bán lẻ trực tuyến chỉ có nghĩa vụ hiển thị tổng số tiền thanh toán sau khi đã giao hàng",
-      "Khách hàng phải chịu 100% trách nhiệm pháp lý nhận mua đủ 100 chiếc máy trong mọi tình huống lỗi"
+      "Thương nhân phải có cơ chế cho khách rà soát, sửa lỗi và xác nhận trước khi gửi",
+      "Thương nhân có quyền tự tăng gấp đôi số lượng hàng trong giỏ để tối ưu doanh thu",
+      "Website chỉ cần hiển thị tổng số tiền sau khi giao hàng thành công",
+      "Khách hàng phải chịu 100% trách nhiệm mua đủ 100 chiếc máy trong mọi trường hợp"
     ],
     "correct": [
       0
@@ -5102,5 +5108,2946 @@ window.SUBJECT_DATA['he-thong-tmdt'].questions = [
       "SLIDE-TIKT1129"
     ],
     "explanation": "Cả Luật mẫu UNCITRAL và Nghị định 52/2013/NĐ-CP đều bảo vệ người dùng trước lỗi nhập liệu (Input Error) bằng cách bắt buộc website có bước rà soát – sửa lỗi – xác nhận rõ ràng trước khi hoàn tất đơn hàng."
+  },
+  {
+    "id": "tm227",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Tiến sĩ Tang đặt mua một chiếc máy tính xách tay tại Denn Computer. Trong những ngày chờ nhận hàng, ông liên tục nhận được email thông báo tiến độ lắp ráp máy và thời điểm đơn hàng bắt đầu được giao. Hoạt động này minh họa cho hình thức nào?",
+    "options": [
+      "Hỗ trợ khách hàng trước khi mua hàng (customer support before purchase)",
+      "Hỗ trợ khách hàng trong suốt quá trình mua hàng (customer support during purchase)",
+      "Hỗ trợ khách hàng sau khi mua hàng (customer support after purchase)",
+      "Hỗ trợ kỹ thuật bảo hành sản phẩm (technical warranty support)"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Đáp án đúng là **Hỗ trợ khách hàng trong suốt quá trình mua hàng (customer support during purchase)** vì đơn hàng đã được đặt nhưng chưa hoàn tất giao nhận; các email cập nhật trạng thái lắp ráp và thời điểm giao hàng giúp khách hàng theo dõi tiến độ thực hiện đơn hàng. Các phương án nhiễu: hỗ trợ trước khi mua (before purchase) gồm tư vấn, so sánh sản phẩm; hỗ trợ sau khi mua (after purchase) và bảo hành diễn ra sau khi khách đã nhận hàng."
+  },
+  {
+    "id": "tm228",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Công ty EcomPro trước đây vận hành nhiều website riêng lẻ cho từng nhãn hiệu. Hiện nay, công ty gộp chúng vào một website trung tâm để cung cấp thông tin chung và liên kết tới toàn bộ các trang nhãn hiệu con. Website trung tâm này được gọi là gì?",
+    "options": [
+      "Cổng thông tin (a portal)",
+      "Trung tâm mua sắm điện tử (an e-mall)",
+      "Gian hàng trực tuyến (a storefront)",
+      "Sàn giao dịch điện tử (an exchange)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Đáp án đúng là **Cổng thông tin (a portal)** — điểm truy cập trung tâm tích hợp thông tin chung, công cụ tìm kiếm và các liên kết dẫn đến nhiều website hoặc nguồn tài nguyên khác nhau. Các phương án nhiễu: e-mall tập trung nhiều cửa hàng bán lẻ độc lập để mua sắm; storefront là một gian hàng trực tuyến đơn lẻ của một doanh nghiệp; exchange là sàn giao dịch kết nối nhiều người mua và nhiều người bán."
+  },
+  {
+    "id": "tm229",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong giai đoạn kiểm thử dự án thương mại điện tử, hoạt động chạy thử nhằm đảm bảo các mô-đun chức năng riêng lẻ trong toàn bộ hệ thống phối hợp và trao đổi dữ liệu tốt với nhau được gọi là gì?",
+    "options": [
+      "Kiểm thử đơn vị độc lập (unit testing)",
+      "Kiểm thử tính khả dụng (usability testing)",
+      "Kiểm tra khả năng tương tác (integration testing)",
+      "Kiểm thử chấp nhận người dùng (acceptance testing)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Đáp án đúng là **Kiểm tra khả năng tương tác / kiểm thử tích hợp (integration testing)**, nhằm xác minh các mô-đun phần mềm (như giỏ hàng, thanh toán, quản lý kho) kết nối và hoạt động đồng bộ với nhau. Unit testing chỉ kiểm tra từng thành phần riêng lẻ; usability testing đánh giá mức độ dễ sử dụng giao diện; acceptance testing xác nhận hệ thống đáp ứng yêu cầu nghiệp vụ của khách hàng trước khi bàn giao."
+  },
+  {
+    "id": "tm230",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo nghiên cứu về thiết kế website thương mại điện tử (quy tắc điều hướng trong giáo trình Efraim Turban), người truy cập website nên tìm thấy thông tin họ quan tâm trong điều kiện nào sau đây?",
+    "options": [
+      "Chỉ với một lần nhấp chuột duy nhất (within 1 click)",
+      "Nhiều hơn 3 lần nhấp chuột liên tiếp (more than 3 clicks)",
+      "Trong vòng 10 phút tìm kiếm hoặc ít hơn (within 10 minutes or less)",
+      "Trong vòng 3 lần nhấp chuột (within 3 clicks)"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Đáp án đúng là **Trong vòng 3 lần nhấp chuột (within 3 clicks)** — tuân theo quy tắc nổi tiếng **3-click rule** trong thiết kế web: người dùng không nên phải nhấp chuột quá 3 lần để đi từ trang chủ tới thông tin hoặc sản phẩm mong muốn, nếu không tỷ lệ rời bỏ trang sẽ tăng cao. Yêu cầu 1 click là quá hẹp với website nhiều danh mục, còn hơn 3 clicks hoặc tới 10 phút đều gây trải nghiệm kém.",
+    "examNote": "Ghi nhớ quy tắc chuẩn 3-click rule trong sách Efraim Turban & đề LMS NEU: người dùng cần tìm được thông tin quan tâm trong vòng 3 lần nhấp chuột (within 3 clicks). Đọc kỹ phương án để tránh nhầm với 'hơn 3 cái nhấp chuột' hoặc 'chỉ 1 cái nhấp chuột'."
+  },
+  {
+    "id": "tm231",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong kiến trúc của một cửa hàng trực tuyến B2C, chức năng đảm nhiệm việc hiển thị và cung cấp đầy đủ thông tin sản phẩm cho khách hàng thông qua trình duyệt web được gọi là gì?",
+    "options": [
+      "Chức năng giới thiệu sản phẩm (product presentation function)",
+      "Chức năng thực hiện đơn hàng (order fulfillment function)",
+      "Chức năng xử lý thanh toán (payment processing function)",
+      "Chức năng quản trị quan hệ khách hàng (CRM function)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Đáp án đúng là **Chức năng giới thiệu sản phẩm (product presentation function)**, cho phép trình bày danh mục, hình ảnh, mô tả, thông số kỹ thuật và giá bán sản phẩm tới người mua qua trình duyệt web. Order fulfillment xử lý đóng gói và giao nhận; payment processing xử lý giao dịch tài chính; CRM quản lý tương tác và dữ liệu khách hàng lâu dài."
+  },
+  {
+    "id": "tm232",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một chợ điện tử (e-market) đóng vai trò trung gian liên kết trực tiếp nhiều người mua và nhiều người bán với nhau để thực hiện giao dịch được gọi là gì?",
+    "options": [
+      "Cửa hàng bán lẻ trực tuyến (e-tailer)",
+      "Cổng thông tin doanh nghiệp (corporate portal)",
+      "Sàn giao dịch điện tử (exchange)",
+      "Hệ thống mua sắm riêng (private e-procurement)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Đáp án đúng là **Sàn giao dịch điện tử (exchange)** — mô hình thị trường điện tử nhiều người mua - nhiều người bán (many-to-many e-marketplace) cho phép các bên khớp lệnh và giao dịch trực tiếp. E-tailer là mô hình một người bán - nhiều người mua; corporate portal là cổng thông tin nội bộ/đối tác; private e-procurement là hệ thống một người mua - nhiều nhà cung cấp."
+  },
+  {
+    "id": "tm233",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi khách hàng đang xem một mẫu điện thoại tầm trung trên website bán hàng, hệ thống gợi ý các phiên bản liên quan có mức giá cao hơn kèm chất lượng và tính năng vượt trội hơn. Đây là kỹ thuật bán hàng nào?",
+    "options": [
+      "Bán chéo sản phẩm liên quan (cross-selling)",
+      "Bán nâng cấp sản phẩm (up-selling)",
+      "Bán kèm theo gói ưu đãi (bundle selling)",
+      "Bán thanh lý hàng tồn kho (clearance selling)"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Đáp án đúng là **Bán nâng cấp sản phẩm (up-selling)** — thuyết phục khách hàng chọn phiên bản cao cấp hơn, nhiều tính năng và giá cao hơn so với sản phẩm đang cân nhắc. Cross-selling là gợi ý mua thêm sản phẩm bổ trợ khác loại (như ốp lưng, tai nghe); bundle selling là gom nhiều món bán chung một giá; clearance selling là giảm giá xả hàng tồn."
+  },
+  {
+    "id": "tm234",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Toàn bộ các dịch vụ và quy trình hậu cần nhằm đảm bảo khách hàng nhận được đúng sản phẩm đã đặt mua qua mạng trong khoảng thời gian đã cam kết được gọi là gì?",
+    "options": [
+      "Quản trị danh mục điện tử (e-catalog management)",
+      "Tiếp thị liên kết trực tuyến (affiliate marketing)",
+      "Xác thực thanh toán điện tử (payment verification)",
+      "Thực hiện đơn hàng (order fulfillment)"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Đáp án đúng là **Thực hiện đơn hàng (order fulfillment)**, bao gồm tiếp nhận đơn, kiểm tra tồn kho, lấy hàng, đóng gói, vận chuyển và giao tận tay khách hàng đúng hạn cam kết. E-catalog management quản lý thông tin hàng hóa; affiliate marketing là quảng bá qua đối tác; payment verification chỉ xác minh giao dịch thanh toán."
+  },
+  {
+    "id": "tm235",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi đánh giá và lựa chọn gói phần mềm ứng dụng thương mại điện tử, tiêu chí xem xét khả năng thu thập, lưu trữ, truy xuất thông tin cũng như cấu trúc cơ sở dữ liệu thuộc nhóm nào?",
+    "options": [
+      "Yêu cầu thông tin (information requirements)",
+      "Khả năng mở rộng hệ thống (scalability)",
+      "Tính thân thiện với người dùng (user friendliness)",
+      "Khả năng tương thích phần cứng (hardware compatibility)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Đáp án đúng là **Yêu cầu thông tin (information requirements)**, tập trung đánh giá cách gói ứng dụng tổ chức cấu trúc cơ sở dữ liệu, thu thập, lưu trữ, xử lý và truy xuất thông tin phục vụ quản trị. Scalability đo khả năng mở rộng quy mô; user friendliness đánh giá độ dễ sử dụng; hardware compatibility kiểm tra sự tương thích thiết bị vật lý."
+  },
+  {
+    "id": "tm236",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi thẩm định một gói giải pháp thương mại điện tử, tiêu chí đánh giá khả năng mở rộng hệ thống theo nhiều chiều để đáp ứng lưu lượng lớn hơn và cung cấp thêm nhiều sản phẩm, dịch vụ mới là gì?",
+    "options": [
+      "Tính khả dụng giao diện (usability)",
+      "Yêu cầu thông tin dữ liệu (information requirements)",
+      "Khả năng mở rộng (scalability)",
+      "Tính bảo mật hệ thống (system security)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Đáp án đúng là **Khả năng mở rộng (scalability)** — năng lực mở rộng quy mô hệ thống (cả về hạ tầng, số lượng người dùng lẫn danh mục sản phẩm/dịch vụ mới) mà vẫn duy trì hiệu năng ổn định. Usability liên quan đến trải nghiệm thao tác; information requirements liên quan đến cấu trúc dữ liệu; system security liên quan đến an toàn thông tin."
+  },
+  {
+    "id": "tm237",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong phân loại quản trị nội dung doanh nghiệp thương mại điện tử, những tài liệu và dữ liệu tuyệt mật không bao giờ được phép truy cập qua môi trường web thuộc loại nội dung nào?",
+    "options": [
+      "Nội dung phổ thông công khai (commodity content)",
+      "Thông tin nội bộ cục bộ (local content)",
+      "Nội dung dành cho thành viên (member content)",
+      "Nội dung cao cấp trả phí (premium content)"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Đáp án đúng là **Thông tin nội bộ cục bộ (local content)** — các nội dung lưu trữ cục bộ chỉ phục vụ nội bộ và không bao giờ đưa lên truy cập qua web. Ngược lại, commodity content được cung cấp miễn phí trên web; member content dành cho người đã đăng ký tài khoản web; premium content được bán hoặc thu phí thuê bao qua web."
+  },
+  {
+    "id": "tm238",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong hoạt động thương mại điện tử, quy trình tổ chức thu hồi và vận chuyển hàng trả lại từ những khách hàng không hài lòng quay ngược về nhà cung cấp hoặc trung tâm xử lý được gọi là gì?",
+    "options": [
+      "Hậu cần đầu vào (inbound logistics)",
+      "Hậu cần đầu ra (outbound logistics)",
+      "Giao hàng chặng cuối (last-mile delivery)",
+      "Hậu cần ngược (reverse logistics)"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Đáp án đúng là **Hậu cần ngược (reverse logistics)** — dòng chảy hàng hóa đi ngược từ người tiêu dùng về lại nhà bán lẻ hoặc nhà sản xuất để đổi trả, sửa chữa, tái chế hoặc hoàn tiền. Inbound logistics là dòng nguyên vật liệu đầu vào; outbound logistics và last-mile delivery là dòng giao hàng xuôi từ kho tới tay khách hàng."
+  },
+  {
+    "id": "tm239",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Tại một website bán băng đĩa trực tuyến, mỗi khi khách hàng hoàn tất đặt mua một đĩa CD, phần mềm quản lý kho lập tức nhận được thông báo tự động rằng đĩa CD đó đã được đặt để giữ hàng và chuẩn bị xuất kho. Đây là biểu hiện của chức năng nào?",
+    "options": [
+      "Chức năng thực hiện đơn hàng (order fulfillment function)",
+      "Chức năng giới thiệu sản phẩm (product presentation function)",
+      "Chức năng tiếp thị cá nhân hóa (personalized marketing function)",
+      "Chức năng chăm sóc sau bán hàng (post-purchase support function)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Đáp án đúng là **Chức năng thực hiện đơn hàng (order fulfillment function)** vì việc tự động kết nối từ đơn đặt hàng trực tuyến sang hệ thống kho để cập nhật tồn kho, giữ hàng và xuất kho là khâu cốt lõi trong thực hiện đơn hàng. Product presentation chỉ hiển thị thông tin sản phẩm; personalized marketing đề xuất quảng cáo; post-purchase support hỗ trợ sau khi đã giao hàng."
+  },
+  {
+    "id": "tm240",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Kỹ thuật phát triển và triển khai ứng dụng thương mại điện tử cho phép kết nối đồng bộ, chia sẻ dữ liệu và tương thích giữa hệ thống nội bộ của doanh nghiệp với hệ thống của các đối tác kinh doanh được gọi là gì?",
+    "options": [
+      "Phát triển phần mềm nội bộ (in-house development)",
+      "Thuê ngoài toàn phần ứng dụng (full outsourcing)",
+      "Tích hợp ứng dụng doanh nghiệp (EAI)",
+      "Chuyển đổi số cục bộ từng phòng ban (siloed digitization)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Đáp án đúng là **Tích hợp ứng dụng doanh nghiệp (Enterprise Application Integration - EAI)**, sử dụng kiến trúc middleware/giao diện chuẩn để liên kết đồng bộ các ứng dụng TMĐT với hệ thống ERP, kho vận nội bộ và hệ thống của các đối tác. In-house development và full outsourcing là phương thức xây dựng phần mềm; siloed digitization tạo ra các hệ thống rời rạc, thiếu đồng bộ."
+  },
+  {
+    "id": "tm241",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo kinh nghiệm quản trị dự án thương mại điện tử trong doanh nghiệp, yếu tố nào sau đây đóng vai trò quan trọng nhất để đảm bảo triển khai dự án TMĐT thành công?",
+    "options": [
+      "Đầu tư ngân sách tối đa cho hạ tầng máy chủ mới nhất",
+      "Sự phối hợp giữa chuyên gia công nghệ, kinh doanh và thương mại điện tử",
+      "Giao toàn quyền quyết định thiết kế cho bộ phận công nghệ thông tin",
+      "Sao chép nguyên mẫu giao diện của đối thủ dẫn đầu thị trường"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Đáp án đúng là **Sự phối hợp giữa chuyên gia công nghệ, kinh doanh và thương mại điện tử** vì dự án TMĐT vừa mang tính kỹ thuật vừa gắn chặt với mô hình kinh doanh và trải nghiệm thị trường. Chỉ đầu tư hạ tầng đắt tiền, giao khoán hoàn toàn cho bộ phận CNTT hay sao chép đối thủ đều dễ dẫn đến hệ thống xa rời nhu cầu kinh doanh thực tế."
+  },
+  {
+    "id": "tm242",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trước khi chính thức đưa cổng thương mại điện tử mới vào vận hành, ban giám đốc và nhân viên kinh doanh của công ty ViệtMart trực tiếp chạy thử các kịch bản đặt hàng, xuất hóa đơn để xác nhận hệ thống đáp ứng đúng yêu cầu nghiệp vụ đã cam kết. Hoạt động này là gì?",
+    "options": [
+      "Kiểm thử đơn vị mã nguồn (unit testing)",
+      "Kiểm thử tải trọng máy chủ (stress testing)",
+      "Kiểm thử khả năng tích hợp (integration testing)",
+      "Kiểm thử chấp nhận (acceptance testing)"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Đáp án đúng là **Kiểm thử chấp nhận (acceptance testing)** — bước kiểm thử cuối cùng do người dùng nghiệp vụ hoặc khách hàng thực hiện nhằm xác nhận hệ thống thỏa mãn đầy đủ yêu cầu kinh doanh trước khi ký nghiệm thu. Unit testing kiểm tra từng đoạn mã; stress testing kiểm tra giới hạn chịu tải; integration testing kiểm tra sự phối hợp giữa các mô-đun."
+  },
+  {
+    "id": "tm243",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Để chuẩn bị cho chiến dịch Flash Sale 11/11, đội kỹ thuật của sàn ShopVN sử dụng công cụ giả lập 50.000 người dùng truy cập và thanh toán đồng thời nhằm đo tốc độ phản hồi trang và độ ổn định máy chủ. Đây là loại kiểm thử nào?",
+    "options": [
+      "Kiểm thử hiệu năng (performance testing)",
+      "Kiểm thử tính khả dụng (usability testing)",
+      "Kiểm thử chấp nhận nghiệp vụ (acceptance testing)",
+      "Kiểm thử tính tương thích nội dung (content testing)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Đáp án đúng là **Kiểm thử hiệu năng (performance testing)**, dùng để đo thời gian phản hồi, thông lượng xử lý và mức độ ổn định của hệ thống TMĐT dưới tải lượng truy cập lớn. Usability testing đánh giá độ thân thiện giao diện; acceptance testing xác nhận yêu cầu nghiệp vụ; content testing kiểm tra tính chính xác của văn bản, hình ảnh."
+  },
+  {
+    "id": "tm244",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trước khi ra mắt ứng dụng mua sắm mới, công ty mời 20 khách hàng mục tiêu thực hiện tìm kiếm sản phẩm, lọc giá và thanh toán trên bản thử nghiệm để quan sát xem giao diện có trực quan, dễ thao tác và ít gây nhầm lẫn hay không. Đây là loại kiểm thử nào?",
+    "options": [
+      "Kiểm thử hiệu năng hệ thống (performance testing)",
+      "Kiểm thử tính khả dụng (usability testing)",
+      "Kiểm thử tích hợp mô-đun (integration testing)",
+      "Kiểm thử xâm nhập bảo mật (penetration testing)"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Đáp án đúng là **Kiểm thử tính khả dụng (usability testing)**, tập trung đánh giá trải nghiệm người dùng thực tế về độ trực quan, dễ học, dễ điều hướng và hiệu quả thao tác. Performance testing đo tốc độ/tải lượng; integration testing kiểm tra liên kết giữa các mô-đun; penetration testing kiểm tra lỗ hổng bảo mật."
+  },
+  {
+    "id": "tm245",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi đánh giá gói phần mềm thương mại điện tử, doanh nghiệp xem xét khả năng dễ dàng tùy biến quy trình khuyến mãi, thay đổi biểu mẫu và thích ứng nhanh khi mô hình kinh doanh thay đổi mà không phải xây dựng lại từ đầu. Tiêu chí này được gọi là gì?",
+    "options": [
+      "Khả năng mở rộng quy mô (scalability)",
+      "Yêu cầu thông tin dữ liệu (information requirements)",
+      "Tính linh hoạt (flexibility)",
+      "Tính thân thiện người dùng (user friendliness)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Đáp án đúng là **Tính linh hoạt (flexibility)** — khả năng phần mềm dễ dàng điều chỉnh, tùy biến chức năng và quy trình để thích ứng với thay đổi của môi trường kinh doanh. Cần phân biệt rõ với **scalability** (khả năng mở rộng về quy mô tải lượng, người dùng, danh mục); information requirements nói về cấu trúc CSDL; user friendliness nói về độ dễ sử dụng."
+  },
+  {
+    "id": "tm246",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một doanh nghiệp bán lẻ cần chọn phần mềm quản trị gian hàng trực tuyến cho đội ngũ nhân viên không chuyên về CNTT vận hành hàng ngày. Tiêu chí đánh giá giao diện trực quan, dễ học, có hướng dẫn rõ ràng và hạn chế sai sót khi thao tác thuộc nhóm nào?",
+    "options": [
+      "Khả năng tiến hóa công nghệ (technological evolution)",
+      "Khả năng mở rộng hệ thống (scalability)",
+      "Yêu cầu tích hợp dữ liệu (information requirements)",
+      "Tính thân thiện với người dùng (user friendliness)"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Đáp án đúng là **Tính thân thiện với người dùng (user friendliness)** — tiêu chí đánh giá mức độ dễ sử dụng, dễ học, trực quan và hỗ trợ thao tác thuận tiện cho người vận hành lẫn khách hàng. Technological evolution đánh giá lộ trình nâng cấp công nghệ; scalability đánh giá khả năng mở rộng quy mô; information requirements đánh giá cấu trúc và truy xuất dữ liệu."
+  },
+  {
+    "id": "tm247",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong quá trình lựa chọn nhà cung cấp giải pháp thương mại điện tử, doanh nghiệp kiểm tra xem phần mềm có lộ trình cập nhật phiên bản mới, hỗ trợ các chuẩn công nghệ tương lai (như API mở, thanh toán di động, AI) để tránh bị lạc hậu hay không. Đây là tiêu chí nào?",
+    "options": [
+      "Khả năng tiến hóa công nghệ (technological evolution)",
+      "Tính thân thiện với người dùng (user friendliness)",
+      "Yêu cầu thông tin nội bộ (information requirements)",
+      "Tính khả dụng giao diện (interface usability)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Đáp án đúng là **Khả năng tiến hóa công nghệ (technological evolution)** — đánh giá khả năng gói ứng dụng cập nhật, thích nghi và tích hợp các tiến bộ công nghệ mới theo thời gian mà không trở nên lỗi thời. User friendliness và interface usability tập trung vào trải nghiệm sử dụng; information requirements tập trung vào quản lý và cấu trúc dữ liệu."
+  },
+  {
+    "id": "tm248",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi khách hàng thêm một chiếc máy ảnh kỹ thuật số vào giỏ hàng trên website PhotoHub, hệ thống tự động hiển thị mục 'Thường được mua cùng' gợi ý thêm thẻ nhớ tốc độ cao, chân máy và túi chống sốc. Đây là kỹ thuật gì?",
+    "options": [
+      "Bán nâng cấp sản phẩm (up-selling)",
+      "Định giá động theo nhu cầu (dynamic pricing)",
+      "Bán chéo sản phẩm (cross-selling)",
+      "Đấu giá trực tuyến ngược (reverse auction)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Đáp án đúng là **Bán chéo sản phẩm (cross-selling)** — gợi ý khách hàng mua thêm các sản phẩm bổ trợ có liên quan đến món hàng đang chọn (máy ảnh kèm thẻ nhớ, túi đựng). Phân biệt với **up-selling** là gợi ý chuyển sang phiên bản máy ảnh đắt tiền và cao cấp hơn; dynamic pricing là thay đổi giá linh hoạt; reverse auction là đấu giá giảm dần."
+  },
+  {
+    "id": "tm249",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Website bán đồ nội thất HomeDecor cung cấp bảng so sánh chất liệu gỗ, công cụ đo kích thước phòng 3D, đánh giá từ người mua trước và chatbot tư vấn thông số để khách hàng cân nhắc trước khi quyết định đặt hàng. Hoạt động này thuộc giai đoạn hỗ trợ nào?",
+    "options": [
+      "Hỗ trợ trong quá trình mua hàng (during-purchase support)",
+      "Hỗ trợ trước khi mua hàng (pre-purchase support)",
+      "Hỗ trợ sau khi mua hàng (post-purchase support)",
+      "Hỗ trợ thực hiện đơn hàng (order fulfillment support)"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Đáp án đúng là **Hỗ trợ trước khi mua hàng (pre-purchase support)** vì toàn bộ công cụ so sánh, tư vấn và đánh giá đều nhằm giúp khách hàng tìm kiếm thông tin và ra quyết định chọn mua sản phẩm. During-purchase support diễn ra khi đang đặt và chờ giao hàng; post-purchase support diễn ra sau khi khách nhận hàng; order fulfillment thuộc khâu giao nhận."
+  },
+  {
+    "id": "tm250",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Sau khi giao thành công máy lọc không khí cho khách hàng, công ty AirPure gửi email hướng dẫn lắp màng lọc, kích hoạt bảo hành điện tử và cung cấp kênh tiếp nhận yêu cầu đổi trả hoặc sửa chữa. Đây là hình thức hỗ trợ nào?",
+    "options": [
+      "Hỗ trợ trước khi mua hàng (pre-purchase support)",
+      "Hỗ trợ trong quá trình đặt hàng (during-purchase support)",
+      "Hỗ trợ tìm kiếm thông tin sản phẩm (product search support)",
+      "Hỗ trợ sau khi mua hàng (post-purchase support)"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Đáp án đúng là **Hỗ trợ sau khi mua hàng (post-purchase support)** — bao gồm hướng dẫn sử dụng, bảo hành, bảo trì, giải quyết khiếu nại và đổi trả sau khi giao dịch mua bán đã hoàn tất giao nhận. Pre-purchase và product search hỗ trợ giai đoạn tìm hiểu sản phẩm; during-purchase hỗ trợ trong lúc đặt hàng và theo dõi giao vận."
+  },
+  {
+    "id": "tm251",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong mô hình vận hành doanh nghiệp thương mại điện tử, các hoạt động tương tác trực tiếp với khách hàng như hiển thị danh mục sản phẩm, giỏ hàng điện tử, tư vấn trực tuyến và giao diện thanh toán thuộc nhóm nào?",
+    "options": [
+      "Hoạt động tiền sảnh / giao diện khách hàng (front-office operations)",
+      "Hoạt động hậu trường / xử lý nội bộ (back-office operations)",
+      "Hoạt động hậu cần thu hồi hàng lỗi (reverse logistics operations)",
+      "Hoạt động quản trị kho bãi vật lý (warehouse operations)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Đáp án đúng là **Hoạt động tiền sảnh / giao diện khách hàng (front-office operations)** — nơi doanh nghiệp tiếp xúc trực tiếp với khách hàng qua website/ứng dụng (danh mục, giỏ hàng, thanh toán, chăm sóc khách hàng). Ngược lại, back-office operations, warehouse operations và reverse logistics là các hoạt động xử lý phía sau không hiển thị trực tiếp tới khách."
+  },
+  {
+    "id": "tm252",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong quy trình vận hành một sàn thương mại điện tử, các hoạt động diễn ra phía sau như kiểm soát tồn kho, đóng gói tại nhà kho, đối soát kế toán và điều phối đội xe vận chuyển thuộc nhóm hoạt động nào?",
+    "options": [
+      "Hoạt động tiền sảnh tiếp xúc khách hàng (front-office operations)",
+      "Hoạt động quảng bá thương hiệu trực tuyến (online branding operations)",
+      "Hoạt động hậu trường nội bộ (back-office operations)",
+      "Hoạt động giới thiệu danh mục sản phẩm (product presentation operations)"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Đáp án đúng là **Hoạt động hậu trường nội bộ (back-office operations)** — bao gồm quản lý kho, đóng gói, vận chuyển, kế toán và mua hàng, không tương tác trực tiếp trên giao diện với khách nhưng quyết định khả năng hoàn tất đơn hàng. Front-office, online branding và product presentation đều là các hoạt động hướng ra phía khách hàng."
+  },
+  {
+    "id": "tm253",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một tạp chí tài chính trực tuyến cho phép mọi độc giả đọc miễn phí tin tức thị trường cơ bản, nhưng yêu cầu trả phí thuê bao để truy cập các báo cáo phân tích chuyên sâu và bộ dữ liệu độc quyền. Các báo cáo thu phí đó thuộc loại nội dung nào?",
+    "options": [
+      "Nội dung phổ thông miễn phí (commodity content)",
+      "Nội dung cao cấp trả phí (premium content)",
+      "Thông tin nội bộ cục bộ (local content)",
+      "Nội dung trao đổi cộng đồng (community content)"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Đáp án đúng là **Nội dung cao cấp trả phí (premium content)** — thông tin có giá trị gia tăng cao, chuyên sâu hoặc độc quyền mà người dùng phải trả phí để truy cập. Commodity content là thông tin phổ thông miễn phí (như tin tức cơ bản); local content không bao giờ đưa lên web; community content do người dùng đóng góp thảo luận."
+  },
+  {
+    "id": "tm254",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Thay vì vận hành một cửa hàng đơn lẻ của riêng mình, tập đoàn MegaShop xây dựng một website tập hợp hàng trăm gian hàng độc lập của nhiều thương hiệu bán lẻ khác nhau dưới cùng một địa chỉ truy cập chung. Mô hình này được gọi là gì?",
+    "options": [
+      "Gian hàng trực tuyến đơn lẻ (electronic storefront)",
+      "Cổng mua sắm nội bộ doanh nghiệp (private e-procurement)",
+      "Sàn đấu giá ngược B2B (reverse auction exchange)",
+      "Trung tâm mua sắm điện tử (electronic mall / e-mall)"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Đáp án đúng là **Trung tâm mua sắm điện tử (electronic mall / e-mall)** — tập hợp nhiều cửa hàng trực tuyến độc lập dưới một mái nhà chung trên Internet, tương tự trung tâm thương mại truyền thống. Electronic storefront chỉ là một cửa hàng của một đơn vị duy nhất; private e-procurement và reverse auction thuộc lĩnh vực mua sắm B2B."
+  },
+  {
+    "id": "tm255",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong hoạt động mua sắm điện tử (e-procurement), một tập đoàn xây dựng đăng tải yêu cầu mua 5.000 tấn thép lên hệ thống đấu thầu trực tuyến để nhiều nhà cung cấp cạnh tranh chào giá thấp dần nhằm giành hợp đồng. Đây là hình thức gì?",
+    "options": [
+      "Đấu giá ngược (reverse auction)",
+      "Đấu giá xuôi truyền thống (forward auction)",
+      "Bán chéo sản phẩm B2B (B2B cross-selling)",
+      "Mua sắm qua danh mục cố định (fixed-price catalog buying)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Đáp án đúng là **Đấu giá ngược (reverse auction)** — hình thức phổ biến trong mua sắm điện tử B2B, nơi một người mua đưa ra yêu cầu và nhiều nhà cung cấp cạnh tranh hạ giá chào thầu xuống mức thấp nhất. Forward auction là nhiều người mua cạnh tranh đẩy giá lên cao; fixed-price catalog mua theo giá niêm yết sẵn; cross-selling là gợi ý sản phẩm bổ trợ."
+  },
+  {
+    "id": "tm256",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một startup thời trang có ngân sách ban đầu hạn chế và không có đội ngũ lập trình viên riêng nên chọn trả phí thuê bao hàng tháng cho một nền tảng TMĐT dựng sẵn (như Shopify/Haravan) để mở cửa hàng trực tuyến trong 2 ngày. Phương thức phát triển hệ thống này là gì?",
+    "options": [
+      "Tự phát triển nội bộ hoàn toàn (insourcing / in-house development)",
+      "Thuê giải pháp phần mềm sẵn có (leasing / SaaS)",
+      "Thuê gia công lập trình riêng biệt (custom outsourcing)",
+      "Tích hợp ứng dụng doanh nghiệp quy mô lớn (EAI)"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Đáp án đúng là **Thuê giải pháp phần mềm sẵn có (leasing / SaaS)** — doanh nghiệp trả phí định kỳ để sử dụng nền tảng TMĐT đã xây dựng sẵn, giúp triển khai nhanh, chi phí đầu tư ban đầu thấp và không cần đội ngũ CNTT riêng. Insourcing là tự lập trình bằng nhân sự nội bộ; custom outsourcing là thuê đối tác viết phần mềm riêng; EAI là tích hợp các hệ thống doanh nghiệp."
+  },
+  {
+    "id": "tm257",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Chuỗi bán lẻ thời trang Việt Tiến duy trì hơn 1.000 cửa hàng vật lý trên toàn quốc đồng thời vận hành website bán hàng trực tuyến và gian hàng trên sàn Shopee. Mô hình kinh doanh của doanh nghiệp này thuộc loại nào?",
+    "options": [
+      "Doanh nghiệp thuần túy truyền thống - Brick-and-mortar",
+      "Doanh nghiệp kết hợp truyền thống và trực tuyến - Click-and-mortar",
+      "Doanh nghiệp thuần túy trực tuyến không cửa hàng - Pure-play",
+      "Doanh nghiệp môi giới trung gian trực tuyến - Virtual broker"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Click-and-mortar (còn gọi là Brick-and-click) là mô hình doanh nghiệp kết hợp vận hành đồng thời cả kênh cửa hàng vật lý truyền thống lẫn kênh thương mại điện tử trực tuyến."
+  },
+  {
+    "id": "tm258",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khán giả đang xem chương trình giới thiệu đồ gia dụng trên truyền hình tương tác VTVcab có thể dùng điều khiển từ xa bấm nút đặt mua sản phẩm ngay trên màn hình TV. Hình thức giao dịch này được gọi là gì?",
+    "options": [
+      "Thương mại qua mạng Internet - i-Commerce",
+      "Kinh doanh hợp tác điện tử - c-Business",
+      "Thương mại qua truyền hình tương tác - t-Commerce",
+      "Thương mại qua thiết bị di động - m-Commerce"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "t-Commerce (Television Commerce) là hình thức thương mại điện tử cho phép người xem tương tác và đặt mua hàng hóa, dịch vụ trực tiếp thông qua hệ thống truyền hình kỹ thuật số tương tác."
+  },
+  {
+    "id": "tm259",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Website ChemConnect.com chỉ tập trung cung cấp tin tức chuyên ngành, danh mục nhà cung cấp và sàn giao dịch riêng cho các doanh nghiệp thuộc ngành công nghiệp hóa chất toàn cầu. Đây là ví dụ điển hình của loại cổng thông tin nào?",
+    "options": [
+      "Cổng thông tin dọc chuyên ngành - Vertical portal (Vortal)",
+      "Cổng thông tin ngang đa lĩnh vực - Horizontal portal",
+      "Cổng thông tin nội bộ doanh nghiệp - Corporate portal",
+      "Cổng thông tin tìm kiếm đại chúng - Search portal"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Vertical portal (Vortal) là cổng thông tin dọc chuyên sâu vào một ngành nghề hoặc lĩnh vực cụ thể (như hóa chất, y tế, thép), khác với Horizontal portal cung cấp thông tin tổng hợp đa lĩnh vực."
+  },
+  {
+    "id": "tm260",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Tập đoàn Điện lực Việt Nam (EVN) đăng tải hồ sơ mời mua 5.000 máy biến áp lên hệ thống mạng đấu thầu quốc gia để các nhà sản xuất nộp hồ sơ chào giá cạnh tranh trực tuyến. Mô hình giao dịch nào đang được áp dụng?",
+    "options": [
+      "Mô hình khách hàng tự định giá - Name your own price",
+      "Mô hình mua chung theo nhóm lớn - Group purchasing",
+      "Mô hình bán hàng trực tiếp tới người dùng - Direct marketing",
+      "Mô hình đấu thầu mua sắm điện tử - Electronic tendering"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Electronic tendering (đấu thầu điện tử) thường được các doanh nghiệp lớn và cơ quan chính phủ sử dụng để mời nhiều nhà cung cấp chào giá cạnh tranh trực tuyến cho các gói thầu giá trị cao."
+  },
+  {
+    "id": "tm261",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Nhà máy dệt May 10 phát sinh sự cố hỏng van hơi đột xuất nên phòng vật tư lập tức đặt mua lô phụ tùng bảo trì, sửa chữa (MROs) trên sàn B2B theo giá thị trường hiện tại mà không ký hợp đồng dài hạn. Đây là phương thức mua sắm nào?",
+    "options": [
+      "Tìm nguồn cung ứng chiến lược dài hạn - Strategic sourcing",
+      "Mua sắm giao ngay theo nhu cầu đột xuất - Spot buying",
+      "Mua sắm nguyên liệu trực tiếp theo kế hoạch - Direct sourcing",
+      "Hợp đồng cung ứng định kỳ theo chu kỳ - Systematic sourcing"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Spot buying là hoạt động mua sắm giao ngay theo giá thị trường khi phát sinh nhu cầu tức thời, thường áp dụng cho nhóm hàng hóa gián tiếp như vật tư bảo trì, sửa chữa và vận hành (MROs)."
+  },
+  {
+    "id": "tm262",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trên website của Công ty Máy tính An Phát, khách hàng chọn cấu hình PC, điền địa chỉ giao hàng, chọn phương thức vận chuyển và nhấn nút xác nhận để hệ thống tạo mã đơn hàng. Quy trình này thuộc chức năng nào trong giao dịch TMĐT?",
+    "options": [
+      "Chức năng tiếp nhận và nhập đơn hàng - Order entry function",
+      "Chức năng thanh toán điện tử trực tuyến - Electronic payment function",
+      "Chức năng hoàn tất và giao nhận hàng hóa - Order fulfillment function",
+      "Chức năng chăm sóc khách hàng sau bán - Post-sale service function"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Order entry function (chức năng nhập/tiếp nhận đơn hàng) bao gồm các bước khách hàng lựa chọn sản phẩm, nhập thông tin giao nhận và gửi yêu cầu đặt mua để hệ thống ghi nhận đơn hàng."
+  },
+  {
+    "id": "tm263",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Sau khi khách hàng thanh toán bằng thẻ Visa trên website đặt phòng Agoda và ngân hàng phát hành đã kiểm tra đủ hạn mức, bước tiếp theo để tiền thực sự được chuyển vào tài khoản của Agoda tại ngân hàng thanh toán được gọi là gì?",
+    "options": [
+      "Giai đoạn xác thực danh tính chủ thẻ - Cardholder authentication",
+      "Giai đoạn cấp phép hạn mức giao dịch - Payment authorization",
+      "Giai đoạn thanh quyết toán giao dịch - Payment settlement",
+      "Giai đoạn mã hóa thông tin thẻ tín dụng - Card encryption"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Trong thanh toán thẻ, Authorization là bước kiểm tra tính hợp lệ và giữ hạn mức, còn Settlement (thanh quyết toán) là bước luân chuyển tiền thực sự từ ngân hàng phát hành sang tài khoản người bán."
+  },
+  {
+    "id": "tm264",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Giám đốc Công ty Minh Long sử dụng loại thẻ American Express không áp đặt hạn mức chi tiêu cố định hằng tháng, nhưng hợp đồng quy định bắt buộc phải thanh toán toàn bộ 100% dư nợ vào cuối mỗi kỳ sao kê. Đây là loại thẻ nào?",
+    "options": [
+      "Thẻ tín dụng cho phép trả góp xoay vòng - Credit card",
+      "Thẻ ghi nợ trừ trực tiếp vào tài khoản - Debit card",
+      "Thẻ thông minh tích hợp ví điện tử - Smart card",
+      "Thẻ thanh toán phải tất toán cuối kỳ - Charge card"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Charge card (thẻ thanh toán/thẻ tính phí) cho phép chi tiêu trước trả tiền sau và thường không giới hạn hạn mức cứng, nhưng chủ thẻ bắt buộc phải thanh toán toàn bộ dư nợ vào cuối kỳ chứ không được trả tối thiểu xoay vòng như Credit card."
+  },
+  {
+    "id": "tm265",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Công ty Xuất nhập khẩu Cà phê Đắk Lắk cần gửi điện chuyển tiền thanh toán lô máy rang xay trị giá 250.000 USD cho đối tác tại Đức thông qua hệ thống liên ngân hàng quốc tế. Mạng lưới truyền thông tài chính nào được các ngân hàng sử dụng?",
+    "options": [
+      "Hệ thống thanh toán bù trừ tự động nội địa - ACH",
+      "Hiệp hội viễn thông tài chính liên ngân hàng - SWIFT",
+      "Hệ thống chuyển tiền điện tử tại điểm bán - EFTPOS",
+      "Mạng lưới thanh toán thẻ nội địa quốc gia - NAPAS"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "SWIFT (Society for Worldwide Interbank Financial Telecommunication) là mạng lưới viễn thông tài chính chuẩn hóa được các ngân hàng trên toàn cầu sử dụng để thực hiện các giao dịch chuyển tiền quốc tế an toàn."
+  },
+  {
+    "id": "tm266",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong quy trình thanh toán thẻ trực tuyến, nếu cửa hàng TMĐT không hoàn tất việc giao hàng và gửi yêu cầu thanh quyết toán trong thời hạn hiệu lực chuẩn của mã cấp phép (Authorization), mã này sẽ hết hạn và người bán chịu rủi ro bị từ chối thanh toán. Thời hạn này thông thường là bao lâu?",
+    "options": [
+      "Trong vòng 3 ngày kể từ khi cấp phép",
+      "Trong vòng 15 ngày kể từ khi cấp phép",
+      "Trong vòng 30 ngày kể từ khi cấp phép",
+      "Trong vòng 45 ngày kể từ khi cấp phép"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Theo quy định chuẩn trong thanh toán thẻ trực tuyến (giáo trình TIKT1129), thời hạn hiệu lực thông thường của một lần cấp phép (Authorization) là 3 ngày; nếu vượt quá, người bán cần xin cấp phép lại để tránh rủi ro thanh toán."
+  },
+  {
+    "id": "tm267",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Công ty Nội thất Hòa Phát chi ngân sách đấu giá từ khóa \"bàn làm việc văn phòng\" trên Google Ads để hiển thị ở vị trí đầu trang có gắn nhãn \"Được tài trợ\" và trả phí mỗi khi người dùng nhấp chuột. Hoạt động này thuộc phạm trù nào?",
+    "options": [
+      "Tối ưu hóa thứ hạng tìm kiếm tự nhiên - SEO",
+      "Tiếp thị lan truyền qua mạng xã hội - Viral marketing",
+      "Tiếp thị trả phí trên công cụ tìm kiếm - SEM",
+      "Tiếp thị liên kết trả hoa hồng đối tác - Affiliate marketing"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "SEM (Search Engine Marketing) là hoạt động tiếp thị trên công cụ tìm kiếm, đặc trưng bởi việc mua quảng cáo từ khóa trả phí theo lượt nhấp (PPC) để xuất hiện nổi bật, khác với SEO tập trung tối ưu kết quả tự nhiên không trả phí."
+  },
+  {
+    "id": "tm268",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi đăng ký tài khoản tại hệ thống nhà sách Fahasa, khách hàng phải tự tay tích chọn ô \"Tôi đồng ý nhận bản tin khuyến mại qua email\" thì hệ thống mới gửi thư quảng cáo. Đây là cơ chế email marketing nào?",
+    "options": [
+      "Gửi thư hàng loạt không xin phép trước - Spam email",
+      "Gửi thư mặc định và cho phép hủy sau - Opt-out email",
+      "Gửi thư tự động theo hành vi bỏ giỏ hàng - Retargeting email",
+      "Gửi thư khi có sự đồng ý chủ động - Opt-in email"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Opt-in email marketing yêu cầu khách hàng chủ động đăng ký và đồng ý nhận thông tin quảng cáo, giúp tăng tỷ lệ mở thư và tuân thủ quy định chống thư rác (khác với Opt-out mặc định gửi trước)."
+  },
+  {
+    "id": "tm269",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi độc giả nhấp chuột chuyển từ trang chủ báo điện tử sang một bài viết chi tiết, một màn hình quảng cáo toàn trang của hãng xe VinFast xuất hiện xen giữa trong 5 giây trước khi nội dung bài báo tải xong. Định dạng quảng cáo này là gì?",
+    "options": [
+      "Quảng cáo cửa sổ bật lên đè trang chính - Pop-up ad",
+      "Quảng cáo xen kẽ giữa hai trang web - Interstitial ad",
+      "Quảng cáo cửa sổ ẩn dưới màn hình chính - Pop-under ad",
+      "Quảng cáo biểu ngữ cố định đầu trang - Banner ad"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Interstitials (quảng cáo xen kẽ) là các trang quảng cáo xuất hiện chèn giữa hai trang nội dung trong lúc chuyển trang, khác với Pop-up (bật cửa sổ mới phía trên) và Pop-under (bật cửa sổ ẩn phía dưới)."
+  },
+  {
+    "id": "tm270",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Chiến dịch quảng cáo biểu ngữ của thương hiệu mỹ phẩm Cocoon đạt 50.000 lượt hiển thị (impressions) và thu về 1.000 lượt nhấp chuột (clicks) với tổng chi phí 4.000.000 VNĐ. Tỷ lệ nhấp chuột (CTR) và chi phí mỗi lượt nhấp (CPC) lần lượt là bao nhiêu?",
+    "options": [
+      "CTR đạt 2% và CPC bằng 4.000 VNĐ",
+      "CTR đạt 5% và CPC bằng 4.000 VNĐ",
+      "CTR đạt 2% và CPC bằng 8.000 VNĐ",
+      "CTR đạt 0,5% và CPC bằng 2.000 VNĐ"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "CTR = (1.000 / 50.000) × 100% = 2%. CPC = Tổng chi phí / Số lượt nhấp = 4.000.000 / 1.000 = 4.000 VNĐ."
+  },
+  {
+    "id": "tm271",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Hãng giày Biti's mở nền tảng trực tuyến cho phép cộng đồng người tiêu dùng tự thiết kế phối màu mới cho dòng Hunter và bình chọn mẫu đẹp nhất để đưa vào sản xuất hàng loạt. Hoạt động này thể hiện rõ nhất chữ C nào trong mô hình 4Cs của Marketing số?",
+    "options": [
+      "Định giá linh hoạt theo nhu cầu - Currency",
+      "Đối thoại hai chiều với khách hàng - Conversation",
+      "Đồng sáng tạo sản phẩm cùng khách hàng - Co-creation",
+      "Kích hoạt phân phối qua cộng đồng - Communal Activation"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Trong mô hình 4Cs (Co-creation, Currency, Communal Activation, Conversation), Co-creation (đồng sáng tạo) là chiến lược phát triển sản phẩm mới có sự tham gia đóng góp ý tưởng trực tiếp từ khách hàng."
+  },
+  {
+    "id": "tm272",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Sau khi ký số xác nhận đơn đặt mua lô hàng 500 tấn thép trên sàn B2B, bên mua muốn hủy kèo nên tuyên bố mình chưa từng gửi đơn hàng đó. Yêu cầu an ninh nào trong TMĐT được thiết kế để ngăn chặn hành vi phủ nhận giao dịch này?",
+    "options": [
+      "Tính bí mật của dữ liệu truyền tải - Confidentiality",
+      "Tính toàn vẹn của thông điệp dữ liệu - Integrity",
+      "Tính sẵn sàng của hệ thống máy chủ - Availability",
+      "Tính chống chối bỏ giao dịch đã thực hiện - Non-repudiation"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Non-repudiation (tính chống chối bỏ) đảm bảo các bên tham gia giao dịch điện tử không thể phủ nhận việc mình đã gửi, nhận thông điệp hoặc thực hiện giao dịch, thường được đảm bảo nhờ chữ ký số."
+  },
+  {
+    "id": "tm273",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi so sánh giao thức SSL/TLS và giao thức SET trong thanh toán thẻ trực tuyến, điểm ưu việt đặc trưng của giao thức SET nhờ cơ chế chữ ký kép (Dual Signature) là gì?",
+    "options": [
+      "Người bán không thấy số thẻ còn ngân hàng không thấy chi tiết đơn hàng",
+      "Người bán lưu trực tiếp mã PIN thẻ để xử lý thanh toán nhanh hơn",
+      "Khách hàng không cần sử dụng chứng thư số khi thanh toán trực tuyến",
+      "Hệ thống chỉ mã hóa đường truyền mà không cần xác thực các bên giao dịch"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Giao thức SET (Secure Electronic Transaction) sử dụng chữ ký kép (Dual Signature) giúp tách biệt thông tin đặt hàng và thông tin thanh toán: người bán chỉ thấy đơn hàng (không thấy số thẻ) còn ngân hàng chỉ thấy thông tin thanh toán (không thấy chi tiết hàng hóa)."
+  },
+  {
+    "id": "tm274",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Tin tặc cài đặt một chương trình nghe lén trên mạng Wi-Fi công cộng tại quán cà phê để âm thầm thu thập các gói tin chưa mã hóa chứa tên đăng nhập và mật khẩu của khách hàng đang mua sắm trực tuyến. Công cụ tấn công này là gì?",
+    "options": [
+      "Tấn công từ chối dịch vụ phân tán - DDoS attack",
+      "Chương trình nghe lén gói tin mạng - Sniffer",
+      "Tấn công giả mạo trang web lừa đảo - Phishing",
+      "Mã độc tống tiền mã hóa dữ liệu - Ransomware"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Sniffer (chương trình nghe lén/đánh hơi gói tin) được dùng để theo dõi và đánh cắp dữ liệu truyền qua mạng, trực tiếp đe dọa tính bí mật (Confidentiality) của giao dịch TMĐT."
+  },
+  {
+    "id": "tm275",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Ngân hàng Vietcombank áp dụng thuật toán RSA để trao đổi khóa phiên an toàn với khách hàng, trong đó dữ liệu được mã hóa bằng khóa công khai (Public key) của người nhận và chỉ giải mã được bằng khóa bí mật (Private key) tương ứng. Đây là phương pháp mã hóa nào?",
+    "options": [
+      "Mã hóa đối xứng dùng chung khóa - Symmetric encryption",
+      "Mã hóa băm một chiều không giải mã - Hash function",
+      "Mã hóa bất đối xứng khóa công khai - Asymmetric encryption",
+      "Mã hóa khối dữ liệu chuẩn cũ - DES encryption"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "RSA là thuật toán tiêu biểu của mã hóa bất đối xứng (Asymmetric / Public-key encryption), sử dụng cặp khóa khác nhau gồm khóa công khai và khóa bí mật, khắc phục nhược điểm phân phối khóa của mã hóa đối xứng (DES, 3-DES)."
+  },
+  {
+    "id": "tm276",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong quy trình tạo lập chữ ký số (Digital Signature) theo hạ tầng khóa công khai PKI, sau khi dùng hàm băm (Hash function) để tạo ra bản đại diện thông điệp (Message digest), người gửi sẽ thực hiện bước nào tiếp theo để tạo chữ ký số?",
+    "options": [
+      "Mã hóa bản đại diện thông điệp bằng khóa bí mật của người gửi",
+      "Mã hóa bản đại diện thông điệp bằng khóa công khai của người gửi",
+      "Mã hóa toàn bộ văn bản gốc bằng khóa bí mật của tổ chức CA",
+      "Giải mã bản đại diện thông điệp bằng khóa công khai của người nhận"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Để tạo chữ ký số, người gửi băm văn bản gốc thành Message digest rồi mã hóa Message digest đó bằng Private key (khóa bí mật) của chính mình; người nhận sẽ dùng Public key của người gửi (được CA chứng thực) để kiểm tra."
+  },
+  {
+    "id": "tm277",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Tập đoàn Toyota Việt Nam cho phép hơn 40 nhà cung cấp linh kiện bên ngoài truy cập vào hệ thống quản lý tồn kho của hãng thông qua đường hầm mã hóa bảo mật (Tunnel/VPN) trên nền Internet. Mạng này được gọi là gì?",
+    "options": [
+      "Mạng nội bộ chỉ dành cho nhân viên - Intranet",
+      "Mạng mở rộng kết nối với đối tác - Extranet",
+      "Mạng cục bộ trong một tòa nhà - LAN",
+      "Mạng công cộng mở cho mọi người - Public Internet"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Extranet là mạng mở rộng cho phép các đối tác kinh doanh, nhà cung cấp hoặc khách hàng được ủy quyền bên ngoài truy cập an toàn vào một phần mạng nội bộ doanh nghiệp thông qua cơ chế đường hầm bảo mật (Tunnel/VPN)."
+  },
+  {
+    "id": "tm278",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Công ty Cổ phần MISA tự đầu tư mua sắm toàn bộ hệ thống máy chủ phần cứng đắt tiền, sau đó chỉ thuê không gian tủ rack, nguồn điện dự phòng và đường truyền Internet tốc độ cao tại trung tâm dữ liệu của Viettel IDC. Dịch vụ này là gì?",
+    "options": [
+      "Dịch vụ thuê lưu trữ chia sẻ - Shared hosting",
+      "Dịch vụ thuê máy chủ ảo hóa - Virtual private server",
+      "Dịch vụ phần mềm đám mây - Software as a Service",
+      "Dịch vụ thuê chỗ đặt máy chủ - Co-location"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Co-location là dịch vụ doanh nghiệp tự sở hữu và quản trị phần cứng máy chủ của mình, chỉ thuê chỗ đặt vật lý, điện, điều hòa và kết nối băng thông tại trung tâm dữ liệu của nhà cung cấp (ISP/IDC)."
+  },
+  {
+    "id": "tm279",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một startup TMĐT vừa thành lập quyết định sử dụng hạ tầng Điện toán đám mây (Cloud Computing) của AWS thay vì tự mua máy chủ vật lý ngay từ đầu. Lợi ích kinh tế trực tiếp quan trọng nhất của giải pháp này là gì?",
+    "options": [
+      "Giảm chi phí đầu tư hạ tầng IT ban đầu và mở rộng linh hoạt theo nhu cầu",
+      "Loại bỏ hoàn toàn nhu cầu kết nối Internet tốc độ cao khi vận hành web",
+      "Đảm bảo website tự động đứng top đầu kết quả tìm kiếm mà không cần SEO",
+      "Miễn trừ toàn bộ trách nhiệm pháp lý về bảo mật dữ liệu khách hàng"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Cloud Computing giúp doanh nghiệp giảm đáng kể chi phí đầu tư cố định (CAPEX) cho phần cứng IT ban đầu, chỉ trả tiền theo mức sử dụng thực tế và dễ dàng co giãn tài nguyên khi lưu lượng truy cập tăng đột biến."
+  },
+  {
+    "id": "tm280",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Để kết nối mạng cục bộ (LAN) tại văn phòng chi nhánh với mạng diện rộng (WAN) bên ngoài và định tuyến các gói tin giữa các mạng khác nhau, quản trị viên cần sử dụng thiết bị mạng chủ chốt nào?",
+    "options": [
+      "Bộ chia tín hiệu tầng vật lý - Hub",
+      "Bộ chuyển mạch mạng nội bộ - Switch",
+      "Bộ định tuyến kết nối liên mạng - Router",
+      "Cảm biến không dây tầm ngắn - Zigbee"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Trong hạ tầng mạng, Hub và Switch chủ yếu hoạt động trong mạng cục bộ (LAN), còn Router (bộ định tuyến) dùng để kết nối và định tuyến gói tin giữa các mạng khác nhau (như kết nối LAN ra WAN/Internet)."
+  },
+  {
+    "id": "tm281",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi xây dựng website bán hàng trực tuyến cho thương hiệu thời trang Canifa, đội ngũ kỹ thuật cần tích hợp một thành phần phần mềm đóng vai trò cầu nối truyền tải dữ liệu thẻ được mã hóa giữa website và hệ thống ngân hàng để xử lý thanh toán. Thành phần này là gì?",
+    "options": [
+      "Danh mục sản phẩm trực tuyến - Online catalog",
+      "Cổng thanh toán điện tử - Payment gateway",
+      "Phần mềm giỏ hàng điện tử - Shopping cart",
+      "Hệ thống quản trị nội dung - Content management"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Payment gateway (cổng thanh toán điện tử) là cầu nối kỹ thuật bảo mật giữa website TMĐT và mạng lưới ngân hàng/tổ chức thẻ nhằm xác thực và xử lý các giao dịch thanh toán trực tuyến."
+  },
+  {
+    "id": "tm282",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Công ty Phần mềm FPT phát hiện một cá nhân ở nước ngoài đăng ký trái phép tên miền quốc tế \".com\" trùng với nhãn hiệu đã đăng ký của mình. Tổ chức quốc tế nào chịu trách nhiệm quản lý hệ thống tên miền toàn cầu và điều phối chính sách giải quyết tranh chấp tên miền này?",
+    "options": [
+      "Ủy ban Luật Thương mại Quốc tế LHQ - UNCITRAL",
+      "Tổ chức Thương mại Thế giới toàn cầu - WTO",
+      "Phòng Thương mại Quốc tế tại Paris - ICC",
+      "Tổ chức quản lý tên miền và địa chỉ IP - ICANN"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "ICANN (Internet Corporation for Assigned Names and Numbers) là tổ chức quản lý hệ thống tên miền (DNS) và địa chỉ IP toàn cầu, đồng thời ban hành chính sách giải quyết tranh chấp tên miền thống nhất (UDRP)."
+  },
+  {
+    "id": "tm283",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo Luật Giao dịch điện tử số 51/2005/QH11 của Việt Nam (Điều 12), một thông điệp dữ liệu được công nhận có giá trị pháp lý như văn bản giấy khi đáp ứng điều kiện cốt lõi nào sau đây?",
+    "options": [
+      "Thông điệp dữ liệu đó phải được in ra giấy và đóng dấu đỏ lưu kho",
+      "Thông tin chứa trong thông điệp dữ liệu có thể truy cập và tham chiếu khi cần",
+      "Thông điệp dữ liệu đó bắt buộc phải công chứng tại cơ quan tư pháp",
+      "Thông điệp dữ liệu đó phải được lưu trữ trên máy chủ đặt tại nước ngoài"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Điều 12 Luật Giao dịch điện tử 51/2005/QH11 quy định: trường hợp pháp luật yêu cầu thông tin phải được thể hiện bằng văn bản thì thông điệp dữ liệu được xem là đáp ứng yêu cầu nếu thông tin chứa trong đó có thể truy cập và sử dụng được để tham chiếu khi cần thiết."
+  },
+  {
+    "id": "tm284",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Cổng Dịch vụ công Quốc gia cho phép công dân nộp hồ sơ cấp đổi hộ chiếu trực tuyến, thanh toán lệ phí ngay qua tài khoản ngân hàng trực tuyến và nhận kết quả chuyển phát tận nhà mà không cần đến cơ quan nhà nước. Theo Nghị định 43/2011/NĐ-CP, đây là dịch vụ công trực tuyến mức độ mấy?",
+    "options": [
+      "Dịch vụ công trực tuyến mức độ 4",
+      "Dịch vụ công trực tuyến mức độ 3",
+      "Dịch vụ công trực tuyến mức độ 2",
+      "Dịch vụ công trực tuyến mức độ 1"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Theo Nghị định 43/2011/NĐ-CP, dịch vụ công trực tuyến mức độ 4 là mức cao nhất, cho phép người sử dụng điền, gửi hồ sơ, thanh toán lệ phí hoàn toàn trực tuyến và nhận kết quả trực tuyến hoặc qua bưu điện."
+  },
+  {
+    "id": "tm285",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo mô hình 4 giai đoạn phát triển Chính phủ điện tử của Gartner, khi cơ quan thuế triển khai cổng điện tử cho phép doanh nghiệp kê khai, nộp thuế trực tuyến và nhận biên lai điện tử hoàn chỉnh trên mạng, hệ thống đang ở giai đoạn nào?",
+    "options": [
+      "Giai đoạn hiện diện thông tin cơ bản - Presence",
+      "Giai đoạn tương tác tải biểu mẫu đơn giản - Interaction",
+      "Giai đoạn thực hiện giao dịch trực tuyến - Transaction",
+      "Giai đoạn chuyển đổi tái cấu trúc toàn diện - Transformation"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Theo mô hình 4 giai đoạn của Gartner (Presence → Interaction → Transaction → Transformation), giai đoạn Transaction (Giao dịch) cho phép công dân và doanh nghiệp thực hiện trọn vẹn các giao dịch hành chính/tài chính như nộp thuế, cấp phép trực tuyến."
+  },
+  {
+    "id": "tm286",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Công ty Tiki xây dựng nền tảng cho phép hàng nghìn nhà bán hàng bên thứ ba mở gian hàng, đăng bán sản phẩm và giao dịch với người mua trên cùng một hệ thống. Theo Nghị định 52/2013/NĐ-CP, Tiki phải thực hiện thủ tục pháp lý nào với Bộ Công Thương?",
+    "options": [
+      "Thực hiện thủ tục thông báo website TMĐT bán hàng",
+      "Miễn thực hiện thủ tục nếu chưa thu phí gian hàng",
+      "Chỉ cần đăng ký bảo hộ bản quyền tên miền website",
+      "Thực hiện thủ tục đăng ký website cung cấp dịch vụ"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Theo Nghị định 52/2013/NĐ-CP, website TMĐT bán hàng (tự bán hàng của mình) thực hiện thủ tục Thông báo, còn website cung cấp dịch vụ TMĐT (như sàn giao dịch TMĐT, website đấu giá, website khuyến mại trực tuyến) bắt buộc phải thực hiện thủ tục Đăng ký với Bộ Công Thương."
+  },
+  {
+    "id": "tm287",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong mô hình thương mại điện tử C2C, hai hình thức giao dịch phổ biến nhất hiện nay giữa các cá nhân thông qua website trung gian là gì?",
+    "options": [
+      "Bán buôn hợp đồng dài hạn và phân phối độc quyền",
+      "Đấu giá trực tuyến và đăng tin rao vặt trực tuyến",
+      "Đấu thầu ngược trực tuyến và cung ứng chuỗi giá trị",
+      "Nhượng quyền thương hiệu số và liên kết tiếp thị"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Trong mô hình C2C (Consumer-to-Consumer), người tiêu dùng giao dịch trực tiếp với nhau thông qua bên trung gian, trong đó phổ biến nhất là đấu giá trực tuyến (như eBay) và rao vặt trực tuyến (như Chợ Tốt, Craigslist)."
+  },
+  {
+    "id": "tm288",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Xét về tổng giá trị giao dịch trên thị trường thương mại điện tử toàn cầu, mô hình B2B thường chiếm tỷ trọng xấp xỉ bao nhiêu phần trăm?",
+    "options": [
+      "Khoảng 35% tổng giá trị giao dịch toàn cầu",
+      "Khoảng 55% tổng giá trị giao dịch toàn cầu",
+      "Khoảng 85% tổng giá trị giao dịch toàn cầu",
+      "Khoảng 15% tổng giá trị giao dịch toàn cầu"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Dù B2C có số lượng giao dịch rất lớn và quen thuộc với người tiêu dùng, B2B (Business-to-Business) có quy mô đơn hàng rất lớn nên chiếm khoảng 85% tổng giá trị giao dịch thương mại điện tử."
+  },
+  {
+    "id": "tm289",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Đặc điểm cốt lõi để phân biệt hàng hóa vô hình (sản phẩm số) với hàng hóa hữu hình trong thương mại điện tử là gì?",
+    "options": [
+      "Không tồn tại dưới dạng vật lý và có thể truyền tải trực tiếp qua mạng",
+      "Có hình thái vật chất cụ thể và cần đóng gói vận chuyển qua kho bãi",
+      "Chỉ được phép giao dịch trong mô hình B2B với các đơn hàng quy mô lớn",
+      "Luôn có chi phí sao chép biên tăng nhanh khi số lượng khách hàng mở rộng"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Hàng hóa vô hình (sản phẩm số như phần mềm, e-book, nhạc số, khóa học trực tuyến) không tồn tại dưới dạng vật lý, có thể phân phối tức thời qua mạng Internet với chi phí sao chép cận biên gần như bằng không."
+  },
+  {
+    "id": "tm290",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Nhận định nào sau đây phản ánh đúng cả lợi ích nổi bật lẫn hạn chế kỹ thuật của thương mại điện tử trong giao dịch thương mại quốc tế?",
+    "options": [
+      "Loại bỏ hoàn toàn rào cản thuế quan nhưng làm chậm tốc độ trao đổi chứng từ",
+      "Giảm chi phí đầu tư thiết bị ban đầu nhưng thu hẹp phạm vi tiếp cận thị trường",
+      "Xóa bỏ mọi rủi ro pháp lý xuyên biên giới nhưng tăng chi phí thuê mặt bằng",
+      "Giúp giao tiếp và giao dịch dễ dàng hơn nhưng đòi hỏi phần cứng, phần mềm và nối mạng"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "TMĐT giúp các bên giao tiếp, đàm phán và giao dịch xuyên biên giới dễ dàng, nhanh chóng hơn; tuy nhiên hạn chế kỹ thuật cơ bản là các bên bắt buộc phải đầu tư phần cứng, phần mềm và hạ tầng kết nối mạng phù hợp."
+  },
+  {
+    "id": "tm291",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Thuật ngữ nào sau đây KHÔNG phản ánh hoàn toàn chính xác bản chất của Thương mại điện tử, và đặc trưng nào KHÔNG phải là đặc trưng riêng có của TMĐT?",
+    "options": [
+      "E-Commerce; giao dịch không bị giới hạn bởi biên giới địa lý quốc gia",
+      "Electronic Commerce; mạng Internet là hạ tầng truyền tải thông tin chính",
+      "Electronic Business; thông tin thị trường là công cụ cạnh tranh của doanh nghiệp",
+      "Online Retailing; quá trình đặt hàng thực hiện qua hệ thống máy tính kết nối mạng"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Electronic Business (Kinh doanh điện tử) có phạm vi rộng hơn TMĐT (bao gồm cả quy trình nội bộ không phát sinh giao dịch thương mại). Tương tự, việc coi thông tin thị trường là công cụ cạnh tranh tồn tại trong cả thương mại truyền thống lẫn TMĐT, không phải đặc trưng riêng của TMĐT."
+  },
+  {
+    "id": "tm292",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "So với mô hình E-tailer (bán lẻ trực tuyến trực tiếp cho người tiêu dùng), mô hình doanh thu của Amazon Marketplace chủ yếu dựa trên nguồn nào?",
+    "options": [
+      "Thu phí hoa hồng theo tỷ lệ phần trăm giao dịch kết hợp phí đăng ký cố định",
+      "Thu phí bản quyền phần mềm quản trị kho vận từ các hãng sản xuất thiết bị",
+      "Bán dữ liệu định danh cá nhân của người mua cho các công ty nghiên cứu thị trường",
+      "Thu phí quảng cáo hiển thị độc quyền mà không thu bất kỳ khoản phí bán hàng nào"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "E-tailer tự nhập hàng và bán trực tiếp cho người tiêu dùng để hưởng chênh lệch giá, còn Amazon Marketplace hoạt động như sàn giao dịch trung gian thu phí hoa hồng theo % giá trị đơn hàng (referral fee) cùng phí đăng ký tài khoản bán hàng cố định hàng tháng."
+  },
+  {
+    "id": "tm293",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Điểm khác biệt cơ bản giữa mô hình E-distributor, sàn giao dịch B2B (Exchange) và mô hình doanh thu liên kết (Affiliate) là gì?",
+    "options": [
+      "E-distributor thu hoa hồng giới thiệu, Exchange tự bán lẻ, còn Affiliate cung ứng vật tư",
+      "E-distributor chỉ thu phí thuê bao, Exchange bán quảng cáo, còn Affiliate bán hàng trực tiếp",
+      "E-distributor phục vụ cá nhân C2C, Exchange phục vụ bán lẻ, còn Affiliate thu phí đăng tin",
+      "E-distributor bán trực tiếp cho DN, Exchange thu phí giao dịch B2B, còn Affiliate nhận hoa hồng giới thiệu"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "E-distributor là nhà phân phối điện tử cung cấp sản phẩm/dịch vụ trực tiếp cho doanh nghiệp; Exchange là sàn giao dịch điện tử B2B thu phí hoa hồng trên mỗi giao dịch thành công; mô hình Affiliate nhận hoa hồng khi giới thiệu khách hàng hoặc đơn hàng cho đối tác."
+  },
+  {
+    "id": "tm294",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong cấu trúc mô hình kinh doanh TMĐT, 'Mục tiêu giá trị' (Value Proposition) xác định điều gì, và hình thức đấu thầu trực tuyến (Electronic Tendering) vận hành theo cơ chế nào?",
+    "options": [
+      "Xác định cơ cấu tổ chức nội bộ; nhiều người mua cạnh tranh đẩy giá sản phẩm tăng dần",
+      "Xác định cách sản phẩm đáp ứng nhu cầu khách hàng; nhiều nhà cung cấp cạnh tranh giảm giá chào thầu",
+      "Xác định ngân sách quảng cáo số; một nhà cung cấp duy nhất ấn định mức giá bán cố định",
+      "Xác định quy trình bảo mật máy chủ; người bán và người mua trao đổi hàng hóa không dùng tiền"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Mục tiêu giá trị (Value Proposition) giải thích cách thức sản phẩm hoặc dịch vụ của doanh nghiệp thỏa mãn nhu cầu của khách hàng. Đấu thầu trực tuyến (electronic tendering / reverse auction) hoạt động theo cơ chế đấu giá ngược: bên mua đưa ra yêu cầu và nhiều nhà cung cấp cạnh tranh nhau chào mức giá thấp nhất."
+  },
+  {
+    "id": "tm295",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Đặc điểm nổi bật nhất của hình thức thanh toán ngang hàng (P2P - Peer-to-Peer) trong thương mại điện tử là gì?",
+    "options": [
+      "Cho phép chuyển tiền trực tiếp giữa hai cá nhân mà không cần trung gian tài chính truyền thống",
+      "Chỉ áp dụng cho các giao dịch thanh toán thuế và lệ phí giữa doanh nghiệp với cơ quan nhà nước",
+      "Bắt buộc sử dụng séc giấy có chữ ký tươi và đối chiếu trực tiếp tại quầy giao dịch ngân hàng",
+      "Giới hạn trong các hợp đồng xuất nhập khẩu giá trị lớn sử dụng thư tín dụng chứng từ (L/C)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Thanh toán ngang hàng (P2P) cho phép hai cá nhân chuyển và nhận tiền trực tiếp với nhau thông qua nền tảng số hoặc mạng phi tập trung mà không cần qua các bước trung gian tài chính truyền thống phức tạp."
+  },
+  {
+    "id": "tm296",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong quy trình chuyển khoản trực tuyến áp dụng xác thực hai yếu tố (2FA), mã OTP (One-Time Password) đóng vai trò cốt lõi nào sau đây?",
+    "options": [
+      "Tự động giảm mức phí giao dịch liên ngân hàng khi người dùng chuyển khoản giá trị cao",
+      "Thay thế hoàn toàn số tài khoản ngân hàng và thông tin định danh của người thụ hưởng",
+      "Xác thực danh tính người dùng tại thời điểm giao dịch nhằm ngăn chặn truy cập trái phép",
+      "Lưu trữ lịch sử mua sắm dài hạn trên trình duyệt để tự động điền thông tin cho lần sau"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Mã OTP là mật khẩu dùng một lần có thời hạn hiệu lực rất ngắn, đóng vai trò là yếu tố xác thực thứ hai (trong cơ chế 2FA) giúp xác minh đúng chủ tài khoản đang thực hiện giao dịch, giảm thiểu rủi ro gian lận nếu mật khẩu đăng nhập bị lộ."
+  },
+  {
+    "id": "tm297",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Xét về chức năng trong hệ sinh thái thanh toán điện tử, nhận định nào mô tả chính xác về PayPal và công nghệ mã QR (QR Code)?",
+    "options": [
+      "PayPal là ngân hàng trung ương toàn cầu, còn QR Code dùng để mã hóa phần cứng máy chủ",
+      "PayPal là cổng thanh toán điện tử quốc tế, còn QR Code giúp tạo mã nhận diện thanh toán nhanh",
+      "PayPal chỉ hỗ trợ thanh toán nội địa bằng tiền mặt, còn QR Code dùng để lưu trữ hợp đồng giấy",
+      "PayPal là thiết bị quẹt thẻ vật lý tại điểm bán, còn QR Code dùng để thay thế đường truyền Internet"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "PayPal là cổng/ví thanh toán điện tử quốc tế phổ biến giúp giao dịch xuyên biên giới an toàn mà không cần chia sẻ trực tiếp thông tin thẻ; còn QR Code mã hóa thông tin tài khoản/đơn hàng thành ma trận vuông giúp quét và thanh toán tức thời."
+  },
+  {
+    "id": "tm298",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi đánh giá tác động của thanh toán điện tử đối với nền kinh tế số, nhận định nào sau đây là SAI?",
+    "options": [
+      "Góp phần giảm chi phí in ấn, lưu thông và bảo quản tiền mặt trong nền kinh tế",
+      "Tăng cường tính minh bạch của dòng tiền và hỗ trợ cơ quan quản lý dễ dàng truy vết",
+      "Thúc đẩy tốc độ luân chuyển vốn và mở rộng khả năng giao dịch thương mại xuyên biên giới",
+      "Tạo điều kiện thuận lợi hơn cho các hành vi rửa tiền và trốn thuế so với dùng tiền mặt"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Thanh toán điện tử để lại dấu vết dữ liệu số rõ ràng trên hệ thống ngân hàng và trung gian thanh toán, giúp tăng tính minh bạch và hạn chế (chứ không phải tạo thuận lợi cho) các hành vi rửa tiền hay trốn thuế."
+  },
+  {
+    "id": "tm299",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo nội dung học phần, hoạt động nào thường được xem là chưa hoàn hảo trong TMĐT do tính phức tạp về pháp lý, và theo khảo sát của Nielsen (2010), mặt hàng nào được mua trực tuyến nhiều nhất?",
+    "options": [
+      "Quảng cáo trực tuyến; mặt hàng được mua nhiều nhất là đồ nội thất gia đình",
+      "Ký kết và thực hiện hợp đồng; mặt hàng được mua nhiều nhất là sách",
+      "Tìm kiếm thông tin sản phẩm; mặt hàng được mua nhiều nhất là ô tô cũ",
+      "So sánh giá bán sản phẩm; mặt hàng được mua nhiều nhất là bất động sản"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Trong TMĐT, hoạt động hợp đồng (đàm phán điều khoản phức tạp, ràng buộc pháp lý, giải quyết tranh chấp) vẫn là khâu chưa hoàn hảo nhất. Theo khảo sát toàn cầu của Nielsen năm 2010, Sách là nhóm mặt hàng được người tiêu dùng mua trực tuyến nhiều nhất."
+  },
+  {
+    "id": "tm300",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo thống kê của InternetWorldStats (tính đến 31/12/2011), khu vực nào chiếm tỷ lệ phân bố người dùng Internet cao nhất thế giới, và địa phương nào dẫn đầu bảng xếp hạng dịch vụ công trực tuyến năm 2010 tại Việt Nam?",
+    "options": [
+      "Châu Á dẫn đầu về tỷ lệ người dùng Internet; Thừa Thiên Huế dẫn đầu bảng xếp hạng",
+      "Châu Âu dẫn đầu về tỷ lệ người dùng Internet; Thành phố Hồ Chí Minh dẫn đầu bảng xếp hạng",
+      "Bắc Mỹ dẫn đầu về tỷ lệ người dùng Internet; Thành phố Hà Nội dẫn đầu bảng xếp hạng",
+      "Châu Phi dẫn đầu về tỷ lệ người dùng Internet; Thành phố Đà Nẵng dẫn đầu bảng xếp hạng"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Theo thống kê của InternetWorldStats tính đến 31/12/2011, Châu Á chiếm tỷ lệ phân bố người dùng Internet lớn nhất thế giới (hơn 44%). Tại Việt Nam, theo bảng xếp hạng dịch vụ công trực tuyến cấp tỉnh/thành năm 2010, Thừa Thiên Huế giữ vị trí dẫn đầu."
+  },
+  {
+    "id": "tm301",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Đối với lĩnh vực giao dịch bất động sản trên Internet, nhận định nào sau đây phản ánh đúng hạn chế thực tế của kênh trực tuyến?",
+    "options": [
+      "Không cho phép người mua xem trước hình ảnh mặt bằng và vị trí trên bản đồ số",
+      "Không thể cung cấp công cụ ước tính khoản vay ngân hàng hoặc so sánh giá khu vực",
+      "Không làm giảm nhu cầu khách hàng phải đến tận nơi khảo sát thực tế trước khi mua",
+      "Không hỗ trợ môi giới đăng tải thông tin mô tả diện tích và tình trạng pháp lý cơ bản"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Dù Internet giúp sàng lọc thông tin, xem ảnh/video và so sánh giá bất động sản rất thuận tiện, nhưng do bất động sản có giá trị lớn và gắn với yếu tố vị trí, môi trường sống thực tế nên kênh trực tuyến không làm giảm nhu cầu khách hàng đến tận nơi xem trực tiếp."
+  },
+  {
+    "id": "tm302",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong tiếp thị nội dung (Content Marketing), khái niệm 'Evergreen content' (nội dung thường xanh) được hiểu chính xác là gì?",
+    "options": [
+      "Nội dung tin tức thời sự nóng hổi chỉ thu hút lượt xem trong vòng vài giờ đăng tải",
+      "Nội dung khuyến mãi giảm giá ngắn hạn gắn liền với từng dịp lễ hội theo mùa trong năm",
+      "Nội dung quảng cáo hiển thị dạng cửa sổ bật lên yêu cầu người dùng bấm để đóng lại",
+      "Nội dung có giá trị bền vững lâu dài, không bị lỗi thời và duy trì lưu lượng tìm kiếm ổn định"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Evergreen content là loại nội dung luôn giữ được tính hữu ích và phù hợp với người đọc theo thời gian (như bài hướng dẫn cơ bản, định nghĩa, cẩm nang), không nhanh chóng lỗi thời như tin tức thời sự."
+  },
+  {
+    "id": "tm303",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Kỹ thuật 'White hat SEO' có bản chất là gì, và tiếp thị qua công cụ tìm kiếm (SEM) bao gồm hai hợp phần cơ bản nào?",
+    "options": [
+      "Dùng thủ thuật ẩn từ khóa để thao túng thứ hạng; SEM gồm Email Marketing và Social Media",
+      "Tối ưu hóa website hợp pháp, bền vững theo chuẩn công cụ tìm kiếm; SEM gồm SEO và PPC",
+      "Mua liên kết hàng loạt để tăng thứ hạng tức thì; SEM gồm quảng cáo truyền hình và báo in",
+      "Sao chép nội dung từ đối thủ để tăng số trang web; SEM gồm PR trực tuyến và bán hàng trực tiếp"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "White hat SEO là phương pháp tối ưu hóa website tuân thủ đúng nguyên tắc của công cụ tìm kiếm (tập trung vào nội dung chất lượng, trải nghiệm người dùng) để đạt thứ hạng bền vững. SEM (Search Engine Marketing) gồm 2 hợp phần chính: SEO (tối ưu tự nhiên) và PPC/SEA (quảng cáo trả phí theo lượt nhấp)."
+  },
+  {
+    "id": "tm304",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong phân phối điện tử, sự khác biệt giữa 'Disintermediation' và 'Reintermediation' được thể hiện đúng nhất qua cặp ví dụ nào?",
+    "options": [
+      "Hãng bán trực tiếp qua web riêng loại bỏ đại lý; xuất hiện sàn TMĐT, OTA và web so sánh giá",
+      "Doanh nghiệp mở thêm nhiều cửa hàng vật lý; cắt giảm hoàn toàn nhân sự chăm sóc khách hàng",
+      "Khách hàng tự vận chuyển hàng hóa về nhà; doanh nghiệp ngừng hoạt động trên mạng Internet",
+      "Nhà sản xuất tăng số lượng đại lý cấp 1 và cấp 2; người tiêu dùng chỉ mua hàng qua điện thoại"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Disintermediation (phi trung gian hóa) là việc loại bỏ các khâu trung gian truyền thống để nhà sản xuất bán thẳng tới người mua. Reintermediation (tái trung gian hóa) là sự hình thành các trung gian điện tử mới tạo giá trị gia tăng như sàn TMĐT, đại lý du lịch trực tuyến (OTA) hay website so sánh giá."
+  },
+  {
+    "id": "tm305",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi phân nhóm hành vi khách hàng truy cập website TMĐT, điểm khác biệt giữa nhóm 'Seekers' và nhóm 'Buyers' là gì?",
+    "options": [
+      "Seekers chỉ mua hàng có giá trị lớn, còn Buyers chỉ truy cập để đọc tin tức giải trí",
+      "Seekers đã thanh toán xong đơn hàng, còn Buyers đang yêu cầu hoàn tiền và đổi trả sản phẩm",
+      "Seekers đang tìm hiểu và so sánh thông tin, còn Buyers đã có ý định rõ ràng và sẵn sàng mua",
+      "Seekers là các doanh nghiệp mua sỉ B2B, còn Buyers là các cơ quan quản lý nhà nước"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Seekers (người tìm kiếm) truy cập web chủ yếu để thu thập, nghiên cứu và so sánh thông tin sản phẩm trước khi cân nhắc; trong khi Buyers (người mua) đã xác định rõ nhu cầu và sẵn sàng thực hiện hành vi đặt mua."
+  },
+  {
+    "id": "tm306",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo phân loại người tiêu dùng trực tuyến của McKinsey, hai nhóm 'Simplifiers' và 'Surfers' có đặc trưng hành vi tương ứng như thế nào?",
+    "options": [
+      "Simplifiers thích săn mã giảm giá kéo dài, còn Surfers chỉ mua duy nhất một thương hiệu quen",
+      "Simplifiers dành nhiều giờ đọc diễn đàn thảo luận, còn Surfers tránh xa mọi nội dung đa phương tiện",
+      "Simplifiers chủ yếu sử dụng Internet để chơi game, còn Surfers chỉ giao dịch qua cửa hàng vật lý",
+      "Simplifiers ưa sự đơn giản, tiện lợi và tiết kiệm thời gian, còn Surfers thích khám phá nội dung phong phú"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Trong nghiên cứu của McKinsey, nhóm Simplifiers (người ưa đơn giản) đánh giá cao sự tiện lợi, quy trình mua nhanh gọn và tiết kiệm thời gian; còn nhóm Surfers (người lướt web) dành nhiều thời gian trực tuyến để khám phá thông tin, sản phẩm và nội dung mới mẻ."
+  },
+  {
+    "id": "tm307",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong mô hình 7C thiết kế giao diện khách hàng của Rayport & Jaworski, tính năng tự động gợi ý sản phẩm theo lịch sử xem và khu vực bình luận đánh giá của người mua lần lượt thuộc yếu tố nào?",
+    "options": [
+      "Customization (Tùy biến) và Community (Cộng đồng)",
+      "Context (Bối cảnh) và Commerce (Thương mại)",
+      "Content (Nội dung) và Communication (Truyền thông)",
+      "Connection (Kết nối) và Context (Bối cảnh)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Customization (Tùy biến/Cá nhân hóa) là khả năng website tự điều chỉnh giao diện hoặc gợi ý nội dung theo hành vi và sở thích từng người dùng; Community (Cộng đồng) cho phép người dùng tương tác với nhau qua bình luận, đánh giá, diễn đàn."
+  },
+  {
+    "id": "tm308",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong mô hình 7C về thiết kế giao diện website TMĐT, yếu tố 'Connection' (Kết nối) phản ánh khía cạnh nào sau đây?",
+    "options": [
+      "Tốc độ xử lý thanh toán thẻ tín dụng tại bước xác nhận đơn hàng cuối cùng",
+      "Mức độ liên kết (links) giữa website doanh nghiệp với các website và đối tác bên ngoài",
+      "Bố cục màu sắc, phông chữ và tính thẩm mỹ trực quan của trang chủ website",
+      "Khả năng bảo mật dữ liệu mật khẩu người dùng bằng thuật toán mã hóa đối xứng"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Trong mô hình 7C, Connection đo lường mức độ website được kết nối với các trang web khác thông qua các siêu liên kết (links), liên kết đối tác, mạng xã hội hoặc nội dung nhúng từ bên ngoài."
+  },
+  {
+    "id": "tm309",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi chuyển dịch từ mô hình Marketing 4P truyền thống sang mô hình 4C lấy khách hàng làm trung tâm trong E-Marketing, cặp tương ứng nào sau đây là ĐÚNG?",
+    "options": [
+      "Cost thay cho Product; Convenience thay cho Promotion; Communication thay cho Price",
+      "Cost thay cho Place; Convenience thay cho Price; Communication thay cho Product",
+      "Cost to Customer thay cho Price; Convenience thay cho Place; Communication thay cho Promotion",
+      "Cost to Customer thay cho Promotion; Convenience thay cho Product; Communication thay cho Place"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Mô hình 4C tương ứng với 4P như sau: Customer Solutions (C1) ↔ Product, Cost to Customer (C2) ↔ Price, Convenience (C3) ↔ Place, và Communication (C4 - đối thoại 2 chiều) ↔ Promotion."
+  },
+  {
+    "id": "tm310",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong đo lường và triển khai E-Marketing, nhận định nào sau đây mô tả CHÍNH XÁC các khái niệm CTR, CPA, Opt-in và mô hình AIDA?",
+    "options": [
+      "CTR là chi phí mỗi đơn hàng; CPA là tỷ lệ nhấp; Opt-in là gửi email tự động; AIDA bắt đầu từ Action",
+      "CTR đo tổng doanh thu; CPA là giá mỗi nghìn hiển thị; Opt-in là từ chối tin; AIDA kết thúc ở Attention",
+      "CTR là tỷ lệ thoát trang; CPA là lượt lan truyền Viral; Opt-in là chặn quảng cáo; AIDA bỏ qua Desire",
+      "CTR = (Nhấp / Hiển thị) × 100%; CPA là phí mỗi hành động; Opt-in là chủ động đăng ký; AIDA đi tới Action"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "CTR (Click-Through Rate) = (Clicks / Impressions) × 100%; CPA (Cost Per Action) là chi phí quảng cáo tính trên mỗi hành động chuyển đổi cụ thể; Opt-in là việc người dùng chủ động đồng ý đăng ký nhận thông tin (ngược với Opt-out là hủy đăng ký); AIDA gồm 4 bước: Attention → Interest → Desire → Action."
+  },
+  {
+    "id": "tm311",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Áp dụng thuật toán chữ ký số RSA với hai số nguyên tố p = 3, q = 11 và số mũ công khai e = 17. Với thông điệp (giá trị băm) M = 4, cặp khóa công khai, khóa bí mật và chữ ký số S tạo ra lần lượt là bao nhiêu?",
+    "options": [
+      "Khóa công khai (17, 33); khóa bí mật (7, 33); chữ ký số S = 16",
+      "Khóa công khai (17, 33); khóa bí mật (13, 33); chữ ký số S = 31",
+      "Khóa công khai (13, 33); khóa bí mật (17, 33); chữ ký số S = 19",
+      "Khóa công khai (17, 20); khóa bí mật (13, 20); chữ ký số S = 25"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Ta có n = p × q = 3 × 11 = 33 và φ(n) = (3 - 1)(11 - 1) = 20. Tìm d sao cho 17 × d ≡ 1 (mod 20) → d = 13 (vì 17 × 13 = 221 = 11 × 20 + 1). Vậy khóa công khai là (17, 33), khóa bí mật là (13, 33). Chữ ký số S = M^d mod n = 4^13 mod 33. Do 4^5 = 1024 ≡ 1 (mod 33), nên 4^13 = (4^5)^2 × 4^3 ≡ 1 × 64 ≡ 31 (mod 33)."
+  },
+  {
+    "id": "tm312",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Hình thức tấn công mạng 'SQL Injection' nhắm tới mục tiêu chủ yếu nào trong hệ thống website thương mại điện tử?",
+    "options": [
+      "Chèn mã truy vấn độc hại vào ô nhập liệu nhằm truy cập trái phép hoặc thao túng cơ sở dữ liệu",
+      "Gửi hàng triệu gói tin rác cùng lúc để làm cạn kiệt băng thông đường truyền mạng của máy chủ",
+      "Giả mạo giao diện trang đăng nhập ngân hàng để lừa người dùng tự nhập mật khẩu tài khoản",
+      "Lây nhiễm mã độc qua thiết bị lưu trữ ngoài nhằm mã hóa toàn bộ tệp tin cá nhân đòi tiền chuộc"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "SQL Injection khai thác lỗ hổng kiểm tra dữ liệu đầu vào của ứng dụng web bằng cách chèn các câu lệnh SQL độc hại, cho phép kẻ tấn công đọc trộm, chỉnh sửa hoặc xóa dữ liệu trong cơ sở dữ liệu."
+  },
+  {
+    "id": "tm313",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Điểm khác biệt cơ bản giữa tấn công từ chối dịch vụ phân tán (DDoS) và tấn công giả mạo (Phishing) trong an ninh TMĐT là gì?",
+    "options": [
+      "DDoS đánh cắp thông tin thẻ tín dụng qua email, còn Phishing làm hỏng phần cứng máy chủ mạng",
+      "DDoS chỉ nhắm vào thiết bị di động cá nhân, còn Phishing chỉ xảy ra trên mạng nội bộ doanh nghiệp",
+      "DDoS cài phần mềm gián điệp theo dõi bàn phím, còn Phishing mã hóa dữ liệu website đòi tiền chuộc",
+      "DDoS làm quá tải gây gián đoạn website, còn Phishing giả mạo email/web để lừa lấy thông tin nhạy cảm"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "DDoS (Distributed Denial of Service) huy động lưu lượng truy cập khổng lồ từ nhiều nguồn làm quá tải tài nguyên khiến website bị gián đoạn; còn Phishing sử dụng kỹ thuật lừa đảo xã hội qua email, tin nhắn hoặc website giả mạo để đánh cắp mật khẩu, mã OTP hay thông tin thẻ."
+  },
+  {
+    "id": "tm314",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Quy trình 4 bước chuẩn để doanh nghiệp xây dựng và vận hành kế hoạch an ninh thương mại điện tử theo đúng trình tự là gì?",
+    "options": [
+      "Triển khai → Đánh giá → Lập kế hoạch → Giám sát",
+      "Lập kế hoạch → Giám sát → Đánh giá → Triển khai",
+      "Đánh giá → Lập kế hoạch → Triển khai → Giám sát",
+      "Giám sát → Triển khai → Đánh giá → Lập kế hoạch"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Một kế hoạch an ninh TMĐT bài bản gồm 4 bước tuần tự: (1) Đánh giá rủi ro và hiện trạng an ninh → (2) Lập kế hoạch và chính sách bảo mật → (3) Triển khai các giải pháp kỹ thuật & tổ chức → (4) Giám sát, kiểm tra và cải tiến liên tục."
+  },
+  {
+    "id": "tm315",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong các giao thức bảo mật giao dịch điện tử, giao thức SET và giao thức SSL có đặc điểm tương ứng nào sau đây?",
+    "options": [
+      "SET do Visa và MasterCard phát triển cho thanh toán thẻ; SSL xác thực và mã hóa dữ liệu giữa trình duyệt và máy chủ",
+      "SET dùng để lọc gói tin mạng nội bộ; SSL dùng để chống thư rác quảng cáo gửi qua hệ thống email",
+      "SET là chuẩn nén tệp hình ảnh trên web; SSL là hệ thống quản trị cơ sở dữ liệu quan hệ trực tuyến",
+      "SET chỉ mã hóa mật khẩu quản trị viên; SSL do các ngân hàng phát hành để thay thế hoàn toàn thẻ vật lý"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "SET (Secure Electronic Transaction) do Visa và MasterCard khởi xướng nhằm bảo mật giao dịch thanh toán thẻ trực tuyến; SSL (Secure Sockets Layer, tiền thân của TLS) đảm bảo xác thực và mã hóa kênh truyền dữ liệu giữa trình duyệt người dùng và máy chủ web."
+  },
+  {
+    "id": "tm316",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Tường lửa (Firewall) có chức năng chính là gì, và việc một nhà cung cấp tự ý bán số điện thoại, địa chỉ khách hàng cho bên thứ ba đã vi phạm khía cạnh an ninh nào?",
+    "options": [
+      "Sao lưu tự động toàn bộ cơ sở dữ liệu giao dịch; vi phạm tính sẵn sàng của hệ thống",
+      "Mã hóa chữ ký số của người mua hàng trực tuyến; vi phạm tính chống chối bỏ giao dịch",
+      "Tăng tốc độ tải trang web trên thiết bị di động; vi phạm tính toàn vẹn dữ liệu truyền tải",
+      "Kiểm soát và lọc lưu lượng truy cập giữa mạng nội bộ với bên ngoài; vi phạm tính riêng tư"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Tường lửa (Firewall) là hàng rào bảo vệ kiểm soát luồng dữ liệu ra vào giữa mạng tin cậy bên trong và mạng Internet bên ngoài. Việc bán thông tin cá nhân (SĐT, địa chỉ) của khách hàng cho bên thứ ba khi chưa được đồng ý là hành vi vi phạm tính riêng tư (Privacy)."
+  },
+  {
+    "id": "tm317",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Cơ chế công nghệ nền tảng của chữ ký số (như chuẩn RSA) là gì, và hai yêu cầu an ninh cốt lõi nhất mà chữ ký số đảm bảo cho thông điệp dữ liệu là gì?",
+    "options": [
+      "Mã hóa đối xứng dùng chung một khóa; đảm bảo tốc độ truyền tải và khả năng nén tệp",
+      "Mã hóa bất đối xứng dùng cặp khóa công khai - bí mật; đảm bảo tính toàn vẹn và tính xác thực",
+      "Giao thức truyền tệp không mã hóa; đảm bảo tính ẩn danh tuyệt đối và miễn trừ trách nhiệm",
+      "Cơ chế lọc gói tin theo địa chỉ IP; đảm bảo tính sẵn sàng cao và mở rộng băng thông mạng"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Chữ ký số dựa trên hạ tầng khóa công khai (PKI) và thuật toán mã hóa bất đối xứng (như RSA) kết hợp hàm băm, giúp đảm bảo tính toàn vẹn (nội dung không bị sửa đổi) và tính xác thực / chống chối bỏ (đúng chủ thể đã ký)."
+  },
+  {
+    "id": "tm318",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong hạ tầng khóa công khai (PKI), vai trò của Chứng thư số (Digital Certificate) và tổ chức có thẩm quyền cấp phát loại chứng thư này là gì?",
+    "options": [
+      "Cung cấp tên miền quốc gia cho website doanh nghiệp và do nhà cung cấp dịch vụ Internet (ISP) cấp",
+      "Lưu trữ lịch sử giao dịch ngân hàng của cá nhân và do cổng thanh toán thương mại điện tử cấp",
+      "Xác thực danh tính chủ sở hữu khóa công khai của người ký và do Tổ chức chứng thực chữ ký số (CA) cấp",
+      "Thay thế giấy phép đăng ký kinh doanh bản giấy và do các sàn thương mại điện tử tự cấp phát"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Chứng thư số (Digital Certificate) là một dạng 'chứng minh thư điện tử' gắn khóa công khai với danh tính thực của tổ chức/cá nhân người ký, do Tổ chức cung cấp dịch vụ chứng thực chữ ký số (CA - Certificate Authority) cấp phát và xác nhận."
+  },
+  {
+    "id": "tm319",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Nguy cơ lớn nhất khi sử dụng chữ ký số là gì, biện pháp lưu trữ bảo vệ khóa an toàn nhất là gì, và cần xử lý ra sao khi phát hiện bị lộ hoặc mất khóa riêng tư?",
+    "options": [
+      "Mất quyền kiểm soát khóa riêng tư; bảo vệ bằng USB Token/HSM; yêu cầu thu hồi chứng thư số cũ và đăng ký lại",
+      "Lộ khóa công khai cho đối tác; lưu khóa trực tiếp trong tệp văn bản trên máy tính; đổi mật khẩu đăng nhập email",
+      "Hết dung lượng bộ nhớ trên trình duyệt; sao chép khóa lên thư mục công cộng; tiếp tục dùng khóa cũ đến hết hạn",
+      "Website đối tác thay đổi giao diện; gửi khóa riêng qua tin nhắn để sao lưu; tạm ngừng ký văn bản trong 24 giờ"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Nguy cơ lớn nhất của chữ ký số là mất quyền kiểm soát khóa riêng tư (private key) vì kẻ gian có thể mạo danh để ký hợp đồng/giao dịch. Cách bảo vệ tốt nhất là lưu trong thiết bị phần cứng chuyên dụng (USB Token hoặc HSM). Khi mất/lộ khóa riêng, phải lập tức yêu cầu CA thu hồi chứng thư số cũ và cấp mới."
+  },
+  {
+    "id": "tm320",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong tối ưu hóa website thương mại điện tử, mục đích của kỹ thuật 'A/B testing' là gì, và quy trình thanh toán (Checkout process) hiệu quả cần đáp ứng tiêu chí nào?",
+    "options": [
+      "Kiểm tra tốc độ phần cứng máy chủ; quy trình thanh toán cần nhiều bước nhập liệu lặp lại để giữ khách lâu hơn",
+      "Đo lường chi phí quảng cáo báo giấy; quy trình thanh toán nên ẩn phí vận chuyển đến sau khi trừ tiền thẻ",
+      "So sánh hai phiên bản giao diện để tối ưu hiệu suất chuyển đổi; quy trình thanh toán cần đơn giản, nhanh chóng và minh bạch",
+      "Sao lưu dữ liệu đơn hàng định kỳ hàng tuần; quy trình thanh toán bắt buộc khách tạo tài khoản mới trước khi xem giá"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "A/B testing thử nghiệm song song hai phiên bản (A và B) của một trang web hoặc nút kêu gọi hành động trên các nhóm người dùng khác nhau để chọn phương án đạt tỷ lệ chuyển đổi cao hơn. Quy trình checkout tối ưu phải đơn giản, ít bước, nhanh chóng và minh bạch mọi khoản chi phí."
+  },
+  {
+    "id": "tm321",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong hệ thống phân giải tên miền Internet, máy chủ Root DNS đảm nhiệm vai trò gì, và yếu tố nào KHÔNG thuộc hạ tầng mạng của thương mại điện tử?",
+    "options": [
+      "Lưu trữ mã nguồn giao diện website bán hàng; yếu tố không thuộc hạ tầng mạng là bộ định tuyến (Router)",
+      "Cấp phát chứng thư số bảo mật thanh toán trực tuyến; yếu tố không thuộc hạ tầng mạng là giao thức TCP/IP",
+      "Cung cấp dịch vụ lưu trữ email cho doanh nghiệp; yếu tố không thuộc hạ tầng mạng là đường truyền cáp quang",
+      "Quản lý tên miền cấp cao nhất (TLD); yếu tố không thuộc hạ tầng mạng là các nguyên tắc thiết kế website"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Root DNS nằm ở đỉnh phân cấp DNS, quản lý danh sách và định hướng truy vấn đến các máy chủ tên miền cấp cao nhất (TLD như .com, .vn, .org). Các nguyên tắc thiết kế website thuộc khía cạnh giao diện/trải nghiệm người dùng (UI/UX), không phải thành phần của hạ tầng mạng."
+  },
+  {
+    "id": "tm322",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi phân biệt công nghệ lập trình web trong xây dựng hệ thống TMĐT, chức năng nào sau đây KHÔNG thuộc phạm vi xử lý trực tiếp của ngôn ngữ hướng máy khách (Client-side)?",
+    "options": [
+      "Kiểm tra định dạng dữ liệu người dùng vừa nhập vào biểu mẫu đăng ký ngay trên trình duyệt",
+      "Kết nối và truy vấn trực tiếp vào hệ quản trị cơ sở dữ liệu sản phẩm nằm trên máy chủ",
+      "Tạo hiệu ứng tương tác giao diện, chuyển ảnh sản phẩm và hiển thị thông báo động trên màn hình",
+      "Điều chỉnh bố cục hiển thị của trang bán hàng cho phù hợp với kích thước màn hình thiết bị"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Ngôn ngữ hướng máy khách (Client-side như HTML, CSS, JavaScript chạy trên trình duyệt) không kết nối và thao tác trực tiếp với cơ sở dữ liệu máy chủ vì lý do kiến trúc và bảo mật; nhiệm vụ giao tiếp trực tiếp với CSDL thuộc về ngôn ngữ hướng máy chủ (Server-side như PHP, Java, Python, C#)."
+  },
+  {
+    "id": "tm323",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Nguyên nhân trực tiếp nhất giải thích vì sao sự phát triển mạnh mẽ của thương mại điện tử lại thúc đẩy ngành công nghệ thông tin và viễn thông tăng trưởng là gì?",
+    "options": [
+      "Do nhu cầu sử dụng kết nối Internet băng thông rộng, phần mềm ứng dụng và thiết bị điện tử tăng cao",
+      "Do các cơ quan quản lý bắt buộc mọi doanh nghiệp bán lẻ phải tự sản xuất phần cứng máy chủ nội bộ",
+      "Do thương mại điện tử làm triệt tiêu hoàn toàn nhu cầu sử dụng dịch vụ logistics và vận tải hàng hóa",
+      "Do chi phí đầu tư hạ tầng cáp quang quốc tế giảm xuống bằng không khi số lượng website bán hàng tăng lên"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Khi TMĐT mở rộng, cả doanh nghiệp lẫn người tiêu dùng đều gia tăng mạnh nhu cầu về đường truyền Internet tốc độ cao, thiết bị thông minh, điện toán đám mây, giải pháp bảo mật và phần mềm quản trị, tạo động lực trực tiếp thúc đẩy ngành CNTT và viễn thông."
+  },
+  {
+    "id": "tm324",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Tại Việt Nam, cơ quan nào chịu trách nhiệm quản lý nhà nước về chữ ký điện tử và chữ ký số, và Nghị định số 52/2013/NĐ-CP về thương mại điện tử chính thức có hiệu lực từ ngày nào?",
+    "options": [
+      "Bộ Công Thương; Nghị định 52/2013/NĐ-CP có hiệu lực từ ngày 01/01/2013",
+      "Bộ Thông tin và Truyền thông; Nghị định 52/2013/NĐ-CP có hiệu lực từ ngày 01/07/2013",
+      "Ngân hàng Nhà nước Việt Nam; Nghị định 52/2013/NĐ-CP có hiệu lực từ ngày 16/05/2013",
+      "Bộ Khoa học và Công nghệ; Nghị định 52/2013/NĐ-CP có hiệu lực từ ngày 01/09/2013"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Theo quy định pháp luật Việt Nam (Luật Giao dịch điện tử và các nghị định hướng dẫn), Bộ Thông tin và Truyền thông thực hiện quản lý nhà nước về chữ ký điện tử và dịch vụ chứng thực chữ ký số. Nghị định 52/2013/NĐ-CP ban hành ngày 16/05/2013 và chính thức có hiệu lực từ ngày 01/07/2013."
+  },
+  {
+    "id": "tm325",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo Luật Giao dịch điện tử (Điều 13), hợp đồng soạn trên Word đã ký điện tử rồi chuyển sang PDF và đặt mật khẩu cấm chỉnh sửa (không thay đổi nội dung) có giá trị như bản gốc không, và thời điểm nhận thông điệp dữ liệu được xác định khi nào?",
+    "options": [
+      "Không có giá trị như bản gốc; thời điểm nhận tính khi người nhận in văn bản đó ra giấy",
+      "Chỉ có giá trị tham khảo nội bộ; thời điểm nhận tính khi người gửi bắt đầu soạn thảo văn bản",
+      "Có giá trị như bản gốc; thời điểm nhận là khi thông điệp dữ liệu nhập vào hệ thống thông tin được chỉ định",
+      "Không có giá trị pháp lý nào; thời điểm nhận tính sau 24 giờ kể từ lúc máy chủ gửi đi thành công"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Theo Điều 13 Luật Giao dịch điện tử 2005, thông điệp dữ liệu có giá trị như bản gốc khi nội dung được bảo đảm toàn vẹn kể từ lần đầu khởi tạo dưới dạng hoàn chỉnh và có thể truy cập, sử dụng khi cần thiết (chuyển định dạng sang PDF khóa sửa không làm đổi nội dung vẫn đảm bảo toàn vẹn). Thời điểm nhận là khi thông điệp dữ liệu nhập vào hệ thống thông tin mà người nhận đã chỉ định."
+  },
+  {
+    "id": "tm326",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo pháp luật về giao dịch điện tử và thương mại điện tử tại Việt Nam, thông điệp dữ liệu KHÔNG mang giá trị pháp lý nào sau đây, và hành vi nào bị nghiêm cấm trong hoạt động TMĐT?",
+    "options": [
+      "Không có giá trị như văn bản; hành vi bị cấm là công khai chính sách bảo vệ thông tin khách hàng",
+      "Không có giá trị làm chứng cứ; hành vi bị cấm là cung cấp nhiều phương thức thanh toán trực tuyến",
+      "Không có giá trị như bản gốc; hành vi bị cấm là thông báo website bán hàng với cơ quan quản lý",
+      "Không có giá trị như di sản văn hóa; hành vi bị cấm là giả mạo thông tin đăng ký website để kinh doanh"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Thông điệp dữ liệu được pháp luật thừa nhận có giá trị như văn bản, có giá trị làm chứng cứ và có giá trị như bản gốc khi đáp ứng điều kiện luật định — không phải 'di sản văn hóa'. Theo Nghị định 52/2013/NĐ-CP, giả mạo thông tin đăng ký website thương mại điện tử để hoạt động kinh doanh là hành vi bị nghiêm cấm."
+  },
+  {
+    "id": "tm327",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một sinh viên đăng bán chiếc máy tính xách tay đã qua sử dụng cho một sinh viên khác trên sàn rao vặt trực tuyến, còn sàn chỉ thu phí trung gian kết nối. Giao dịch này thuộc mô hình thương mại điện tử nào?",
+    "options": [
+      "Mô hình B2C giữa doanh nghiệp phân phối và người tiêu dùng cuối",
+      "Mô hình C2C giữa các cá nhân tiêu dùng với nhau qua sàn trung gian",
+      "Mô hình B2B giữa hai tổ chức kinh doanh mua bán thiết bị đầu vào",
+      "Mô hình G2C giữa cơ quan nhà nước và công dân qua cổng dịch vụ"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Cả người bán lẫn người mua đều là cá nhân tiêu dùng, còn sàn giao dịch chỉ đóng vai trò trung gian kết nối và thu phí, do đó đây là mô hình C2C (Consumer-to-Consumer)."
+  },
+  {
+    "id": "tm328",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Đặc điểm nào giúp phân biệt rõ nhất sản phẩm số (sản phẩm vô hình) với sản phẩm vật lý truyền thống trong thương mại điện tử?",
+    "options": [
+      "Sản phẩm số bắt buộc phải lưu kho tập trung và giao qua đơn vị vận chuyển",
+      "Sản phẩm số luôn có chi phí sản xuất đơn vị tăng nhanh theo quy mô tiêu thụ",
+      "Sản phẩm số có thể phân phối tức thời qua mạng với chi phí biên gần bằng không",
+      "Sản phẩm số chỉ được phép thanh toán bằng tiền mặt khi nhận hàng trực tiếp"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Sản phẩm số như sách điện tử, phần mềm hay bản nhạc số có thể sao chép và truyền tải trực tiếp qua Internet với chi phí biên gần như bằng 0, không cần vận chuyển vật lý."
+  },
+  {
+    "id": "tm329",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong quản trị thương mại điện tử, khái niệm mô hình doanh thu (Revenue Model) mô tả trực tiếp nội dung cốt lõi nào của doanh nghiệp?",
+    "options": [
+      "Cách thức tạo doanh thu, sinh lợi nhuận và đạt ROI cao hơn kênh đầu tư khác",
+      "Quy trình thiết kế giao diện website, chọn màu sắc chủ đạo và tối ưu hình ảnh",
+      "Hệ thống quy định nội bộ về tuyển dụng nhân sự, chấm công và đào tạo định kỳ",
+      "Phương pháp đóng gói hàng hóa, phân loại kho bãi và điều phối xe giao nhận"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Mô hình doanh thu giải thích cách doanh nghiệp thương mại điện tử tạo ra doanh thu, thu về lợi nhuận và đạt tỷ suất hoàn vốn (ROI) lớn hơn so với các cơ hội đầu tư thay thế khác."
+  },
+  {
+    "id": "tm330",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một nền tảng thiết kế đồ họa trực tuyến yêu cầu người dùng trả phí cố định 150.000 đồng mỗi tháng để mở khóa toàn bộ kho mẫu và công cụ nâng cao. Đây là mô hình doanh thu nào?",
+    "options": [
+      "Mô hình bán lẻ trực tuyến (E-tailer) bán đứt từng đơn hàng riêng lẻ",
+      "Mô hình nhà phân phối điện tử (E-distributor) cung cấp vật tư cho doanh nghiệp",
+      "Mô hình sàn giao dịch (Exchange) thu hoa hồng khớp lệnh giữa nhiều tổ chức",
+      "Mô hình thuê bao định kỳ (Subscription) thu phí truy cập theo chu kỳ thời gian"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Thu phí cố định định kỳ (theo tháng hoặc năm) để đổi lấy quyền truy cập liên tục vào nội dung hoặc dịch vụ phần mềm là đặc trưng của mô hình thuê bao (Subscription)."
+  },
+  {
+    "id": "tm331",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Nhiều người tiêu dùng vẫn ngần ngại đặt mua áo vest cao cấp qua mạng vì không thể sờ trực tiếp chất liệu vải hay thử độ vừa vặn. Tình huống này phản ánh hạn chế nào của thương mại điện tử?",
+    "options": [
+      "Hạn chế về khả năng tiếp cận khách hàng ở các khu vực địa lý xa trung tâm",
+      "Hạn chế về trải nghiệm trực giác đối với sản phẩm vật lý trước khi quyết định mua",
+      "Hạn chế về tốc độ cập nhật bảng giá và thông tin khuyến mãi trên cửa hàng số",
+      "Hạn chế về khả năng hoạt động liên tục suốt 24 giờ mỗi ngày của hệ thống web"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Người mua hàng trực tuyến không thể trực tiếp chạm, thử hoặc cảm nhận sản phẩm vật lý trước khi nhận hàng; đây là một hạn chế phổ biến của thương mại điện tử."
+  },
+  {
+    "id": "tm332",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Tổ chức quốc tế nào đã ban hành Luật mẫu về Thương mại điện tử (1996) và Luật mẫu về Chữ ký điện tử (2001) làm cơ sở hài hòa hóa pháp luật cho nhiều quốc gia?",
+    "options": [
+      "UNCITRAL — Ủy ban của Liên Hợp Quốc về Luật Thương mại Quốc tế",
+      "WIPO — Tổ chức Sở hữu Trí tuệ Thế giới chuyên về bản quyền và sáng chế",
+      "OECD — Tổ chức Hợp tác và Phát triển Kinh tế chuyên nghiên cứu chính sách",
+      "WTO — Tổ chức Thương mại Thế giới quản lý các hiệp định thuế quan hàng hóa"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "UNCITRAL (Ủy ban Liên Hợp Quốc về Luật Thương mại Quốc tế) soạn thảo Luật mẫu về TMĐT (1996) và Luật mẫu về Chữ ký điện tử (2001), là nền tảng tham khảo quan trọng khi Việt Nam xây dựng Luật Giao dịch điện tử."
+  },
+  {
+    "id": "tm333",
+    "topic": "tong-quan",
+    "lecture": 1,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Hoạt động nào dưới đây KHÔNG thuộc phạm vi triển khai dịch vụ công của Chính phủ điện tử (e-Government)?",
+    "options": [
+      "Doanh nghiệp kê khai và nộp thuế điện tử trên cổng thông tin Tổng cục Thuế",
+      "Công dân nộp hồ sơ cấp đổi hộ chiếu trực tuyến qua Cổng Dịch vụ công Quốc gia",
+      "Công ty tư nhân mở phiên đấu giá thanh lý hàng tồn kho trên sàn thương mại điện tử",
+      "Cơ quan quản lý tổ chức đấu thầu mua sắm công qua Hệ thống mạng đấu thầu quốc gia"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Phiên đấu giá hàng tồn kho của một công ty tư nhân trên sàn thương mại điện tử là giao dịch thương mại thuần túy (B2B hoặc B2C), không phải hoạt động cung cấp dịch vụ công của Chính phủ điện tử."
+  },
+  {
+    "id": "tm334",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Hai người bạn chia tiền ăn trưa và chuyển trực tiếp số tiền tương ứng cho nhau qua ứng dụng ví điện tử mà không cần đến quầy ngân hàng. Hình thức này được gọi là gì?",
+    "options": [
+      "Thanh toán qua thư tín dụng chứng từ (L/C) dành cho xuất nhập khẩu",
+      "Thanh toán bằng séc giấy truyền thống thông qua bù trừ tại chi nhánh",
+      "Thanh toán thu hộ tiền mặt khi giao hàng (COD) qua nhân viên bưu tá",
+      "Thanh toán ngang hàng (P2P — Peer-to-Peer) trực tiếp giữa các cá nhân"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Thanh toán ngang hàng (P2P) cho phép các cá nhân chuyển và nhận tiền trực tiếp với nhau thông qua ứng dụng ví điện tử hoặc mạng lưới thanh toán số một cách nhanh chóng."
+  },
+  {
+    "id": "tm335",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi thanh toán trực tuyến, hệ thống yêu cầu khách hàng nhập mật khẩu tài khoản kết hợp mã OTP dùng một lần gửi về điện thoại cá nhân. Cơ chế này thể hiện giải pháp bảo mật nào?",
+    "options": [
+      "Xác thực hai yếu tố (2FA) kết hợp thứ người dùng biết và thứ người dùng sở hữu",
+      "Mã hóa đối xứng một chiều nhằm nén dung lượng dữ liệu trước khi gửi qua mạng",
+      "Tự động lưu trữ thông tin thẻ thanh toán trên trình duyệt để bỏ qua bước kiểm tra",
+      "Chuyển đổi giao dịch thẻ quốc tế sang thanh toán tiền mặt tại điểm giao hàng"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Xác thực hai yếu tố (2FA) yêu cầu hai lớp chứng thực độc lập: mật khẩu cố định (yếu tố biết) và mã OTP trên điện thoại (yếu tố sở hữu), giúp giảm mạnh rủi ro gian lận khi lộ mật khẩu."
+  },
+  {
+    "id": "tm336",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Tại quầy thu ngân siêu thị, khách hàng dùng ứng dụng ngân hàng quét mã QR động hiển thị trên màn hình POS để trả đúng số tiền hóa đơn. Ưu điểm nổi bật nhất của mã QR động so với nhập tay số tài khoản là gì?",
+    "options": [
+      "Cho phép khách hàng thanh toán mà hoàn toàn không cần kết nối Internet di động",
+      "Tự động điền chính xác thông tin thụ hưởng và số tiền, giảm sai sót nhập liệu",
+      "Tự động miễn toàn bộ thuế giá trị gia tăng cho mọi đơn hàng bán lẻ tại siêu thị",
+      "Thay thế hoàn toàn vai trò xác thực giao dịch của ngân hàng phát hành tài khoản"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Mã QR động chứa sẵn thông tin người nhận, mã hóa đơn và số tiền chính xác cho từng giao dịch, giúp rút ngắn thời gian thanh toán và tránh nhầm lẫn khi nhập tay."
+  },
+  {
+    "id": "tm337",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Vì sao nhiều người mua hàng xuyên biên giới ưu tiên thanh toán qua PayPal thay vì nhập trực tiếp số thẻ tín dụng lên từng website bán lẻ nhỏ ở nước ngoài?",
+    "options": [
+      "Vì PayPal không bao giờ thu bất kỳ khoản phí chuyển đổi ngoại tệ nào",
+      "Vì PayPal cho phép mua hàng quốc tế mà không cần liên kết tài khoản hay thẻ",
+      "Vì PayPal làm trung gian giấu thông tin thẻ với người bán và hỗ trợ bảo vệ người mua",
+      "Vì PayPal trực tiếp vận chuyển hàng hóa quốc tế và làm thủ tục thông quan hộ"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "PayPal đóng vai trò trung gian thanh toán uy tín: người bán không thấy trực tiếp số thẻ tín dụng của người mua, đồng thời PayPal có cơ chế giải quyết tranh chấp và hoàn tiền bảo vệ người mua."
+  },
+  {
+    "id": "tm338",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Xét trên góc độ vĩ mô và quản trị doanh nghiệp, việc mở rộng thanh toán điện tử mang lại nhóm lợi ích tổng hợp nào sau đây?",
+    "options": [
+      "Loại bỏ hoàn toàn nhu cầu xây dựng hệ thống an ninh mạng tại các ngân hàng",
+      "Gia tăng lượng tiền mặt lưu thông ngoài xã hội và kéo dài chu kỳ thanh toán",
+      "Buộc mọi doanh nghiệp nhỏ phải ngừng bán hàng tại các cửa hàng truyền thống",
+      "Tăng tính minh bạch dòng tiền, giảm chi phí quản lý tiền mặt và thúc đẩy kinh tế số"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Thanh toán điện tử giúp minh bạch hóa giao dịch, tiết giảm chi phí in ấn, kiểm đếm, vận chuyển tiền mặt, tăng tốc độ luân chuyển vốn và là hạ tầng thiết yếu của kinh tế số."
+  },
+  {
+    "id": "tm339",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong quy trình chấp nhận thanh toán thẻ trực tuyến, doanh nghiệp thương mại điện tử cần thực hiện trách nhiệm bảo mật quan trọng nào dưới đây?",
+    "options": [
+      "Lưu giữ nguyên văn mã bảo mật CVV/CVC của khách hàng để tự động trừ tiền sau này",
+      "Tuân thủ chuẩn bảo mật dữ liệu thẻ (PCI-DSS) và kết nối qua cổng thanh toán an toàn",
+      "Yêu cầu khách hàng chụp ảnh hai mặt thẻ tín dụng gửi qua tin nhắn để nhân viên đối chiếu",
+      "Chia sẻ danh sách số thẻ của khách hàng thân thiết cho đối tác quảng cáo bên ngoài"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Doanh nghiệp chấp nhận thẻ phải tuân thủ tiêu chuẩn bảo mật PCI-DSS, tuyệt đối không lưu trữ trái phép mã CVV/CVC và sử dụng cổng thanh toán đạt chuẩn mã hóa để bảo vệ dữ liệu chủ thẻ."
+  },
+  {
+    "id": "tm340",
+    "topic": "giao-dich",
+    "lecture": 2,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một website thương mại điện tử thu thập số điện thoại và địa chỉ nhà của khách hàng khi đặt hàng cần tuân thủ nguyên tắc bảo vệ thông tin cá nhân nào?",
+    "options": [
+      "Công khai minh bạch mục đích thu thập, xin sự đồng ý và bảo mật dữ liệu khách hàng",
+      "Tự động thu thập toàn bộ dữ liệu cá nhân ngầm mà không cần thông báo trước cho người mua",
+      "Được phép bán danh sách thông tin liên hệ cho bên thứ ba nếu đã hoàn tất giao hàng",
+      "Công khai địa chỉ và lịch sử mua hàng của từng cá nhân trên trang chủ để tăng uy tín"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Chính sách bảo mật thông tin cá nhân chuẩn mực đòi hỏi sự minh bạch, công khai mục đích sử dụng, có sự đồng ý của chủ thể dữ liệu và cam kết không chia sẻ trái phép cho bên thứ ba."
+  },
+  {
+    "id": "tm341",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Để đẩy nhanh thứ hạng từ khóa trên Google, một quản trị viên web cố tình nhồi nhét hàng trăm từ khóa ẩn trùng màu nền và mua hàng nghìn liên kết rác từ các trang kém chất lượng. Kỹ thuật này thuộc loại nào?",
+    "options": [
+      "White hat SEO — tối ưu hóa công cụ tìm kiếm bền vững theo chuẩn khuyến nghị",
+      "Inbound Marketing — thu hút khách hàng tự nhiên bằng nội dung có giá trị cao",
+      "Black hat SEO — thủ thuật gian lận thuật toán dễ bị công cụ tìm kiếm xử phạt",
+      "Affiliate Marketing — tiếp thị liên kết trả hoa hồng theo đơn hàng thành công"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Nhồi nhét từ khóa ẩn (keyword stuffing/hidden text) và mua backlink rác là các thủ thuật Black hat SEO vi phạm nguyên tắc của công cụ tìm kiếm và có thể khiến website bị phạt tụt hạng hoặc xóa khỏi chỉ mục."
+  },
+  {
+    "id": "tm342",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một cửa hàng thể thao xuất bản bài viết 'Hướng dẫn chi tiết cách đo kích cỡ chân chọn giày chạy bộ chuẩn', giúp thu hút lượng tìm kiếm ổn định suốt nhiều năm mà ít lỗi thời. Đây là dạng nội dung nào?",
+    "options": [
+      "Trending content — nội dung bắt kịp trào lưu ngắn hạn trong vài ngày",
+      "User-generated content — nội dung do khách hàng tự bình luận đánh giá",
+      "Sponsored content — bài viết quảng cáo tài trợ chỉ hiển thị trong đợt khuyến mãi",
+      "Evergreen content — nội dung thường xanh giữ nguyên giá trị lâu dài theo thời gian"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Evergreen content (nội dung thường xanh) là các bài hướng dẫn, kiến thức nền tảng luôn hữu ích với người đọc trong thời gian dài, khác với Trending content chỉ nóng theo sự kiện nhất thời."
+  },
+  {
+    "id": "tm343",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một hãng hàng không đầu tư mạnh vào website và ứng dụng di động để bán vé máy bay trực tiếp cho hành khách, cắt giảm dần vai trò của các phòng vé truyền thống. Hiện tượng này gọi là gì?",
+    "options": [
+      "Phi trung gian hóa (Disintermediation) — loại bỏ khâu trung gian truyền thống",
+      "Tái trung gian hóa (Reintermediation) — hình thành thêm các đại lý trung gian mới",
+      "Đa kênh đồng bộ (Omnichannel) — hợp nhất dữ liệu giữa cửa hàng và kho vận",
+      "Phân khúc thị trường (Segmentation) — chia nhỏ nhóm hành khách theo thu nhập"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Khi nhà sản xuất hoặc nhà cung cấp dịch vụ bán trực tiếp cho người tiêu dùng cuối qua kênh số, loại bỏ đại lý trung gian truyền thống, đó là hiện tượng phi trung gian hóa (Disintermediation)."
+  },
+  {
+    "id": "tm344",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Nhóm người dùng thường xuyên truy cập các trang thương mại điện tử để đọc bình luận, so sánh cấu hình và theo dõi mức giá nhưng chưa vội đặt mua được xếp vào nhóm khách hàng trực tuyến nào?",
+    "options": [
+      "Nhóm Buyers — khách hàng có ý định rõ ràng và thực hiện đặt mua ngay lập tức",
+      "Nhóm Seekers — người chủ yếu tìm kiếm, tra cứu và đối chiếu thông tin sản phẩm",
+      "Nhóm Loyalists — khách hàng trung thành lặp lại giao dịch nhiều lần mỗi tháng",
+      "Nhóm Advocates — khách hàng tích cực giới thiệu thương hiệu cho bạn bè xung quanh"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Trong phân loại hành vi trực tuyến, Seekers là nhóm người dùng truy cập với mục tiêu chính là tìm kiếm và thu thập thông tin trước khi ra quyết định, phân biệt với Buyers (người sẵn sàng mua)."
+  },
+  {
+    "id": "tm345",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo phân khúc khách hàng trực tuyến của McKinsey, nhóm người tiêu dùng coi trọng sự tiện lợi, thích giao diện mua sắm gọn nhẹ, ít thao tác và sẵn sàng chi tiêu thường xuyên để tiết kiệm thời gian là nhóm nào?",
+    "options": [
+      "Nhóm Surfers — người lướt web đa dạng để khám phá trải nghiệm mới mẻ",
+      "Nhóm Bargainers — người dành nhiều thời gian săn mã giảm giá và hàng rẻ nhất",
+      "Nhóm Simplifiers — người ưu tiên sự thuận tiện và quy trình mua sắm nhanh gọn",
+      "Nhóm Connectors — người lên mạng chủ yếu để trò chuyện và kết nối cộng đồng"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Theo nghiên cứu của McKinsey, Simplifiers (nhóm ưa đơn giản) tìm kiếm sự tiện lợi từ đầu đến cuối quy trình mua hàng và đóng góp tỷ trọng doanh thu trực tuyến rất lớn nếu website phục vụ nhanh gọn."
+  },
+  {
+    "id": "tm346",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một sàn thương mại điện tử tự động thay đổi danh mục sản phẩm gợi ý trên trang chủ dựa theo lịch sử tìm kiếm và sở thích riêng của từng tài khoản đăng nhập. Tính năng này minh họa chữ C nào trong mô hình 7C?",
+    "options": [
+      "Context — bố cục thẩm mỹ và cấu trúc trình bày tổng thể của giao diện web",
+      "Community — không gian diễn đàn giúp người mua trao đổi kinh nghiệm với nhau",
+      "Connection — mức độ liên kết giữa website hiện tại với các trang web bên ngoài",
+      "Customization — khả năng tùy biến nội dung và trải nghiệm theo từng cá nhân"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Trong mô hình 7C (Context, Content, Community, Customization, Communication, Connection, Commerce), Customization thể hiện khả năng cá nhân hóa nội dung, sản phẩm gợi ý và giao diện cho từng người dùng."
+  },
+  {
+    "id": "tm347",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi chuyển dịch tư duy từ mô hình 4P truyền thống sang mô hình 4C lấy khách hàng làm trung tâm trong E-Marketing, yếu tố 'Convenience' (Sự thuận tiện) tương ứng trực tiếp với yếu tố nào của 4P?",
+    "options": [
+      "Place — kênh phân phối và điểm tiếp cận để khách hàng dễ dàng mua sản phẩm",
+      "Product — thiết kế đặc tính kỹ thuật và bao bì của hàng hóa cung ứng ra thị trường",
+      "Price — chính sách định giá niêm yết và mức chiết khấu bán hàng của doanh nghiệp",
+      "Promotion — hoạt động quảng cáo, khuyến mãi và truyền thông thương hiệu đại chúng"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bốn cặp tương ứng chuẩn giữa 4P và 4C là: Product – Customer Solution, Price – Customer Cost, Place – Convenience (Sự thuận tiện khi tiếp cận mua hàng), và Promotion – Communication."
+  },
+  {
+    "id": "tm348",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một chiến dịch quảng cáo trực tuyến có tổng chi phí 5.000.000 đồng, đạt 25.000 lượt hiển thị, thu về 500 lượt nhấp chuột và 100 đơn đăng ký thành công. Tỷ lệ nhấp chuột (CTR) và chi phí mỗi chuyển đổi (CPA) lần lượt bằng bao nhiêu?",
+    "options": [
+      "CTR = 2% và CPA = 10.000 đồng mỗi đơn đăng ký",
+      "CTR = 2% và CPA = 50.000 đồng mỗi đơn đăng ký",
+      "CTR = 5% và CPA = 50.000 đồng mỗi đơn đăng ký",
+      "CTR = 0,4% và CPA = 20.000 đồng mỗi đơn đăng ký"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Ta tính được: CTR = (500 / 25.000) × 100% = 2%; CPA = Tổng chi phí / Số chuyển đổi = 5.000.000 / 100 = 50.000 đồng/đơn."
+  },
+  {
+    "id": "tm349",
+    "topic": "marketing",
+    "lecture": 3,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trước khi gửi bản tin khuyến mãi hàng tuần, một thương hiệu mỹ phẩm yêu cầu khách hàng tự đánh dấu vào ô đồng ý nhận thư và bấm xác nhận trong email chào mừng. Quy trình này áp dụng cơ chế nào?",
+    "options": [
+      "Opt-out mặc định — tự động gửi thư hàng loạt rồi chờ khách hàng bấm hủy nhận",
+      "Cold emailing — gửi thư quảng cáo ngẫu nhiên tới danh sách địa chỉ mua từ bên ngoài",
+      "Opt-in chủ động — chỉ gửi email tiếp thị khi có sự đồng ý rõ ràng từ người nhận",
+      "Remarketing hiển thị — bám đuổi bằng biểu ngữ hình ảnh trên các trang báo điện tử"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Cơ chế Opt-in (đặc biệt là Double Opt-in khi có bước xác nhận qua email) đảm bảo người nhận thực sự đồng ý nhận bản tin, giúp nâng cao tỷ lệ mở thư và tránh vi phạm quy định chống thư rác."
+  },
+  {
+    "id": "tm350",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong hệ mật chữ ký số RSA, cho hai số nguyên tố p = 3, q = 11, số mũ công khai e = 7 và thông điệp cần ký có giá trị số M = 2. Giá trị chữ ký số S = M^d mod n bằng bao nhiêu?",
+    "options": [
+      "Giá trị chữ ký số S = 4",
+      "Giá trị chữ ký số S = 14",
+      "Giá trị chữ ký số S = 21",
+      "Giá trị chữ ký số S = 8"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Ta có n = p × q = 3 × 11 = 33 và φ(n) = (3 − 1)(11 − 1) = 20. Tìm d sao cho 7 × d ≡ 1 (mod 20) ⇒ d = 3 (vì 7 × 3 = 21 ≡ 1 mod 20). Do đó chữ ký số S = 2^3 mod 33 = 8."
+  },
+  {
+    "id": "tm351",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Cho hệ mật khóa công khai RSA với hai số nguyên tố p = 5, q = 11 và số mũ công khai e = 3. Cặp khóa công khai (e, n) và cặp khóa bí mật (d, n) tương ứng là cặp nào sau đây?",
+    "options": [
+      "Khóa công khai là (3, 55) và khóa bí mật là (27, 55)",
+      "Khóa công khai là (3, 55) và khóa bí mật là (13, 55)",
+      "Khóa công khai là (3, 40) và khóa bí mật là (27, 40)",
+      "Khóa công khai là (3, 55) và khóa bí mật là (17, 55)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Ta có n = 5 × 11 = 55 và φ(n) = (5 − 1)(11 − 1) = 40. Tìm d sao cho 3 × d ≡ 1 (mod 40) ⇒ d = 27 (vì 3 × 27 = 81 = 2 × 40 + 1 ≡ 1 mod 40). Vậy khóa công khai là (3, 55) và khóa bí mật là (27, 55)."
+  },
+  {
+    "id": "tm352",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Kẻ tấn công nhập chuỗi ký tự `' OR '1'='1` vào ô tên đăng nhập trên website bán hàng không kiểm lọc dữ liệu đầu vào nhằm vượt qua bước xác thực mật khẩu và trích xuất dữ liệu khách hàng. Đây là kiểu tấn công nào?",
+    "options": [
+      "Tấn công giả mạo thư điện tử (Phishing) đánh lừa nhân viên quản trị",
+      "Tấn công chèn mã truy vấn cơ sở dữ liệu (SQL Injection) qua biểu mẫu web",
+      "Tấn công từ chối dịch vụ phân tán (DDoS) làm nghẽn băng thông máy chủ",
+      "Tấn công nghe lén gói tin (Sniffing) trên mạng không dây công cộng"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Chèn biểu thức logic như `' OR '1'='1` vào ô nhập liệu để làm sai lệch câu lệnh truy vấn cơ sở dữ liệu và bỏ qua xác thực là kỹ thuật điển hình của tấn công SQL Injection."
+  },
+  {
+    "id": "tm353",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong ngày hội mua sắm lớn, kẻ xấu điều khiển hàng chục nghìn máy tính nhiễm mã độc đồng loạt gửi yêu cầu truy cập giả mạo làm sập máy chủ của một sàn thương mại điện tử. Đây là hình thức tấn công nào?",
+    "options": [
+      "Tấn công Phishing nhằm đánh cắp thông tin đăng nhập tài khoản ngân hàng",
+      "Tấn công Sniffer nhằm đọc trộm nội dung gói tin truyền trên đường mạng",
+      "Tấn công DDoS nhằm làm quá tải tài nguyên và gián đoạn dịch vụ máy chủ",
+      "Tấn công Ransomware nhằm mã hóa tệp tin trên máy cá nhân để đòi tiền chuộc"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Sử dụng mạng máy tính ma (botnet) phân tán gửi lưu lượng truy cập khổng lồ để làm cạn kiệt tài nguyên và khiến hệ thống ngừng phục vụ người dùng hợp pháp là tấn công DDoS (Distributed Denial of Service)."
+  },
+  {
+    "id": "tm354",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Khi khách hàng đăng nhập tài khoản trên một trang web chỉ dùng giao thức HTTP không mã hóa qua Wi-Fi công cộng, kẻ gian dùng phần mềm thu bắt toàn bộ gói tin chứa mật khẩu đi qua mạng. Phần mềm đó thuộc loại nào?",
+    "options": [
+      "Tường lửa ứng dụng web (WAF) lọc lưu lượng truy cập bất thường",
+      "Chứng thư số điện tử (Digital Certificate) xác minh danh tính máy chủ",
+      "Phần mềm diệt virus (Antivirus) quét mã độc trên ổ đĩa cứng cục bộ",
+      "Công cụ nghe lén gói tin (Sniffer) giám sát và đánh cắp dữ liệu truyền tải"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Sniffer (bộ nghe lén mạng) cho phép kẻ tấn công bắt giữ và đọc nội dung các gói tin truyền dạng văn bản rõ (plaintext) trên mạng không được mã hóa như HTTP qua Wi-Fi công cộng."
+  },
+  {
+    "id": "tm355",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trình tự đúng của 4 giai đoạn cơ bản trong quy trình xây dựng và vận hành kế hoạch an ninh thương mại điện tử của doanh nghiệp là gì?",
+    "options": [
+      "Đánh giá rủi ro → Lập kế hoạch an ninh → Triển khai thực hiện → Giám sát",
+      "Triển khai thực hiện → Đánh giá rủi ro → Giám sát → Lập kế hoạch an ninh",
+      "Lập kế hoạch an ninh → Giám sát → Đánh giá rủi ro → Triển khai thực hiện",
+      "Giám sát → Triển khai thực hiện → Lập kế hoạch an ninh → Đánh giá rủi ro"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Một kế hoạch an ninh thương mại điện tử chuẩn được thực hiện theo chu trình khép kín gồm 4 giai đoạn: Đánh giá rủi ro (Assessment) → Lập kế hoạch (Planning) → Triển khai (Implementation) → Giám sát và cải tiến (Monitoring)."
+  },
+  {
+    "id": "tm356",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "So với giao thức SSL/TLS thông thường, giao thức thanh toán điện tử an toàn SET (Secure Electronic Transaction) có điểm nổi bật nào?",
+    "options": [
+      "SET không sử dụng bất kỳ thuật toán mã hóa nào nên tốc độ xử lý nhanh hơn SSL",
+      "SET dùng chữ ký số kép giúp ẩn thông tin thẻ của người mua khỏi người bán",
+      "SET chỉ bảo mật đường truyền từ trình duyệt tới máy chủ mà không xác thực các bên",
+      "SET cho phép bỏ qua hoàn toàn vai trò xác thực của ngân hàng và tổ chức cấp chứng thư"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "SET sử dụng cơ chế chữ ký số kép (Dual Signature) và chứng thư số cho tất cả các bên tham gia, đảm bảo người bán chỉ thấy thông tin đơn hàng còn ngân hàng chỉ thấy thông tin thanh toán."
+  },
+  {
+    "id": "tm357",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo nguyên lý mã hóa khóa công khai (mã hóa bất đối xứng), khi người gửi A muốn truyền một tài liệu mật sao cho CHỈ người nhận B giải mã đọc được, cặp khóa nào sẽ được sử dụng?",
+    "options": [
+      "A mã hóa bằng khóa bí mật của A và B giải mã bằng khóa công khai của A",
+      "A mã hóa bằng khóa bí mật của B và B giải mã bằng khóa công khai của B",
+      "A mã hóa bằng khóa công khai của B và B giải mã bằng khóa bí mật của B",
+      "A mã hóa bằng khóa công khai của A và B giải mã bằng khóa bí mật của B"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Để đảm bảo tính bí mật (confidentiality) trong mã hóa khóa công khai, người gửi mã hóa thông điệp bằng khóa công khai của người nhận (B); khi đó chỉ duy nhất người nhận B có khóa bí mật tương ứng mới giải mã được."
+  },
+  {
+    "id": "tm358",
+    "topic": "an-ninh",
+    "lecture": 4,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một nhân viên kế toán làm thất lạc thiết bị USB Token chứa khóa bí mật dùng để ký hóa đơn điện tử của công ty. Hành động ưu tiên cần thực hiện ngay lập tức là gì?",
+    "options": [
+      "Chờ đến khi hết hạn chứng thư số hiện tại rồi mới đăng ký mua thiết bị mới",
+      "Gửi email thông báo công khai khóa bí mật cũ lên website để khách hàng tự cảnh giác",
+      "Cài đặt lại hệ điều hành máy tính văn phòng nhưng vẫn tiếp tục dùng chứng thư cũ",
+      "Liên hệ tổ chức chứng thực chữ ký số (CA) yêu cầu tạm dừng hoặc thu hồi chứng thư số"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Khi thiết bị lưu khóa bí mật (USB Token/HSM) bị mất hoặc có nguy cơ lộ lọt, thuê bao phải lập tức yêu cầu tổ chức cung cấp dịch vụ chứng thực chữ ký số (CA) tạm dừng hoặc thu hồi chứng thư số để vô hiệu hóa mọi chữ ký giả mạo."
+  },
+  {
+    "id": "tm359",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Bộ phận vận hành website chia ngẫu nhiên người truy cập thành hai nhóm 50%–50%: nhóm một thấy nút 'Mua ngay' màu xanh lá, nhóm hai thấy nút màu cam để so sánh tỷ lệ chuyển đổi. Kỹ thuật này là gì?",
+    "options": [
+      "Thử nghiệm phân tách (A/B Testing) nhằm chọn phương án tối ưu bằng dữ liệu thực",
+      "Kiểm thử xâm nhập (Penetration Testing) nhằm phát hiện lỗ hổng bảo mật máy chủ",
+      "Tối ưu hóa công cụ tìm kiếm (SEO) nhằm tăng số lượng liên kết trỏ về trang chủ",
+      "Phân tích giỏ hàng (Market Basket Analysis) nhằm tìm các cặp hàng hay mua kèm"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A/B Testing là phương pháp chia lưu lượng truy cập thành hai nhóm ngẫu nhiên để thử nghiệm hai phiên bản giao diện hoặc nội dung khác nhau, từ đó đo lường hiệu quả thực tế dựa trên tỷ lệ chuyển đổi."
+  },
+  {
+    "id": "tm360",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Biện pháp nào dưới đây mang lại hiệu quả trực tiếp nhất trong việc tối ưu quy trình thanh toán (Checkout process) để giảm tỷ lệ khách hàng bỏ giỏ hàng?",
+    "options": [
+      "Bắt buộc khách hàng tạo tài khoản với 10 trường thông tin trước khi xem phí giao hàng",
+      "Rút gọn số bước thanh toán, hỗ trợ mua không cần đăng ký và minh bạch chi phí từ sớm",
+      "Ẩn toàn bộ chi phí vận chuyển và phụ phí cho đến sau khi khách hàng bấm xác nhận thẻ",
+      "Chỉ duy trì duy nhất một phương thức chuyển khoản thủ công để giảm chi phí tích hợp"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Khách hàng thường bỏ giỏ hàng do quy trình quá rườm rà, bị ép đăng ký tài khoản hoặc phát sinh phí ẩn; do đó tối ưu checkout tập trung vào giảm số bước, hỗ trợ Guest checkout, minh bạch phí và đa dạng thanh toán."
+  },
+  {
+    "id": "tm361",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Một sàn thương mại điện tử phục vụ khách hàng tại nhiều châu lục đã triển khai hệ thống máy chủ biên phân tán địa lý để lưu đệm hình ảnh và tệp giao diện gần người dùng nhất. Giải pháp hạ tầng này là gì?",
+    "options": [
+      "Hệ thống tên miền gốc (Root DNS) dùng để phân giải địa chỉ IP của tên miền cấp cao",
+      "Hệ thống hoạch định nguồn lực (ERP) quản lý kế toán và nhân sự nội bộ doanh nghiệp",
+      "Mạng phân phối nội dung (CDN) giúp giảm độ trễ và tăng tốc độ tải trang web toàn cầu",
+      "Giao thức truyền tệp (FTP) chuyên dùng để quản trị viên tải mã nguồn lên máy chủ gốc"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "CDN (Content Delivery Network) phân phối các bản sao nội dung tĩnh (ảnh, CSS, JS, video) trên các máy chủ đặt gần vị trí địa lý của người dùng, giúp giảm độ trễ và giảm tải cho máy chủ gốc."
+  },
+  {
+    "id": "tm362",
+    "topic": "ung-dung-dn",
+    "lecture": 5,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Trong kiến trúc phát triển website thương mại điện tử, nhóm ngôn ngữ nào sau đây thuộc loại ngôn ngữ phía máy chủ (Server-side), xử lý logic đơn hàng và truy vấn cơ sở dữ liệu?",
+    "options": [
+      "HTML, CSS và JavaScript chạy trực tiếp trên trình duyệt của người mua hàng",
+      "CSS, SVG và XML chỉ đảm nhiệm việc định dạng bố cục hiển thị trên màn hình",
+      "HTML5, Bootstrap và jQuery chuyên dùng để tạo hiệu ứng nút bấm ở phía khách",
+      "PHP, Java và Python thực thi trên máy chủ web trước khi trả kết quả về trình duyệt"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "PHP, Java và Python là các ngôn ngữ lập trình phía máy chủ (Server-side) xử lý nghiệp vụ, giỏ hàng, thanh toán và truy vấn cơ sở dữ liệu; trong khi HTML, CSS và JavaScript thuần là công nghệ phía máy khách (Client-side)."
+  },
+  {
+    "id": "tm363",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo quy định của khung pháp luật Việt Nam về giao dịch điện tử, cơ quan nào giữ vai trò quản lý nhà nước chuyên ngành về chữ ký số và dịch vụ chứng thực chữ ký số?",
+    "options": [
+      "Bộ Thông tin và Truyền thông",
+      "Bộ Công Thương",
+      "Ngân hàng Nhà nước Việt Nam",
+      "Bộ Kế hoạch và Đầu tư"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Theo Luật Giao dịch điện tử và Nghị định 130/2018/NĐ-CP, Bộ Thông tin và Truyền thông chịu trách nhiệm quản lý nhà nước về chữ ký số và dịch vụ chứng thực chữ ký số; còn Bộ Công Thương quản lý về thương mại điện tử."
+  },
+  {
+    "id": "tm364",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "nho",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Nghị định số 52/2013/NĐ-CP của Chính phủ về Thương mại điện tử được ban hành và bắt đầu có hiệu lực thi hành vào các mốc thời gian nào sau đây?",
+    "options": [
+      "Ban hành ngày 01/05/2013 và có hiệu lực thi hành từ ngày 15/06/2013",
+      "Ban hành ngày 16/05/2013 và có hiệu lực thi hành từ ngày 01/07/2013",
+      "Ban hành ngày 20/06/2013 và có hiệu lực thi hành từ ngày 01/08/2013",
+      "Ban hành ngày 16/05/2014 và có hiệu lực thi hành từ ngày 01/07/2014"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Nghị định 52/2013/NĐ-CP về Thương mại điện tử được Chính phủ ban hành ngày 16/05/2013 và chính thức có hiệu lực thi hành từ ngày 01/07/2013."
+  },
+  {
+    "id": "tm365",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "hieu",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo Điều 13 Luật Giao dịch điện tử năm 2005, một thông điệp dữ liệu sau khi chuyển đổi định dạng vẫn có giá trị pháp lý như bản gốc khi đáp ứng đủ điều kiện nào?",
+    "options": [
+      "Chỉ cần được lưu trữ trên máy chủ đặt tại nước ngoài và không cần kiểm tra nội dung",
+      "Bắt buộc phải in ra bản giấy, đóng dấu đỏ và lưu tại văn phòng công chứng địa phương",
+      "Chỉ cần được gửi qua thư điện tử có tiêu đề rõ ràng mà không cần bảo toàn nội dung",
+      "Nội dung được bảo đảm toàn vẹn từ lúc khởi tạo lần đầu và có thể truy cập hoàn chỉnh"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Theo Điều 13 Luật Giao dịch điện tử 2005, thông điệp dữ liệu có giá trị như bản gốc khi đáp ứng hai điều kiện: (1) nội dung được bảo đảm toàn vẹn kể từ khi được khởi tạo lần đầu dưới dạng hoàn chỉnh; và (2) nội dung có thể truy cập và sử dụng được dưới dạng hoàn chỉnh khi cần thiết."
+  },
+  {
+    "id": "tm366",
+    "topic": "phap-luat",
+    "lecture": 6,
+    "bloom": "van-dung",
+    "type": "single",
+    "sources": [
+      "LMS-NEU"
+    ],
+    "question": "Theo quy định của Luật Giao dịch điện tử, hành vi nào dưới đây KHÔNG thuộc danh mục các hành vi bị nghiêm cấm trong giao dịch điện tử?",
+    "options": [
+      "Cản trở trái phép việc tổ chức, cá nhân lựa chọn sử dụng giao dịch điện tử",
+      "Thay đổi, xóa, hủy, giả mạo hoặc sao chép trái phép thông điệp dữ liệu",
+      "Sao lưu thông điệp dữ liệu hợp pháp sang hệ thống dự phòng để bảo toàn an toàn",
+      "Gian lận, mạo nhận hoặc chiếm đoạt trái phép chữ ký điện tử của người khác"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "Sao lưu hợp pháp thông điệp dữ liệu lên hệ thống dự phòng là biện pháp kỹ thuật nhằm đảm bảo an toàn và toàn vẹn dữ liệu, không bị cấm; ba phương án còn lại đều là các hành vi bị nghiêm cấm theo Luật Giao dịch điện tử."
   }
 ];
